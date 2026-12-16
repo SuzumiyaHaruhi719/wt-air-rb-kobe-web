@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0a1017">
+  <title>科比分房 · War Thunder Air RB</title>
+  <link rel="icon" href="./logo.svg">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./kobe_engine.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="crosshair" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 1v5m0 12v5M1 12h5m12 0h5"/><circle cx="12" cy="12" r="2"/></symbol>
+  <symbol id="shield" viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 5 3 8 8 11 5-3 8-6 8-11V5zM8 12l3 3 5-6"/></symbol>
+  <symbol id="bars" viewBox="0 0 24 24"><path d="M3 3v18h18M8 16v-5m5 5V5m5 11V8"/></symbol>
+  <symbol id="icon-sync" viewBox="0 0 24 24"><path d="M21 9A9 9 0 0 0 5 6L3 9m0-6v6h6m-6 6a9 9 0 0 0 16 3l2-3m0 6v-6h-6"/></symbol>
+  <symbol id="filter" viewBox="0 0 24 24"><path d="M3 7h3m4 0h11M3 17h11m4 0h3"/><circle cx="8" cy="7" r="2"/><circle cx="16" cy="17" r="2"/></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="m5 12 4 4 10-10"/></symbol>
+  <symbol id="warn" viewBox="0 0 24 24"><path d="M12 3 2 21h20L12 3zM12 9v5m0 3v.5"/></symbol>
+  <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10v.5"/></symbol>
+  <symbol id="compare" viewBox="0 0 24 24"><path d="M3 7h17l-4-4M21 17H4l4 4"/></symbol>
+  <symbol id="icon-reset" viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 2 8M3 4v6h6"/></symbol>
+  <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="stack" viewBox="0 0 24 24"><path d="m12 3 10 5-10 5L2 8zm-10 9 10 5 10-5M2 16l10 5 10-5"/></symbol>
+  <symbol id="plane" viewBox="0 0 24 24"><path d="m2 15 8-6 1-5 1-2 1 2 1 5 8 6v2l-8-2-1 4 3 2v1l-4-1-4 1v-1l3-2-1-4-8 2z"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+</svg>
+<header>
+  <div class="wrap top">
+    <div class="brand"><img src="./logo.svg" alt="" width="35" height="35"><strong>KOBE</strong><small>Air RB</small></div>
+    <nav aria-label="主导航">
+      <a href="#kobe" data-mode="kobe" aria-current="page"><svg class="icon"><use href="#crosshair"/></svg>我要吃肉 / 抢班长</a>
+      <a href="#avoid" data-mode="avoid"><svg class="icon"><use href="#shield"/></svg>我要避开天敌</a>
+    </nav>
+    <div class="tools">
+      <span id="source" class="source"><i></i>读取快照</span>
+      <a href="#data" data-mode="data"><svg class="icon"><use href="#bars"/></svg>机制与样本</a>
+      <button id="sync" class="outline" aria-label="同步最新入库录像" title="同步最新入库录像"><svg class="icon"><use href="#icon-sync"/></svg><span>立即同步</span></button>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <section class="headline">
+    <h1 id="title">空战历史 · 科学分房</h1>
+    <div id="meta" class="meta"></div>
+  </section>
+  <div class="server-note"><svg class="icon"><use href="#info"/></svg><span>服务器与分房池统一，录像不区分机房。想进亚服 (SA)，请在游戏内勾选 <strong>Auto 自动</strong>：手动列表已隐藏 SA，自动会并入 ≤100 ms 节点。</span></div>
+  <div class="error" role="alert" id="error" hidden></div>
+  <div id="workspace" class="layout">
+    <aside class="panel" id="sidebar">
+      <div class="panel-title">
+        <h2><svg class="icon"><use href="#filter"/></svg>推演配置</h2>
+        <button id="reset" class="text-btn"><svg class="icon"><use href="#icon-reset"/></svg>重置</button>
+        <button id="filters" class="text-btn" aria-expanded="false" aria-controls="filterBody">更多筛选<svg class="icon"><use href="#down"/></svg></button>
+      </div>
+      <div id="controls"></div>
+    </aside>
+    <section class="workspace">
+      <div id="rule"></div>
+      <div id="results" aria-live="polite"><div class="panel empty">正在建立本地录像索引…</div></div>
+      <div id="extra"></div>
+    </section>
+  </div>
+  <section id="dashboard" hidden></section>
+  <footer>仅统计已入库的 Air RB 历史录像 · 非在线人数或未来胜率预测<span id="lastSync"></span></footer>
+</main>
+<dialog id="modal" aria-labelledby="modal-title"><div class="panel-title"><h2 id="modal-title"></h2><button class="text-btn" id="dismiss" aria-label="关闭"><svg class="icon"><use href="#close"/></svg></button></div><div id="modal-body"></div></dialog>
+<div id="toast" role="status" hidden></div>
+</body></html>

@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b121a">
+  <title>战术地图 · KOBE Air RB</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./tactical.css">
+  <script type="module" src="./tactical.js"></script>
+</head>
+<body>
+  <header>
+    <div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="15"/><path d="M20 0v6m0 28v6M0 20h6m28 0h6"/><path fill="currentColor" stroke="none" d="M20 7 31 30 20 24 9 30z"/></svg><b>KOBE</b> <small>AIR RB</small></div>
+    <h1>战术地图</h1><span class="count" id="corpus"></span>
+    <div class="site-links" role="navigation" aria-label="其他页面"><a href="./">分房分析</a><a href="./#combat">强度排行榜</a><a href="./tss.html">TSS 空战赛事</a></div>
+    <div class="status"><i></i><span id="status">读取离线快照</span></div>
+  </header>
+  <main>
+    <section class="filters" aria-label="筛选">
+      <div class="selects">
+        <select id="level" aria-label="地图"></select>
+        <select id="scene" aria-label="任务布局"></select>
+        <select id="br" aria-label="房间最高 BR">
+          <option value="top">顶喷 13.7–15.0</option><option value="2">14.7–15.0</option>
+          <option value="1">13.7–14.3</option><option value="0">12.0–13.3</option>
+          <option value="all">全部 12.0–15.0</option>
+        </select>
+      </div>
+      <div class="period">
+        <div id="scope" class="tabs" role="group" aria-label="时间范围"></div>
+        <select id="era" aria-label="版本"><option>2.63</option><option>2.61</option></select>
+      </div>
+    </section>
+    <div class="deck">
+      <nav aria-label="战术图层">
+        <p class="caption">分析图层 <span>09</span></p>
+        <div id="layers"></div>
+        <div class="navbottom">
+          <p class="caption">地图标记</p>
+          <ul><li><i class="runway"></i>机场跑道</li><li><i class="air"></i>空中出生线</li><li><i class="bomb"></i>任务轰炸基地</li></ul>
+        </div>
+      </nav>
+      <section class="center">
+        <div id="routeTopBar" class="route-topbar" hidden>
+          <div class="route-controls">
+            <select id="routeProfile" aria-label="机型与挂载"></select>
+            <div id="routeSide" class="tabs" role="group" aria-label="规划出生边"></div>
+            <button id="aceToggle" class="ace-btn" aria-pressed="false" title="叠加 Back in Black · Hotaru · ShizuRin 756 场实测高空走廊">高玩实测走廊</button>
+          </div>
+          <div id="routeMetrics" class="route-kpis"></div>
+          <div id="routeDrift" class="route-drift"></div>
+        </div>
+        <div class="terrain">
+          <canvas id="map" tabindex="0" aria-label="战术地图。触摸或悬停查格，拖动平移，双指或加减键缩放，Home 键复位"></canvas>
+          <div class="buttons">
+            <button data-act="in" aria-label="放大" title="放大">+</button>
+            <button data-act="out" aria-label="缩小" title="缩小">−</button>
+            <button data-act="reset" title="复位" aria-label="复位">⌖</button>
+            <button data-act="marks" title="地图标记" aria-label="地图标记" aria-pressed="true">◇</button>
+          </div>
+          <div id="loading" role="status">正在载入地图…</div>
+          <div class="maplabel"><button id="quality" title="切换完整网格"></button></div>
+        </div>
+        <div class="readout" id="readout">悬停或轻触查格</div>
+        <div id="routeProfileBox" class="profile-box" hidden>
+          <div class="profile-head">
+            <span>高度 / 真实地形切面 / 马赫 / 威胁波次</span>
+            <span id="profileReadout" class="profile-hud">悬停或拖动剖面图联动推演</span>
+          </div>
+          <canvas id="profileCanvas" aria-label="0:00 至 9:00 高度、真实地形与马赫时间轴剖面图"></canvas>
+        </div>
+        <div class="timeline">
+          <div class="line">
+            <button id="play" aria-label="播放时间轴" title="播放时间轴">▶</button>
+            <strong id="time"></strong>
+            <div class="tabs sim-speeds" id="simSpeeds" hidden role="group" aria-label="推演倍速"></div>
+            <div class="tabs" id="segments"></div>
+          </div>
+          <div class="scrub">
+            <input id="slider" type="range" min="0" max="11" step="1" value="0" aria-label="对局时间">
+            <div><span>0:00</span><span>1:00</span><span>2:00</span><span>3:00</span><span>5:00</span><span>7:00</span><span>9:00+</span></div>
+          </div>
+        </div>
+      </section>
+      <aside>
+        <section class="sidehead">
+          <div class="line"><h2 id="layerName"></h2><span id="layerNo"></span></div>
+          <div id="match"></div>
+          <div id="subFilters"></div>
+          <div id="legend"></div>
+        </section>
+        <section class="slices">
+          <div id="team" class="tabs" role="group" aria-label="队伍"></div>
+          <p class="caption">估算离地高度 <span>AGL · m</span></p>
+          <div id="alt" class="tabs" role="group" aria-label="高度层"></div>
+        </section>
+        <section id="results"></section>
+        <section class="note"><h3>读图说明</h3><p id="help"></p><p id="source"></p></section>
+      </aside>
+    </div>
+    <footer><span>回放统计 · 仅计可核验玩家 · 房间 BR 取已核验出战者最高值</span><span id="asof"></span></footer>
+  </main>
+</body>
+</html>

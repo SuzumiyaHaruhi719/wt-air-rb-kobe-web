@@ -1,0 +1,1308 @@
+/* TSS Tournament Hub — Graphite-Emerald token alignment & zero global selector leakage */
+#tss {
+  --panel: var(--surface, #191c21);
+  --raised: var(--surface-raised, #20242b);
+  --well-bg: var(--well, #14171b);
+  --ink: var(--text, #f0f2f4);
+  --mint: var(--green, #69dbac);
+  --mint-bg: var(--green-bg, #1c352c);
+  --mint-edge: var(--green-edge, #34634f);
+  --gold: var(--amber, #ecc07a);
+
+  display: block;
+  box-sizing: border-box;
+  max-width: var(--shell-max, 1520px);
+  margin: 0 auto;
+  padding: 8px var(--shell-pad-x, clamp(14px, 2.6vw, 40px)) 28px;
+  font: 14px/1.55 var(--font-sans);
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+  background: transparent;
+  color-scheme: dark;
+}
+
+:where(#tss) * {
+  box-sizing: border-box;
+}
+
+:where(#tss) [hidden] {
+  display: none !important;
+}
+
+:where(#tss) :where(button, input, select, summary) {
+  font: inherit;
+  color: inherit;
+}
+
+:where(#tss) :where(button, select, input:not([type="checkbox"]), summary) {
+  border: 1px solid var(--edge);
+  background: var(--well-bg);
+  border-radius: 7px;
+  padding: 7px 12px;
+  min-height: 36px;
+  cursor: pointer;
+  max-width: 100%;
+  transition: background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease, box-shadow 0.14s ease;
+}
+
+:where(#tss) :where(button:hover:not(:disabled), select:hover, summary:hover),
+#tss tr[data-expand]:hover,
+#tss tr[data-game]:hover {
+  background: var(--hover);
+  border-color: #555e69;
+}
+
+:where(#tss) :focus-visible,
+#tss .match:focus-visible {
+  outline: none;
+  border-color: var(--mint);
+  box-shadow: var(--focus-ring);
+}
+
+:where(#tss) input[type="checkbox"] {
+  accent-color: var(--mint);
+  width: 15px;
+  height: 15px;
+  cursor: pointer;
+}
+
+:where(#tss) :disabled {
+  cursor: default;
+  opacity: 0.6;
+}
+
+#tss .heading,
+#tss .line,
+#tss .metrics,
+#tss .facts,
+#tss .side,
+#tss .match-id,
+#tss .tools,
+#tss .pager {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+#tss .heading,
+#tss .metrics,
+#tss .match-id {
+  justify-content: space-between;
+}
+
+#tss .heading {
+  margin: 18px 0 14px;
+}
+
+#tss .hero-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+#tss h1,
+#tss h2,
+#tss h3,
+#tss h4,
+#tss p {
+  margin: 0;
+}
+
+#tss h1 {
+  font-size: clamp(24px, 2.6vw, 34px);
+  letter-spacing: -0.02em;
+  line-height: 1.24;
+  margin-top: 4px;
+  overflow-wrap: anywhere;
+}
+
+#tss h2 {
+  font-size: 19px;
+  margin: 6px 0;
+}
+
+#tss h3 {
+  font-size: 15.5px;
+}
+
+#tss small,
+#tss .muted,
+#tss .snapshot,
+#tss .scope,
+#tss .roster p,
+#tss .person > span,
+#tss .kpi > span,
+#tss .match-id {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+#tss .heading small,
+#tss em {
+  color: var(--mint);
+  letter-spacing: 0.06em;
+  font-style: normal;
+}
+
+#tss .scope {
+  font-size: 13px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: var(--well-bg);
+  border: 1px solid var(--line);
+}
+
+/* Quick Pilot / Replay Jump Search */
+#tss .tss-pilot-jump {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--well-bg);
+  border: 1px solid var(--edge);
+  border-radius: 8px;
+  padding: 0 4px 0 10px;
+  min-height: 36px;
+}
+
+#tss .tss-pilot-jump:focus-within {
+  border-color: var(--mint);
+  box-shadow: var(--focus-ring);
+}
+
+#tss .tss-pilot-jump svg {
+  width: 14px;
+  height: 14px;
+  stroke: var(--muted);
+  stroke-width: 1.8;
+  fill: none;
+  flex-shrink: 0;
+}
+
+#tss .tss-pilot-jump input {
+  border: 0;
+  background: transparent;
+  padding: 4px 4px;
+  min-height: 32px;
+  width: 205px;
+  font-size: 12.5px;
+  color: var(--ink);
+  cursor: text;
+}
+
+#tss .tss-pilot-jump input:focus-visible {
+  box-shadow: none;
+}
+
+#tss .tss-pilot-jump button {
+  min-height: 28px;
+  padding: 3px 10px;
+  border-radius: 6px;
+  background: var(--mint-bg);
+  color: var(--mint);
+  border: 1px solid var(--mint-edge);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+#tss .pilot-options {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  left: 0;
+  min-width: min(340px, 90vw);
+  max-height: 320px;
+  overflow-y: auto;
+  background: var(--panel);
+  border: 1px solid var(--edge);
+  border-radius: 9px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.5);
+  padding: 6px;
+  z-index: 45;
+  display: grid;
+  gap: 2px;
+}
+
+#tss .pilot-options a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 7px 10px;
+  border-radius: 6px;
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 12.5px;
+}
+
+#tss .pilot-options a:hover,
+#tss .pilot-options a.selected {
+  background: var(--hover);
+  color: var(--mint);
+}
+
+#tss .pilot-options a em {
+  color: var(--blue);
+}
+
+#tss .pilot-options > small {
+  padding: 8px 10px;
+  display: block;
+}
+
+/* Filters Panel & Segmented Controls */
+#tss .filters {
+  display: grid;
+  gap: 12px;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--panel);
+}
+
+#tss .filters > .line:first-child {
+  justify-content: space-between;
+}
+
+#tss .tss-wtcb-slot {
+  margin-top: 12px;
+}
+
+#tss .seg,
+#tss .tss-tabs {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+
+#tss .seg {
+  border-radius: 8px;
+  padding: 3px;
+  background: var(--well-bg);
+  border: 1px solid var(--line);
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+#tss .seg button,
+#tss .tss-tabs button,
+#tss th button {
+  background: none;
+  border-color: transparent;
+  color: var(--body);
+  white-space: nowrap;
+  font-weight: 550;
+}
+
+#tss .seg button {
+  min-height: 30px;
+  padding: 5px 11px;
+  font-size: 13px;
+  border-radius: 6px;
+}
+
+#tss .seg button[aria-pressed="true"],
+#tss .seg button[aria-pressed="true"]:hover {
+  background: var(--mint-bg);
+  color: var(--mint);
+  border-color: var(--mint-edge);
+  font-weight: 600;
+}
+
+#tss label {
+  display: inline-flex;
+  align-items: center;
+  color: var(--muted);
+  font-size: 13px;
+  gap: 7px;
+  white-space: nowrap;
+  min-width: 0;
+}
+
+#tss .check-pill {
+  min-height: 36px;
+  padding: 5px 11px;
+  border-radius: 8px;
+  background: var(--well-bg);
+  border: 1px solid var(--line);
+  color: var(--body);
+  cursor: pointer;
+  user-select: none;
+}
+
+#tss .check-pill:hover {
+  border-color: var(--edge);
+  color: var(--ink);
+}
+
+#tss select,
+#tss input:not([type="checkbox"]) {
+  background: var(--well-bg);
+  color: var(--ink);
+  min-width: 0;
+}
+
+#tss .selector {
+  flex: 1 1 280px;
+  max-width: 620px;
+}
+
+#tss .selector select {
+  flex: 1;
+  width: 0;
+}
+
+/* Dedicated Sub-Tab Navigation (.tss-tabs — NEVER bare #tss nav) */
+#tss .tss-tabs {
+  border-bottom: 1px solid var(--line);
+  margin-top: 16px;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+
+#tss .tss-tabs button {
+  font-size: 14.5px;
+  min-height: 42px;
+  padding: 10px 16px;
+  border-width: 0 0 2px;
+  border-radius: 0;
+  color: var(--muted);
+}
+
+#tss .tss-tabs button:hover {
+  color: var(--ink);
+  background: transparent;
+}
+
+#tss .tss-tabs button[aria-pressed="true"] {
+  color: var(--mint);
+  border-color: var(--mint);
+  font-weight: 620;
+}
+
+/* Directory Search Box */
+#tss .tss-search-box {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0 8px 0 11px;
+  min-height: 36px;
+  background: var(--well-bg);
+  border: 1px solid var(--edge);
+  border-radius: 7px;
+  width: min(300px, 100%);
+}
+
+#tss .tss-search-box:focus-within {
+  border-color: var(--mint);
+  box-shadow: var(--focus-ring);
+}
+
+#tss .tss-search-box svg {
+  width: 14px;
+  height: 14px;
+  stroke: var(--muted);
+  stroke-width: 1.8;
+  fill: none;
+  flex-shrink: 0;
+}
+
+#tss .tss-search-box input[data-search] {
+  border: 0;
+  background: transparent;
+  padding: 4px 2px;
+  min-height: 32px;
+  flex: 1;
+  width: 0;
+  cursor: text;
+}
+
+#tss .tss-search-box input[data-search]:focus-visible {
+  box-shadow: none;
+}
+
+#tss .tss-search-box .search-clear {
+  min-height: 24px;
+  width: 24px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--muted);
+  display: inline-grid;
+  place-content: center;
+  font-size: 15px;
+  line-height: 1;
+}
+
+#tss .tss-search-box .search-clear:hover {
+  background: var(--hover);
+  color: var(--ink);
+}
+
+#tss .facts {
+  margin-top: 16px;
+}
+
+#tss .tag {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 2px 7px;
+  border-radius: 5px;
+  background: var(--raised);
+  border: 1px solid var(--line);
+  color: var(--body);
+  display: inline-block;
+}
+
+#tss .mint {
+  color: var(--mint);
+  background: var(--mint-bg);
+  border-color: var(--mint-edge);
+}
+
+#tss .blue {
+  color: var(--blue);
+  background: var(--blue-bg);
+  border-color: var(--blue-edge);
+}
+
+#tss .cards,
+#tss .kpis,
+#tss .swiss {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 315px), 1fr));
+}
+
+#tss .event,
+#tss .roster,
+#tss .kpi,
+#tss .match {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 18px;
+  text-align: left;
+  background: var(--panel);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+#tss .event,
+#tss .kpi {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#tss .event .line,
+#tss .event strong,
+#tss .metrics {
+  width: 100%;
+}
+
+#tss .event strong,
+#tss .roster strong {
+  font-size: 16.5px;
+  letter-spacing: 0.1px;
+  color: var(--ink);
+}
+
+#tss .event .line span:last-child,
+#tss .roster .line span {
+  margin-left: auto;
+}
+
+#tss .metrics {
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+  margin-top: auto;
+  font-size: 13px;
+  color: var(--body);
+}
+
+#tss .metrics b {
+  color: var(--mint);
+  font-size: 18px;
+}
+
+#tss .cards + p,
+#tss .body > p,
+#tss .foot-note {
+  padding-top: 14px;
+}
+
+#tss .roster p {
+  margin: 8px 0;
+}
+
+#tss .person {
+  padding: 10px 0;
+  border-top: 1px solid var(--line);
+}
+
+#tss .person small {
+  float: right;
+}
+
+#tss .roster button {
+  margin-top: 10px;
+  font-size: 12px;
+  color: var(--mint);
+}
+
+#tss .wrap {
+  flex-wrap: wrap;
+}
+
+#tss .standings {
+  display: grid;
+  grid-template-columns: minmax(320px, 1fr) 2fr;
+  gap: 18px;
+  align-items: start;
+  margin: 20px 0;
+}
+
+#tss .swiss {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr));
+}
+
+#tss .scroll {
+  overflow: auto;
+  max-width: 100%;
+  scrollbar-color: #46515d var(--bg);
+  scrollbar-width: thin;
+}
+
+/* Bracket Rails */
+#tss .tree {
+  min-width: 0;
+  margin: 24px 0;
+}
+
+#tss .tree .heading {
+  margin: 0 0 8px;
+}
+
+#tss .tree .jumps {
+  gap: 6px;
+  margin: 0;
+}
+
+#tss .tree .jumps button[aria-pressed="true"] {
+  color: var(--mint);
+  background: var(--mint-bg);
+  border-color: var(--mint-edge);
+}
+
+#tss .rail {
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--well-bg);
+}
+
+#tss .rail + .rail {
+  margin-top: 24px;
+}
+
+#tss .rail-head,
+#tss .rail-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+#tss .rail-head {
+  padding: 12px 16px;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+}
+
+#tss .rail-head h3 {
+  font-size: 15px;
+  color: var(--mint);
+}
+
+#tss .rail[data-rail="lower"] h3 {
+  color: var(--blue);
+}
+
+#tss .rail-controls button {
+  font-size: 18px;
+  line-height: 1;
+  padding: 6px 11px;
+  min-height: 34px;
+}
+
+#tss .rail-controls button:disabled {
+  opacity: 0.35;
+}
+
+#tss .rail-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: visible;
+  scroll-behavior: smooth;
+  scrollbar-color: #46515d var(--well-bg);
+  scrollbar-width: thin;
+  cursor: grab;
+}
+
+#tss .rail-scroll.panning {
+  cursor: grabbing;
+  user-select: none;
+  scroll-behavior: auto;
+}
+
+#tss .rounds {
+  display: flex;
+  align-items: flex-start;
+  gap: 32px;
+  width: max-content;
+  padding: 12px 16px 18px;
+}
+
+#tss .round {
+  width: min(268px, 75vw);
+  flex: none;
+}
+
+#tss .round h4 {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  font-size: 14px;
+  min-height: 30px;
+  margin-bottom: 8px;
+}
+
+#tss .round:not(:last-child) h4::after {
+  content: "→";
+  position: absolute;
+  left: 100%;
+  width: 32px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 18px;
+}
+
+#tss .round h4 small {
+  font-weight: 400;
+}
+
+#tss .pairs {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 12px;
+}
+
+#tss .match.traced {
+  opacity: 1;
+  border-color: var(--mint);
+}
+
+#tss .side.traced {
+  border-radius: 4px;
+  box-shadow: 0 0 0 3px var(--mint-bg);
+  background: var(--mint-bg);
+  color: var(--mint);
+}
+
+#tss .match[data-bye] {
+  border-style: dashed;
+}
+
+#tss .terminal {
+  width: min(216px, 66vw);
+}
+
+#tss .champion,
+#tss .advance-final {
+  width: 100%;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+#tss .terminal .advance-final {
+  padding: 16px;
+  color: var(--mint);
+  background: var(--mint-bg);
+  border-color: var(--mint-edge);
+  text-align: left;
+}
+
+#tss .champion strong,
+#tss .advance-final strong {
+  flex: 1;
+  min-width: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #tss .rail-scroll {
+    scroll-behavior: auto;
+  }
+}
+
+#tss .match {
+  scroll-margin-top: calc(var(--site-sticky-top, 64px) + 12px);
+  scroll-margin-bottom: 12px;
+  position: relative;
+  z-index: 1;
+  cursor: pointer;
+  border-radius: 9px;
+  padding: 10px 12px;
+}
+
+#tss .match:hover,
+#tss .featured {
+  border-color: var(--mint);
+}
+
+#tss .dim {
+  opacity: 0.55;
+}
+
+#tss .side {
+  margin-top: 4px;
+  min-height: 28px;
+  flex-wrap: nowrap;
+  gap: 6px;
+}
+
+#tss .side > span {
+  flex: 1;
+  min-width: 0;
+}
+
+#tss .side button {
+  font-size: 11px;
+  min-height: 24px;
+  padding: 2px 6px;
+  color: var(--blue);
+}
+
+#tss .won {
+  color: var(--mint);
+  font-weight: 700;
+}
+
+#tss .strip {
+  display: grid;
+  gap: 4px;
+  margin-top: 8px;
+}
+
+#tss .strip button {
+  font-size: 12px;
+  min-height: 28px;
+  padding: 4px 8px;
+  text-align: left;
+  background: var(--well-bg);
+  border-left: 3px solid var(--mint);
+}
+
+#tss .strip .bwin {
+  border-left-color: var(--blue);
+}
+
+#tss .champion {
+  padding: 16px;
+  color: var(--gold);
+  background: #2b2318;
+  border: 1px solid #6b522e;
+  border-radius: 12px;
+}
+
+#tss .champion strong {
+  display: block;
+  font-size: 20px;
+}
+
+/* Match Detail Modal (<dialog>) with Backdrop Click & Sticky Header */
+#tss dialog {
+  background: var(--panel);
+  color: var(--ink);
+  width: min(960px, 94vw);
+  max-height: 90vh;
+  border: 1px solid var(--edge);
+  border-radius: 14px;
+  padding: 0;
+  overflow-y: auto;
+  box-shadow: 0 20px 52px rgba(0, 0, 0, 0.65);
+}
+
+#tss dialog::backdrop {
+  background: rgba(8, 10, 14, 0.78);
+}
+
+#tss .modal-box {
+  padding: 0 22px 20px;
+}
+
+#tss .modal-head {
+  position: sticky;
+  top: 0;
+  z-index: 4;
+  background: var(--panel);
+  padding: 16px 0 12px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+#tss .modal-head h2 {
+  margin: 4px 0 0;
+}
+
+#tss .close {
+  flex-shrink: 0;
+  min-height: 34px;
+  width: 34px;
+  padding: 0;
+  display: inline-grid;
+  place-content: center;
+  font-size: 19px;
+  line-height: 1;
+  border-radius: 8px;
+}
+
+#tss .modal-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+
+#tss .copy-sid-btn {
+  min-height: 28px;
+  padding: 3px 9px;
+  font-size: 11.5px;
+  font-family: var(--mono);
+  color: var(--body);
+}
+
+#tss .download {
+  padding: 8px 14px;
+  min-height: 34px;
+  color: var(--mint);
+  background: var(--mint-bg);
+  border: 1px solid var(--mint-edge);
+  border-radius: 7px;
+  font-weight: 650;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+#tss .download:hover:not(:disabled) {
+  background: #234237;
+  border-color: #468268;
+}
+
+#tss .dl-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+#tss button.download {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+#tss button.download:disabled {
+  opacity: 0.72;
+  cursor: wait;
+}
+
+#tss .wtcb-raw {
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.35;
+  padding: 6px 11px;
+  border: 1px solid var(--blue-edge);
+  border-radius: 7px;
+  background: var(--blue-bg);
+  color: var(--blue);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+#tss .wtcb-raw:hover {
+  border-color: #436387;
+  background: #1a2c42;
+}
+
+/* KPIs & Leaderboards */
+#tss .kpis {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 10px;
+}
+
+#tss .kpi {
+  padding: 14px;
+  gap: 4px;
+}
+
+#tss .kpi strong {
+  font-size: 21px;
+  color: var(--ink);
+}
+
+#tss .record {
+  background: linear-gradient(115deg, #182b25, var(--panel) 65%);
+  border-color: var(--mint-edge);
+}
+
+#tss .record strong {
+  color: var(--mint);
+}
+
+#tss .tabs {
+  margin: 16px 0 10px;
+}
+
+#tss .tools {
+  justify-content: flex-end;
+  margin: 12px 0;
+}
+
+#tss details {
+  position: relative;
+  z-index: 8;
+}
+
+#tss .choices {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 5px);
+  background: var(--panel);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.52);
+  border: 1px solid var(--edge);
+  border-radius: 8px;
+  padding: 12px;
+  display: grid;
+  gap: 7px;
+  min-width: 186px;
+}
+
+#tss table {
+  width: 100%;
+  border-spacing: 0;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--ink);
+  font-size: 13px;
+}
+
+#tss td,
+#tss th {
+  padding: 10px 10px;
+  border-bottom: 1px solid var(--line);
+  text-align: right;
+  white-space: nowrap;
+}
+
+#tss tbody tr:last-child > td {
+  border-bottom: 0;
+}
+
+#tss th {
+  color: var(--muted);
+  background: var(--raised);
+  font-weight: 580;
+}
+
+#tss th button {
+  padding: 0;
+  min-height: 0;
+  border: 0;
+}
+
+#tss th button:hover {
+  color: var(--mint);
+  background: transparent;
+}
+
+#tss td:first-child,
+#tss th:first-child {
+  text-align: left;
+}
+
+#tss .cell-clip {
+  max-width: 175px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Sticky desktop leaderboard headers aligned directly under sticky .site-header */
+@media (min-width: 1360px) {
+  #tss .stats-main-scroll {
+    overflow: visible;
+  }
+  #tss .stats-main-scroll > table > thead > tr > th {
+    position: sticky;
+    top: var(--site-sticky-top, 64px);
+    z-index: 5;
+    box-shadow: 0 1px 0 var(--line);
+  }
+  #tss .stats-main-scroll > table > thead > tr > th:first-child {
+    border-top-left-radius: 8px;
+  }
+  #tss .stats-main-scroll > table > thead > tr > th:last-child {
+    border-top-right-radius: 8px;
+  }
+}
+
+#tss .standings td {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+#tss tr[data-game],
+#tss tr[data-expand] {
+  cursor: pointer;
+}
+
+#tss .expand-caret {
+  display: inline-block;
+  width: 14px;
+  color: var(--mint);
+}
+
+#tss .detail > td {
+  padding: 12px;
+  background: var(--well-bg);
+}
+
+#tss .detail .scroll {
+  max-width: min(1400px, 85vw);
+}
+
+#tss .pager {
+  justify-content: center;
+  margin: 15px 0;
+}
+
+#tss .empty {
+  text-align: center;
+  padding: 34px 12px;
+  color: var(--muted);
+  white-space: normal;
+  border: 1px dashed var(--line);
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+#tss .trail-title {
+  font-weight: 600;
+  color: var(--mint);
+  margin: 18px 0 8px;
+}
+
+#tss .trail {
+  display: flex;
+  align-items: stretch;
+  gap: 20px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+  margin-bottom: 14px;
+}
+
+#tss .trail button {
+  position: relative;
+  display: grid;
+  gap: 3px;
+  flex: none;
+  min-width: 134px;
+  text-align: left;
+  background: var(--panel);
+}
+
+#tss .trail button b {
+  font-size: 16px;
+  color: var(--gold);
+}
+
+#tss .trail button.success b {
+  color: var(--mint);
+}
+
+#tss .trail button + button::before {
+  content: "→";
+  position: absolute;
+  left: -18px;
+  top: 32%;
+  color: var(--muted);
+}
+
+#tss .jumps {
+  margin: 12px 0;
+}
+
+#tss .jumps button {
+  font-size: 12px;
+  color: var(--blue);
+}
+
+#tss .trail button > span {
+  font-size: 12px;
+}
+
+#tss td button.type-record {
+  padding: 4px 2px;
+  min-height: 0;
+  color: var(--blue);
+  font: inherit;
+  background: transparent;
+  border: 0;
+  text-underline-offset: 4px;
+  text-decoration: underline dotted;
+}
+
+#tss td button.type-record:hover,
+#tss td button.type-record:focus-visible {
+  text-decoration-style: solid;
+  background: transparent;
+}
+
+#tss .tss-pilot {
+  color: var(--mint);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+#tss .tss-pilot:hover {
+  color: #96ebd0;
+}
+
+#tss .tss-pilot-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  margin-left: 6px;
+  padding: 1px 6px;
+  border-radius: 5px;
+  background: var(--mint-bg);
+  border: 1px solid var(--mint-edge);
+  color: var(--mint);
+  font-size: 11px;
+  font-weight: 600;
+  text-decoration: none;
+  vertical-align: middle;
+}
+
+#tss .tss-pilot-badge:hover {
+  background: #244539;
+  text-decoration: none;
+}
+
+@media (max-width: 1050px) {
+  #tss .kpis {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  #tss .standings {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  #tss {
+    font-size: 13px;
+    padding-inline: 12px;
+  }
+  #tss .filters {
+    padding: 10px;
+    gap: 10px;
+  }
+  #tss .filters .seg {
+    width: 100%;
+  }
+  #tss .seg button {
+    flex: 1;
+    min-height: 36px;
+    font-size: 12px;
+    padding: 6px;
+  }
+  #tss .filters .seg:first-child {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  #tss .filters .line {
+    gap: 7px;
+  }
+  #tss .selector {
+    flex-basis: 100%;
+  }
+  #tss select {
+    padding: 7px 6px;
+  }
+  #tss .heading {
+    margin: 14px 0 10px;
+  }
+  #tss .hero-right,
+  #tss .tss-pilot-jump,
+  #tss .tss-search-box {
+    width: 100%;
+  }
+  #tss .tss-pilot-jump input {
+    flex: 1;
+    width: 0;
+  }
+  #tss .kpis {
+    grid-template-columns: 1fr 1fr;
+  }
+  #tss .kpi strong {
+    font-size: 18px;
+  }
+  #tss .kpi:last-child {
+    grid-column: span 2;
+  }
+  #tss .tss-tabs button {
+    padding: 10px 10px;
+    font-size: 13px;
+    min-height: 38px;
+  }
+  #tss .standings table {
+    table-layout: fixed;
+  }
+  #tss .standings th:first-child {
+    width: 32%;
+  }
+  #tss .standings th:last-child {
+    width: 22%;
+  }
+  #tss .standings td,
+  #tss .standings th {
+    padding: 6px 5px;
+  }
+  #tss .modal-box {
+    padding: 0 14px 16px;
+  }
+  #tss .cards,
+  #tss .swiss {
+    grid-template-columns: 1fr;
+  }
+}

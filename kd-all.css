@@ -1,0 +1,184 @@
+/* 陆战 and 空战 below 12.0: 吃肉 with 科比队列, the two K/D boards of 强度榜 (kd-all.js). */
+.kd-hint { margin: 0; color: var(--muted); font-size: var(--fs-12); line-height: 1.6 }
+#sidebar .fields > .kd-hint { display: block }
+#controls .kd-fields { grid-column: 1 / -1 }
+.kd-lands { grid-template-columns: repeat(6, minmax(0, 1fr)) }
+.kd-lands button:first-child { grid-column: span 2 }
+.kd-lands .flag { flex: none; width: 18px; height: 12px }
+/* Beside the results the panel is narrow: all countries on a line of their own, then two rows of five. */
+@media (min-width: 900px) {
+  .kd-lands { grid-template-columns: repeat(5, minmax(0, 1fr)) }
+  .kd-lands button:first-child { grid-column: 1 / -1 }
+  .kd-lands button { padding-inline: 2px; gap: 5px }
+}
+.layout .kd-title + .panel { margin-bottom: var(--sp-6) }
+.layout :is(.combos, .pages) + .kd-title { margin-top: var(--sp-6) } /* 陆战: what follows 科比队列 */
+.kd-few { flex: none; margin-left: var(--sp-2); padding: 1px 6px; background: var(--warn-bg); color: var(--warn); font-size: var(--fs-12); font-weight: var(--fw-medium); white-space: nowrap }
+#insight [data-swap], #results [data-swap] { display: inline-block }
+#insight .ui-insight__title em { font-family: inherit }
+
+/* Which rooms: one line per kind */
+.kd-rooms { list-style: none; margin: 0; padding: 0 }
+.kd-rooms li { display: grid; grid-template-columns: 148px minmax(0, 1fr) 84px 128px; gap: 0 var(--sp-5); align-items: center; min-height: 60px; padding: 0 var(--sp-5) }
+.kd-rooms li + li { border-top: 1px solid var(--line) }
+.kd-rooms__name b { display: block; font-size: var(--fs-14); font-weight: var(--fw-semibold); color: var(--text) }
+.kd-rooms__name small, .kd-rooms__sure { font-size: var(--fs-13); color: var(--body) }
+.kd-rooms__sure small { display: block; font-size: var(--fs-12); color: var(--muted) }
+.kd-rooms__sure { font-variant-numeric: tabular-nums; text-align: right }
+.kd-rooms__rate { font: 700 24px/1 var(--font-tech); letter-spacing: -.02em; font-variant-numeric: tabular-nums; text-align: right; color: var(--text) }
+.kd-track { position: relative; display: block; height: 14px; background: var(--well) }
+.kd-track i { position: absolute; inset: 0 auto 0 0; background: var(--c) }
+.kd-track u { position: absolute; top: 50%; height: 2px; margin-top: -1px; background: var(--text); box-shadow: 0 0 0 1px var(--well); text-decoration: none }
+
+/* One line per queue, BR, country or aircraft: the same everywhere on the page. A line that leads somewhere is one button. */
+.kd-lines ol { list-style: none; margin: 0; padding: 0 }
+.kd-lines li + li { border-top: 1px solid var(--line) }
+.kd-lines__head, .kd-line { display: grid; grid-template-columns: minmax(170px, 1.1fr) minmax(0, 1.4fr) 84px 72px 72px; gap: 0 var(--sp-4); align-items: center }
+.has-place :is(.kd-lines__head, .kd-line) { grid-template-columns: 38px minmax(150px, 1.1fr) minmax(0, 1.4fr) 84px 72px 72px }
+.kd-lines__head { height: 36px; margin: 0; padding: 0 var(--sp-5); background: var(--well); color: var(--muted); font-size: var(--fs-12) }
+.has-place .kd-lines__head span:first-child { grid-column: 2 }
+.kd-lines__head span:nth-child(n + 3) { text-align: right }
+.kd-line { position: relative; box-sizing: border-box; width: 100%; min-height: 46px; padding: 0 var(--sp-5); border: 0; background: none; color: var(--body); font: var(--fs-13)/1.3 var(--font-sans); font-variant-numeric: tabular-nums; text-align: left }
+button.kd-line { cursor: pointer; transition: background var(--dur-fast) }
+button.kd-line:hover { background: var(--surface-2) }
+button.kd-line:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px }
+.kd-lines .is-here .kd-line { background: var(--surface-3); box-shadow: inset 3px 0 0 var(--plate) }
+.kd-line__place { color: var(--text); font: 600 var(--fs-16)/1.2 var(--font-tech); white-space: nowrap }
+.kd-line__place .cb-tie { margin-left: 4px; color: var(--muted); font-size: var(--fs-13); font-style: normal }
+.kd-line__name { display: flex; align-items: center; gap: var(--sp-2); min-width: 0 }
+.kd-line__name b { min-width: 0; color: var(--text); font-size: var(--fs-14); font-weight: var(--fw-semibold); overflow-wrap: anywhere }
+.kd-line__name i { flex: none; padding: 2px 6px; background: var(--surface-3); color: var(--text); font: var(--fw-medium) var(--fs-13)/1.2 var(--font-tech) }
+.kd-line__name .flag { flex: none; width: 21px; height: 14px }
+.kd-line__name k-art { flex: none; --art-h: 30px }
+.kd-line :is(.kd-line__rate, .kd-line__full, .kd-line__games) { text-align: right }
+.kd-line__rate b { color: var(--text); font: 700 20px/1 var(--font-tech); letter-spacing: -.02em }
+.kd-lines .is-thin .kd-line__rate b { color: var(--muted) }
+.kd-stack { display: flex; gap: 2px; height: 10px }
+.kd-stack i { flex: 0 1 0; min-width: 0; background: var(--c) }
+.kd-more { display: inline-flex; margin-top: calc(-1 * var(--sp-3)); margin-bottom: var(--sp-5) }
+.kd-how { max-width: 80ch }
+.kd-how p { font-size: var(--fs-13) }
+
+/* 科比队列: one line per queue, the whole line leads to it */
+.kd-q { margin-bottom: var(--sp-6) }
+.kd-q__top { display: flex; align-items: center; flex-wrap: wrap; gap: var(--sp-2) var(--sp-3) }
+.kd-q__top h2 { margin: 0 auto 0 0; font-size: 18px; font-weight: 700 }
+.kd-q__top .segments button { min-width: 64px }
+.kd-q__top select { flex: none; width: auto }
+.kd-q__note { margin: var(--sp-2) 0; color: var(--muted); font-size: var(--fs-13) }
+.kd-q__none { margin: 0 }
+.kd-q__more { margin-top: var(--sp-3) }
+
+/* Boards: the shared table without a 明细 column */
+.kd-board .cb-row > tr { cursor: default }
+.kd-board .cb-name { width: 34% }
+#combat-view .kd-board .is-thin .cb-v b { color: var(--muted) }
+.kd-board > * > tr > [data-col]:last-child, .kd-board > thead > tr > th:last-child { padding-right: var(--cb-pad) !important }
+
+/* Single vehicles (陆战单车): a line opens in place */
+.kd-units .cb-row > tr:not(.cb-detail-row) { cursor: pointer }
+.kd-units .cb-name { width: 36% }
+.kd-unit { display: flex; align-items: center; gap: var(--sp-3); width: 100%; min-height: 44px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; white-space: normal; cursor: pointer }
+.kd-unit:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px }
+.kd-units .kd-unit k-art { position: static; flex: none; --art-h: 34px }
+.kd-unit__text { display: flex; flex: 1; flex-wrap: wrap; align-items: center; gap: 2px var(--sp-2); min-width: 0; overflow-wrap: anywhere }
+.kd-unit__text .flag { width: 21px; height: 14px; flex: none }
+.kd-unit > .icon { flex: none; width: 14px; height: 14px; color: var(--muted); transition: transform var(--dur-fast) }
+.kd-unit[aria-expanded="true"] > .icon { transform: rotate(180deg) }
+.kd-unit__more { display: flex; flex-wrap: wrap; gap: var(--sp-3) var(--sp-6); margin: 0; padding: var(--sp-3) var(--cb-pad) var(--sp-4) calc(var(--cb-place) + var(--sp-3)) }
+.kd-unit__more dt { color: var(--muted); font-size: var(--fs-12) }
+.kd-unit__more dd { margin: 2px 0 0; color: var(--text); font: 600 var(--fs-16)/1.3 var(--font-tech); font-variant-numeric: tabular-nums }
+.kd-time { flex-wrap: wrap }
+
+/* 陆战「避开天敌」 (ground-avoid.js): the same lines, with a bar and its likely range where the rooms were. */
+.ga-lines .kd-track { --c: var(--accent); height: 10px }
+.ga-lines :is(.kd-lines__head, .kd-line) { grid-template-columns: minmax(150px, 1.1fr) minmax(0, 1.5fr) 96px 72px }
+.ga-lines.has-place :is(.kd-lines__head, .kd-line) { grid-template-columns: 38px minmax(150px, 1.1fr) minmax(0, 1.5fr) 96px 72px }
+.ga-lines.ga-list :is(.kd-lines__head, .kd-line) { grid-template-columns: 38px minmax(200px, 1.3fr) minmax(0, 1.5fr) 96px }
+.ga-lines .kd-line__games, .ga-lines .kd-lines__head span:last-child { text-align: right }
+.ga-lines .kd-few, .ga-none { margin: 0; color: var(--muted); font-size: var(--fs-13); white-space: nowrap }
+.ga-you { flex: none; padding: 1px 6px; background: var(--plate); color: var(--on-plate); font-size: var(--fs-12); font-style: normal }
+.ga-kinds { margin-bottom: var(--sp-3) }
+#workspace:has(.ga-absent) > #sidebar { display: none }
+#workspace:has(.ga-absent) > .workspace { grid-column: 1 / -1 }
+.ga-list + .kd-q__more { margin-bottom: var(--sp-5) }
+@media (max-width: 760px) {
+  #combat-view .kd-land { flex: 1 1 100% }
+  #combat-view .kd-land select { flex: 1; min-width: 0 }
+  #combat-view .kd-time .cb-bar-note { flex: 1 0 100% }
+  .kd-units.cb-tbl > tbody > tr:not(.cb-detail-row) { grid-template-columns: 28px repeat(3, minmax(0, 1fr)); gap: 4px var(--sp-2); padding-right: var(--cb-pad) }
+  .kd-units.cb-tbl > tbody > tr:not(.cb-detail-row) > .cb-place { grid-area: 1 / 1 / 4 / 2 }
+  .kd-units.cb-tbl > tbody > tr:not(.cb-detail-row) > .cb-name { grid-area: 1 / 2 / 2 / 5 }
+  .kd-units.cb-tbl > tbody > tr:not(.cb-detail-row) > [data-col] { grid-area: auto; margin: 0; text-align: left; font-size: var(--fs-13) }
+  .kd-units.cb-tbl > tbody > tr > [data-col] > small { display: block; margin: 0; color: var(--muted); font-size: var(--fs-12) }
+  .kd-units.cb-tbl > tbody > tr > .cb-active { color: var(--text); font-weight: var(--fw-semibold) }
+  .kd-units .kd-unit k-art { --art-h: 30px }
+  #combat-view .kd-table .cb-chips { flex: 1 0 100% }
+  #combat-view .kd-table .cb-chip { min-height: 44px }
+  .kd-units .cb-detail-row:not([hidden]) > td { display: block }
+  .kd-unit__more { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-3) var(--sp-2); padding-left: calc(var(--cb-pad) + 28px + var(--sp-2)) }
+}
+@media (max-width: 759px) {
+  .ga-lines.kd-lines .kd-line { grid-template-columns: minmax(0, 1fr) auto }
+  .ga-lines.kd-lines.has-place .kd-line { grid-template-columns: 30px minmax(0, 1fr) auto }
+  .ga-lines .kd-line .kd-track { grid-column: 1 / -1; grid-row: 2; height: 8px }
+  .ga-lines.has-place .kd-line .kd-track { grid-column-start: 2 }
+  .ga-lines .kd-line__rate { grid-row: 1; grid-column: -2 }
+  .ga-lines .kd-line__games { grid-row: 3; grid-column: 1; color: var(--muted); font-size: var(--fs-12); text-align: left }
+  .ga-lines.has-place .kd-line__games { grid-column: 2 }
+  .ga-lines .kd-line__place { grid-column: 1 }
+  .ga-lines .kd-line__games > small { font-size: inherit }
+  .ga-kinds button { min-height: 44px }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .kd-track i { transition: width 420ms var(--ease) }
+  .kd-track u { transition: left 420ms var(--ease), right 420ms var(--ease) }
+  .kd-stack i { transition: flex-grow 420ms var(--ease) }
+}
+@media (min-width: 760px) {
+  .kd-line > span:not(.kd-line__name) > small { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
+}
+@media (max-width: 1375px) and (min-width: 760px) {
+  .kd-lines__head, .kd-line { grid-template-columns: minmax(140px, 1.2fr) minmax(0, 1fr) 76px 60px 60px; gap: 0 var(--sp-3); padding-inline: var(--sp-4) }
+  .has-place :is(.kd-lines__head, .kd-line) { grid-template-columns: 38px minmax(140px, 1.2fr) minmax(0, 1fr) 76px 60px 60px }
+  .kd-rooms li { grid-template-columns: 128px minmax(0, 1fr) 72px 104px; gap: 0 var(--sp-3); padding: 0 var(--sp-4) }
+}
+@media (max-width: 760px) {
+  .kd-board > tbody > tr { grid-template-columns: 24px minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr) 78px; padding-right: var(--cb-pad) }
+  .kd-board > * > tr > [data-col]:last-child { padding-right: 0 !important }
+  #combat-view .kd-f { flex: 1 1 100% }
+  #combat-view .kd-f .segments { flex: 1 }
+  #combat-view .kd-f .segments button { flex: 1 }
+}
+@media (max-width: 759px) {
+  .kd-lands button { padding-inline: 2px; gap: 4px }
+  .kd-rooms li { grid-template-columns: minmax(0, 1fr) auto; gap: 6px var(--sp-3); padding: var(--sp-3) var(--sp-4) }
+  .kd-rooms__rate { grid-area: 1 / 2 }
+  .kd-track { grid-area: 2 / 1 / auto / -1; height: 12px }
+  .kd-rooms__name { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 var(--sp-2) }
+  .kd-rooms__sure { grid-area: 3 / 1 / auto / -1; display: flex; justify-content: space-between; font-size: var(--fs-12); text-align: left }
+  .kd-line__rate > small { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
+  .kd-q__top h2 { flex: 1 0 100% }
+  .kd-q__top .segments { flex: 1 1 100% }
+  .kd-q__top .segments button { flex: 1; min-width: 0 }
+  .kd-q__top :is(.segments button, select), .kd-q__share, .kd-q__more { min-height: 44px }
+  .kd-q__top select, .kd-q__share { flex: 1 1 0; justify-content: center }
+  .kd-q__more { width: 100%; justify-content: center }
+  .kd-lines__head { display: none }
+  .kd-lines .kd-line { grid-template-columns: minmax(0, 1fr) auto; gap: 5px var(--sp-3); padding: 11px var(--sp-4) }
+  .has-place .kd-line { grid-template-columns: 30px minmax(0, 1fr) auto }
+  .kd-line__place { grid-row: 1 / 4 }
+  .kd-line__place .cb-tie { margin: 0 }
+  .kd-line .kd-stack { grid-column: 1 / -1; grid-row: 2; height: 8px }
+  .kd-line .kd-line__full { grid-row: 3; grid-column: 1; text-align: left }
+  .has-place .kd-line :is(.kd-stack, .kd-line__full) { grid-column-start: 2 }
+  .kd-line :is(.kd-line__full, .kd-line__games) { color: var(--muted); font-size: var(--fs-12) }
+  .kd-line__games { grid-row: 3; grid-column: -2 }
+  .kd-line :is(.kd-line__full, .kd-line__games) > small { font-size: inherit }
+  .kd-line__name k-art { --art-h: 26px }
+  .kd-more { min-height: 44px }
+}
+/* 会进什么房 below 科比队列: room above it, and its choice of time as wide as its words need */
+#extra > .kd-title:first-child, #results .pages ~ .kd-title, #extra .kd-title:first-child { margin-top: var(--sp-6) }
+.kd-title > .segments { flex: none; width: auto }
+.kd-title > .segments button { padding-inline: 14px; white-space: nowrap }

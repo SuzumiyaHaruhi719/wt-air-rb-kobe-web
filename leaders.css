@@ -1,0 +1,63 @@
+/* 科比排行榜 of 吃肉 (board.js): the switch at the top of the page, its conditions, the first of every BR, the ranking. */
+.kobe-switch { margin-top: var(--sp-3); }
+.kobe-switch[hidden] { display: none }
+:root[data-board] #sidebar { display: none }
+:root[data-board] #workspace > .workspace > * { grid-column: 1 / -1 }
+.top .ranking-title { margin-top: var(--sp-5); align-items: center }
+/* Wide pages: the ranking with the first of every BR beside it, so no row is mostly empty. */
+@media (min-width: 1180px) {
+  .top__pair { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: var(--sp-5); align-items: start }
+  .top__pair .top__firsts { grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)) }
+}
+.top__bar { display: flex; align-items: flex-end; flex-wrap: wrap; gap: var(--sp-3) var(--sp-4); padding: var(--sp-3) var(--sp-4) }
+.top__range { display: flex; gap: var(--sp-2) }
+.top__field { display: flex; flex-direction: column; gap: 4px; min-width: 0; font-size: var(--fs-13); color: var(--muted) }
+.top__field select { width: auto; min-width: 96px; min-height: 40px }
+.top__field .segments button { min-width: 68px; min-height: 40px; white-space: nowrap }
+.top__firsts { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: var(--sp-2); list-style: none; margin: var(--sp-2) 0 0; padding: 0 }
+.top__firsts li { display: flex; min-width: 0 }
+.top__firsts button { display: flex; flex-direction: column; align-items: center; gap: 2px; width: 100%; padding: var(--sp-2); border: 0; background: var(--surface); color: var(--text); font: inherit; text-align: center; cursor: pointer; transition: background var(--dur-fast) }
+.top__firsts button:hover { background: var(--surface-2) }
+.top__firsts button:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px }
+.top__firsts b { font: 600 var(--fs-13)/1.3 var(--font-tech); color: var(--muted) }
+.top__firsts small { font-size: 12px; line-height: 1.35; color: var(--body); overflow-wrap: anywhere }
+.top__firsts strong { margin-top: auto; font: 700 18px/1.2 var(--font-tech); font-variant-numeric: tabular-nums }
+.top__flags { display: flex; justify-content: center; flex-wrap: wrap; gap: 3px; min-height: 12px }
+.top__flags .flag, .leaders__name .flag { width: 18px; height: 12px; flex: none }
+.leaders__note { margin: var(--sp-2) 0 0; font-size: var(--fs-13); color: var(--muted) }
+.leaders__list { list-style: none; margin: var(--sp-2) 0 0; padding: 0 }
+.leaders__list li + li { border-top: 1px solid var(--line) }
+.leaders__row { display: flex; align-items: center; gap: var(--sp-3); width: 100%; min-height: 60px; padding: var(--sp-2) var(--sp-4); border: 0; background: none; color: var(--text); font: inherit; text-align: left; cursor: pointer; transition: background var(--dur-fast) }
+.leaders__row:hover { background: var(--surface-2) }
+.leaders__row:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px }
+.leaders__place { flex: 0 0 34px; font: 600 var(--fs-16)/1.2 var(--font-tech); font-variant-numeric: tabular-nums; text-align: center }
+.leaders__place small { display: block; font: 400 11px/1.3 var(--font-sans); color: var(--muted) }
+.leaders__art { --art-h: 40px; flex: none }
+.leaders__name { flex: 1 1 0; min-width: 0 }
+.leaders__name b { display: block; font-weight: 600; overflow-wrap: anywhere }
+.leaders__name small { display: flex; align-items: center; flex-wrap: wrap; gap: 4px; font-size: var(--fs-13); color: var(--body) }
+.leaders__rate { flex: none; text-align: right; font-variant-numeric: tabular-nums }
+.leaders__rate b { display: block; font: 700 22px/1.15 var(--font-tech) }
+.leaders__rate small { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 0 var(--sp-3); font-size: var(--fs-13); color: var(--muted) }
+.leaders__more { margin-top: var(--sp-3) }
+@media (max-width: 640px) {
+  .kobe-switch { width: 100% }
+  .kobe-switch button { flex: 1 }
+  .top__field select, .top__field .segments button, .leaders__more { min-height: 44px }
+  .top__bar { gap: var(--sp-2) var(--sp-3); padding: var(--sp-3) }
+  .top__range, .top__field { flex: 1 1 40% }
+  .top__range { flex-basis: 100% }
+  .top__range .top__field { flex: 1 }
+  .top__field select { width: 100%; min-width: 0 }
+  .top__field:has(.segments) { flex-basis: 40% }
+  .top__field:has([data-set="btab"]) { flex-basis: 100% }
+  .top__field .segments button { min-width: 0; padding-inline: 4px }
+  .top__field .segments button { flex: 1 }
+  .top__firsts { grid-template-columns: repeat(auto-fill, minmax(78px, 1fr)); gap: 4px }
+  .top__firsts button { padding: 6px 2px }
+  .top__firsts strong { font-size: 16px }
+  .leaders__more { width: 100%; justify-content: center }
+  .leaders__row { gap: var(--sp-2); padding-inline: var(--sp-3) }
+  .leaders__art { --art-h: 28px }
+  .leaders__rate small { flex-direction: column; font-size: 12px }
+}

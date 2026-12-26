@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#111111">
+  <title>TSS 空战赛事 · KOBE Air RB</title>
+  <link rel="icon" type="image/svg+xml" href="./logo.svg">
+  <style>@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto } }</style>
+  <script>/* 空战 or 陆战, before the first paint. The address says it; else this step of the history, this tab, the last choice (site-nav.js, readSide). */
+function kobeSide(){var b,l=location,p=/([\w-]+)\.html$/.exec(l.pathname),h=/^#(\w+)\??(.*)/.exec(l.hash)||[],q=h[2],s="";try{s=(history.state||{}).side||sessionStorage.getItem("kobe_side")||localStorage.getItem("kobe_side")}catch(e){}p=p&&p[1]!="index"?p[1]:h[1]||"kobe";if(p=="squadron"||p=="ground-tss"||q&&/(^|&)(battle=ground|board=ground)(&|$)/.test(q))s="ground";else if(q||/^(avoid|data|tactical|tss|event)$/.test(p)||/[?&]ev=/.test(l.search))s="air";else if(b=/[?&]battle=(air|ground)(&|$)/.exec(l.search))s=b[1];return s=="ground"?s:"air"}
+/* What this browser knows to be published stands in the list from the first paint (site-nav.js, markSquadron). */
+try{["sqb","gtss","gavoid"].forEach(function(k){if(localStorage.getItem("kobe_"+k)=="1")document.documentElement.classList.add("has-"+k)})}catch(e){}
+document.documentElement.dataset.side=kobeSide()</script>
+  <script>/* Before the first paint: the visitor's accent colour (same rules as accentTokens() in site-nav.js, compared in test_accent.cjs) and the hand-over from the previous page. */
+(function(d,s){try{var h=localStorage.getItem("kobe_accent");if(/^#[0-9a-f]{6}$/i.test(h)&&h.toLowerCase()!="#fff100"){var v=[1,3,5].map(function(i){return parseInt(h.substr(i,2),16)}),L=function(c){c=c.map(function(x){x/=255;return x<=.04045?x/12.92:Math.pow((x+.055)/1.055,2.4)});return .2126*c[0]+.7152*c[1]+.0722*c[2]+.05},M=function(b,t){return v.map(function(x){return Math.round(x+(b-x)*t)})},g=255/(Math.max.apply(0,v)||255),w=v,X=function(c){return"#"+c.map(function(x){return(256+x).toString(16).slice(1)}).join("")},c=v,n=0;while(L(c)/.0637<3&&n<80){n++;v=w.map(function(x){return x*g});c=n<41?w.map(function(x){return Math.round(x*(1+(g-1)*n/40))}):M(255,(n-40)/40)}v=c;var k=L(c)/.05152>=1.05/L(c),r="rgb("+c.join(" ")+" / ",o={"":X(c),"-strong":X(M(k?255:5,.12)),"-bg":r+"0.08)","-edge":r+"0.45)"};for(var a in o)s.setProperty("--accent"+a,o[a]);s.setProperty("--on-accent",k?"#050505":"#ffffff");s.setProperty("--plate-yellow",o[""])}}catch(e){}
+addEventListener("pagereveal",function(e){var t=e.viewTransition;if(!t)return;var P=["","tactical","tss","squadron","ground-tss","pilot"],I=function(u){return P.indexOf((/([\w-]+)\.html/.exec(u)||[0,""])[1].replace("index",""))},f=null;try{f=JSON.parse(sessionStorage.getItem("kobe.nav.from"))}catch(x){}
+var A=self.navigation&&navigation.activation;s.setProperty("--vt-x",24*Math.sign(I(location.pathname)-I(A&&A.from&&A.from.url||""))+"px");s.setProperty("--vt-top",-(f&&f.y||0)+"px");
+[[".vt-lead",".ui-insight,.pd-say,.answer"],[".vt-panel",".combos,.cb-table,.ui-skel,.deck"]].forEach(function(p){var q=document.querySelector("main "+p[1].split(",").join(",main "));if(q&&!document.querySelector(p[0]))q.classList.add(p[0].slice(1))});
+d.classList.add("vt-to");var z=function(){d.classList.remove("vt-to");["--vt-x","--vt-top"].forEach(function(p){s.removeProperty(p)})};d.kobeArrival=t.finished.then(z,z)})})(document.documentElement,document.documentElement.style)</script>
+  <link rel="stylesheet" href="./site-nav.css?v=ia-7">
+  <link rel="stylesheet" href="./tss.css?v=ia-2">
+  <link rel="stylesheet" href="./share-card.css?v=ia-1" data-share-card>
+  <script defer src="./site-nav.js?v=ia-7"></script>
+  <script defer src="./unit-art.js?v=ia-7"></script>
+  <script defer src="./wtcb-toolbar.js?v=ia-1"></script>
+  <script defer src="./tss_engine.js"></script>
+  <script defer src="./tss-teams.js?v=next-1"></script>
+  <script defer src="./tss_ui.js?v=ia-10"></script>
+  <link rel="stylesheet" href="./look.css?v=ia-9">
+</head>
+<body>
+  <header class="site-header" data-site-header data-active="tss">
+    <div class="site-header__inner">
+      <a class="site-skip" href="#main">跳到正文</a><a class="site-brand" href="./#kobe" aria-label="KOBE 首页"><img class="site-brand__logo" src="./logo.svg" width="26" height="26" alt=""><span class="site-brand__word">KOBE</span></a>
+      <div class="site-side" role="group" aria-label="看空战还是陆战"><button type="button" data-side-set="air" aria-pressed="true"><k-art unit="su_30sm" aria-hidden="true"></k-art><span>空战</span></button><button type="button" data-side-set="ground" aria-pressed="false"><k-art unit="ussr_t_80bvm" aria-hidden="true"></k-art><span>陆战</span></button></div><nav class="site-dir" aria-label="页面"><section data-at="air" aria-label="空战"><a data-key="kobe" href="./#kobe" title="会进什么房，怎么排最容易吃肉"><svg class="site-nav__icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="M8 1v2.5M8 12.5V15M1 8h2.5M12.5 8H15"/><circle cx="8" cy="8" r="1.4"/></svg>吃肉</a><a data-key="avoid" href="./#avoid?battle=air" title="怎么排最不容易遇到天敌"><svg class="site-nav__icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6 2.8 3.8v4.1c0 3.4 2.2 5.7 5.2 6.6 3-.9 5.2-3.2 5.2-6.6V3.8L8 1.6Z"/></svg>避开天敌</a><a data-key="combat" href="./#combat" title="谁更强：战绩和 K/D 排行"><svg class="site-nav__icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 13.5V9.5M6.2 13.5V6M9.8 13.5V3.5M13.5 13.5V7.5"/></svg>强度榜</a><a data-key="tactical" href="./tactical.html" title="每张空战地图该怎么飞"><svg class="site-nav__icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M1.8 3.6 5.8 2l4.4 1.6 4-1.6v10.4L10.2 14 5.8 12.4l-4 1.6V3.6Z"/><path d="M5.8 2v10.4M10.2 3.6V14"/></svg>战术地图</a><a data-key="tss" class="is-on" href="./tss.html" title="TSS 空战锦标赛的对阵和数据"><svg class="site-nav__icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 2.5h7v3.2a3.5 3.5 0 0 1-7 0V2.5Z"/><path d="M4.5 3.8H2.6v1.3a2.2 2.2 0 0 0 2 2.2M11.5 3.8h1.9v1.3a2.2 2.2 0 0 1-2 2.2M8 9.2v3M5.3 13.5h5.4"/></svg>TSS 赛事</a><a data-key="pilot" href="./pilot.html" title="查一名飞行员或一个联队"><svg class="site-nav__icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="5.2" r="2.6"/><path d="M2.4 13.4c.5-2.4 2.3-3.8 4.6-3.8 1 0 1.9.2 2.6.7"/><circle cx="11.8" cy="11.5" r="2.1"/><path d="m13.3 13 1.4 1.4"/></svg>飞行员</a><a data-key="viewer" href="https://suzumiyaharuhi719.github.io/kobe-viewer/" title="打开 WTCB / ACMI 录像，在网页里看"><svg class="site-nav__icon" viewBox="0 0 16 16" aria-hidden="true"><rect x="1.75" y="2.5" width="12.5" height="9" rx="1.5"/><path d="M5.5 14h5M8 11.5V14"/><path d="M6.75 5.25v3.5L9.75 7Z"/></svg>回放</a></section><section data-at="ground" aria-label="陆战"><a data-key="kobe" href="./#kobe?battle=ground" title="会进什么房，怎么排最容易吃肉"><svg class="site-nav__icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="M8 1v2.5M8 12.5V15M1 8h2.5M12.5 8H15"/><circle cx="8" cy="8" r="1.4"/></svg>吃肉</a><a data-key="avoid" href="./#avoid?battle=ground" title="怎么排最不容易遇到天敌"><svg class="site-nav__icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6 2.8 3.8v4.1c0 3.4 2.2 5.7 5.2 6.6 3-.9 5.2-3.2 5.2-6.6V3.8L8 1.6Z"/></svg>避开天敌</a><a data-key="combat" href="./#combat?board=ground" title="谁更强：战绩和 K/D 排行"><svg class="site-nav__icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 13.5V9.5M6.2 13.5V6M9.8 13.5V3.5M13.5 13.5V7.5"/></svg>强度榜</a><a data-key="squadron" href="./squadron.html" title="联队、选手、载具的成绩和地图热力图"><svg class="site-nav__icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.75 14V2.25l4.5 2.25-4.5 2.25M13.25 14V2.25L8.75 4.5l4.5 2.25"/></svg>联队战</a><a data-key="gtss" href="./ground-tss.html" title="坦克、混合、海战 TSS 赛事"><svg class="site-nav__icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 2.5h7v3.2a3.5 3.5 0 0 1-7 0V2.5Z"/><path d="M4.5 3.8H2.6v1.3a2.2 2.2 0 0 0 2 2.2M11.5 3.8h1.9v1.3a2.2 2.2 0 0 1-2 2.2M8 9.2v3M5.3 13.5h5.4"/></svg>赛事</a><a data-key="pilot" href="./pilot.html" title="查一名飞行员或一个联队"><svg class="site-nav__icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="5.2" r="2.6"/><path d="M2.4 13.4c.5-2.4 2.3-3.8 4.6-3.8 1 0 1.9.2 2.6.7"/><circle cx="11.8" cy="11.5" r="2.1"/><path d="m13.3 13 1.4 1.4"/></svg>飞行员</a><a data-key="viewer" href="https://suzumiyaharuhi719.github.io/kobe-viewer/" title="打开 WTCB / ACMI 录像，在网页里看"><svg class="site-nav__icon" viewBox="0 0 16 16" aria-hidden="true"><rect x="1.75" y="2.5" width="12.5" height="9" rx="1.5"/><path d="M5.5 14h5M8 11.5V14"/><path d="M6.75 5.25v3.5L9.75 7Z"/></svg>回放</a></section></nav>
+      <nav class="site-nav" aria-label="主导航">
+        <a class="site-nav__link" data-nav="kobe" href="./#kobe" title="会进什么房，怎么排最容易吃肉"><svg class="site-nav__icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="M8 1v2.5M8 12.5V15M1 8h2.5M12.5 8H15"/><circle cx="8" cy="8" r="1.4"/></svg><span class="site-nav__label">吃肉</span></a>
+        <a class="site-nav__link" data-nav="avoid" href="./#avoid?battle=air" title="怎么排最不容易遇到天敌"><svg class="site-nav__icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.6 2.8 3.8v4.1c0 3.4 2.2 5.7 5.2 6.6 3-.9 5.2-3.2 5.2-6.6V3.8L8 1.6Z"/></svg><span class="site-nav__label">避开天敌</span></a>
+        <a class="site-nav__link" data-nav="combat" href="./#combat" title="谁更强：战绩和 K/D 排行"><svg class="site-nav__icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 13.5V9.5M6.2 13.5V6M9.8 13.5V3.5M13.5 13.5V7.5"/></svg><span class="site-nav__label">强度榜</span></a>
+        <a class="site-nav__link" data-nav="tactical" data-side="air" href="./tactical.html" title="每张空战地图该怎么飞"><svg class="site-nav__icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M1.8 3.6 5.8 2l4.4 1.6 4-1.6v10.4L10.2 14 5.8 12.4l-4 1.6V3.6Z"/><path d="M5.8 2v10.4M10.2 3.6V14"/></svg><span class="site-nav__label">战术地图</span></a>
+        <a class="site-nav__link is-active" data-nav="tss" data-side="air" href="./tss.html" title="TSS 空战锦标赛的对阵和数据" aria-current="page"><svg class="site-nav__icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 2.5h7v3.2a3.5 3.5 0 0 1-7 0V2.5Z"/><path d="M4.5 3.8H2.6v1.3a2.2 2.2 0 0 0 2 2.2M11.5 3.8h1.9v1.3a2.2 2.2 0 0 1-2 2.2M8 9.2v3M5.3 13.5h5.4"/></svg><span class="site-nav__label">TSS 赛事</span></a>
+        <a class="site-nav__link" data-nav="squadron" data-side="ground" href="./squadron.html" title="联队、选手、载具的成绩和地图热力图"><svg class="site-nav__icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.75 14V2.25l4.5 2.25-4.5 2.25M13.25 14V2.25L8.75 4.5l4.5 2.25"/></svg><span class="site-nav__label">联队战</span></a>
+        <a class="site-nav__link" data-nav="gtss" data-side="ground" href="./ground-tss.html" title="坦克、混合、海战 TSS 赛事"><svg class="site-nav__icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 2.5h7v3.2a3.5 3.5 0 0 1-7 0V2.5Z"/><path d="M4.5 3.8H2.6v1.3a2.2 2.2 0 0 0 2 2.2M11.5 3.8h1.9v1.3a2.2 2.2 0 0 1-2 2.2M8 9.2v3M5.3 13.5h5.4"/></svg><span class="site-nav__label">赛事</span></a>
+        <a class="site-nav__link" data-nav="pilot" href="./pilot.html" title="查一名飞行员或一个联队"><svg class="site-nav__icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="5.2" r="2.6"/><path d="M2.4 13.4c.5-2.4 2.3-3.8 4.6-3.8 1 0 1.9.2 2.6.7"/><circle cx="11.8" cy="11.5" r="2.1"/><path d="m13.3 13 1.4 1.4"/></svg><span class="site-nav__label">飞行员</span></a>
+        <a class="site-nav__link" data-nav="viewer" href="https://suzumiyaharuhi719.github.io/kobe-viewer/" title="打开 WTCB / ACMI 录像，在网页里看"><svg class="site-nav__icon" viewBox="0 0 16 16" aria-hidden="true"><rect x="1.75" y="2.5" width="12.5" height="9" rx="1.5"/><path d="M5.5 14h5M8 11.5V14"/><path d="M6.75 5.25v3.5L9.75 7Z"/></svg><span class="site-nav__label">回放</span></a>
+      </nav>
+      <div class="site-tools">
+        <span class="site-status" id="siteStatus" data-state="loading" title="数据源与样本规模">
+          <i class="site-status__dot" aria-hidden="true"></i>
+          <span class="site-status__text">正在载入赛事目录…</span>
+        </span>
+        <button type="button" class="site-find" data-site-find aria-haspopup="dialog" aria-label="全站搜索 Ctrl K"><svg class="ui-icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.25"/><path d="m10.2 10.2 3.3 3.3"/></svg><span class="site-find__word" aria-hidden="true">搜索</span></button><button type="button" class="site-accent" data-site-accent aria-haspopup="dialog" aria-expanded="false" aria-label="主题色" title="主题色"><i aria-hidden="true"></i></button><select class="site-tz" id="siteTz" aria-label="显示时区">
+          <option value="Asia/Shanghai">北京时间 (UTC+8)</option>
+          <option value="America/New_York">美东时间 (ET)</option>
+          <option value="Europe/Berlin">中欧时间 (CET)</option>
+          <option value="UTC">UTC (标准时)</option>
+          <option value="local">本地时区</option>
+        </select>
+      </div>
+    </div>
+  </header>
+  <noscript><a href="./pilot.html">飞行员查询</a></noscript>
+  <main id="tss" data-view="events" data-source="./data/tss_combat/index.json">
+    <header class="ui-head page-head"><div class="ef-stage" aria-hidden="true"><i class="ef-wedge"></i><i class="ef-slash"></i></div><k-art class="head-art" aria-hidden="true" hidden></k-art><div class="head-answer"><span class="head-answer__label"></span><data></data><span class="head-answer__note"></span></div><h1>TSS 空战锦标赛</h1><p class="ui-head__meta">正在载入赛事目录</p></header>
+    <div class="ui-skel" role="status" aria-label="正在载入赛事目录" style="--skel-h:52px"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </main>
+  <footer class="site-footer">
+    <span class="site-footer__note">TSS 空战锦标赛的赛果、对局回放和战绩。只统计能核验的录像。</span>
+    <span class="site-footer__sync" id="siteFooterSync"></span>
+  </footer>
+</body>
+</html>

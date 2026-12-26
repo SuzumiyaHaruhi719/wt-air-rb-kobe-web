@@ -1,0 +1,5228 @@
+{
+  "avatars": {
+    "usa": [
+      "usa_modern_01",
+      "fem_us_modern_01",
+      "richard_bong"
+    ],
+    "ussr": [
+      "ussr_modern_01",
+      "fem_ru_modern_01",
+      "lydia_litvyak"
+    ],
+    "germany": [
+      "ger_modern_01",
+      "fem_ger_modern_01",
+      "luftwaffe_pilot"
+    ],
+    "britain": [
+      "uk_modern_01",
+      "fem_uk_modern_01",
+      "bader"
+    ],
+    "japan": [
+      "jp_modern_01",
+      "fem_jp_modern_01",
+      "jp_01"
+    ],
+    "china": [
+      "cn_modern_01",
+      "fem_cn_modern_01",
+      "cn_01"
+    ],
+    "italy": [
+      "it_modern_01",
+      "fem_it_modern_01",
+      "italian_fighter_pilot"
+    ],
+    "france": [
+      "fr_modern_01",
+      "fem_fr_modern_01",
+      "marcel_albert"
+    ],
+    "sweden": [
+      "sw_modern_01",
+      "fem_sw_modern_01",
+      "sw_01"
+    ],
+    "israel": [
+      "il_modern_01",
+      "fem_il_modern_01",
+      "il_01"
+    ],
+    "cardicons": [
+      "cardicon_01",
+      "cardicon_02",
+      "cardicon_03",
+      "cardicon_04",
+      "cardicon_05",
+      "cardicon_06",
+      "cardicon_07",
+      "cardicon_08",
+      "cardicon_09",
+      "cardicon_10",
+      "cardicon_11",
+      "cardicon_12",
+      "cardicon_13",
+      "cardicon_14",
+      "cardicon_15",
+      "cardicon_16",
+      "cardicon_17",
+      "cardicon_18",
+      "cardicon_19",
+      "cardicon_20",
+      "cardicon_21",
+      "cardicon_22",
+      "cardicon_23",
+      "cardicon_24",
+      "cardicon_25",
+      "cardicon_26",
+      "cardicon_27",
+      "cardicon_28",
+      "cardicon_28_panfilovcev",
+      "cardicon_29",
+      "cardicon_30",
+      "cardicon_31",
+      "cardicon_32",
+      "cardicon_33",
+      "cardicon_33_animal",
+      "cardicon_34",
+      "cardicon_34_animal",
+      "cardicon_abrams",
+      "cardicon_afro_01",
+      "cardicon_afro_02",
+      "cardicon_afro_03",
+      "cardicon_afro_04",
+      "cardicon_afro_05",
+      "cardicon_afro_06",
+      "cardicon_alexandra_samusenko",
+      "cardicon_ancient_slav",
+      "cardicon_area88_boris",
+      "cardicon_area88_greggates",
+      "cardicon_area88_gustav",
+      "cardicon_area88_helicopterpilot",
+      "cardicon_area88_kimaba",
+      "cardicon_area88_kitoriparvaneh",
+      "cardicon_area88_makotoshinjo",
+      "cardicon_area88_mccoy",
+      "cardicon_area88_mickeysimon",
+      "cardicon_area88_roundel",
+      "cardicon_area88_sakivashtar",
+      "cardicon_area88_satorukanzaki",
+      "cardicon_area88_shinkazama",
+      "cardicon_armored_apex_man",
+      "cardicon_armored_apex_woman",
+      "cardicon_arthur_waller",
+      "cardicon_assault",
+      "cardicon_atomic_thunder_left",
+      "cardicon_atomic_thunder_right",
+      "cardicon_auctioneer",
+      "cardicon_australia_day_2025",
+      "cardicon_avigdor_ben_gal",
+      "cardicon_badanov",
+      "cardicon_bader",
+      "cardicon_bot",
+      "cardicon_brazhnikov",
+      "cardicon_bundeswehr_infantryman",
+      "cardicon_centurion",
+      "cardicon_ch_special_forces",
+      "cardicon_charles_carpenter",
+      "cardicon_charles_upham",
+      "cardicon_chester_nimitz",
+      "cardicon_chinese_military",
+      "cardicon_cn_01",
+      "cardicon_cn_02",
+      "cardicon_cn_modern_01",
+      "cardicon_colin_gray",
+      "cardicon_combat",
+      "cardicon_combat_exoskeleton",
+      "cardicon_cosmonaut_ussr_01",
+      "cardicon_david_currie",
+      "cardicon_default",
+      "cardicon_desert_01",
+      "cardicon_desert_02",
+      "cardicon_desert_03",
+      "cardicon_desert_cinnamon_01",
+      "cardicon_desert_cinnamon_02",
+      "cardicon_desert_cinnamon_03",
+      "cardicon_desmond_doss",
+      "cardicon_dmitry_osatyuk",
+      "cardicon_dobrinya",
+      "cardicon_dogfighting_pilot",
+      "cardicon_douglas_macarthur",
+      "cardicon_edgar",
+      "cardicon_elsa",
+      "cardicon_emily",
+      "cardicon_esmonde",
+      "cardicon_esport_drops",
+      "cardicon_esportsman",
+      "cardicon_experienced_shooter",
+      "cardicon_fem_01",
+      "cardicon_fem_02",
+      "cardicon_fem_03",
+      "cardicon_fem_04",
+      "cardicon_fem_05",
+      "cardicon_fem_06",
+      "cardicon_fem_07",
+      "cardicon_fem_08",
+      "cardicon_fem_cn_modern_01",
+      "cardicon_fem_fr_modern_01",
+      "cardicon_fem_ger_modern_01",
+      "cardicon_fem_heli_il_modern_01",
+      "cardicon_fem_heli_it_modern_01",
+      "cardicon_fem_heli_sw_modern_01",
+      "cardicon_fem_il_modern_01",
+      "cardicon_fem_it_modern_01",
+      "cardicon_fem_jp_modern_01",
+      "cardicon_fem_ru_modern_01",
+      "cardicon_fem_sw_modern_01",
+      "cardicon_fem_tanker_sw_01",
+      "cardicon_fem_uk_modern_01",
+      "cardicon_fem_us_modern_01",
+      "cardicon_flametrooper",
+      "cardicon_football_fan",
+      "cardicon_football_marathon_2023",
+      "cardicon_football_marathon_2024",
+      "cardicon_fr_01",
+      "cardicon_fr_02",
+      "cardicon_fr_captain_cruiser",
+      "cardicon_fr_legioner",
+      "cardicon_fr_modern_01",
+      "cardicon_fr_sapper",
+      "cardicon_francis_sherman_currey",
+      "cardicon_gasmask",
+      "cardicon_general_01",
+      "cardicon_general_02",
+      "cardicon_general_03",
+      "cardicon_general_04",
+      "cardicon_general_05",
+      "cardicon_general_06",
+      "cardicon_ger_modern_01",
+      "cardicon_gerard_roop",
+      "cardicon_germ_tanker_gw",
+      "cardicon_golovachev",
+      "cardicon_gregory_boyington",
+      "cardicon_heli_cn_modern_01",
+      "cardicon_heli_fr_modern_01",
+      "cardicon_heli_ger_modern_01",
+      "cardicon_heli_jp_modern_01",
+      "cardicon_heli_uk_modern_01",
+      "cardicon_heli_us_modern_01",
+      "cardicon_heli_ussr_modern_01",
+      "cardicon_hobart",
+      "cardicon_horatio_nelson",
+      "cardicon_how_to_fly",
+      "cardicon_hussar",
+      "cardicon_il_01",
+      "cardicon_il_02",
+      "cardicon_il_modern_01",
+      "cardicon_ind_pilot_mk",
+      "cardicon_it_01",
+      "cardicon_it_02",
+      "cardicon_it_modern_01",
+      "cardicon_italian_fighter_pilot",
+      "cardicon_jalil_zandi",
+      "cardicon_james_gavin",
+      "cardicon_jan_zumbach",
+      "cardicon_john_basilone",
+      "cardicon_john_campbell",
+      "cardicon_john_lavarack",
+      "cardicon_jp_01",
+      "cardicon_jp_02",
+      "cardicon_jp_03",
+      "cardicon_jp_modern_01",
+      "cardicon_kate",
+      "cardicon_konev",
+      "cardicon_konstantin_olshansky",
+      "cardicon_kosmodemyansky",
+      "cardicon_kovzan",
+      "cardicon_legioner",
+      "cardicon_leo_major",
+      "cardicon_lev_roshchin",
+      "cardicon_ling",
+      "cardicon_lizard",
+      "cardicon_loot_carrier_driver",
+      "cardicon_luftwaffe_pilot",
+      "cardicon_lydia_litvyak",
+      "cardicon_lydia_litvyak_2",
+      "cardicon_mackensen",
+      "cardicon_marcario_garcia",
+      "cardicon_marcel_albert",
+      "cardicon_mariya",
+      "cardicon_marmaduke",
+      "cardicon_matsievich",
+      "cardicon_meliton_kantaria",
+      "cardicon_metal_santa",
+      "cardicon_mikhail_egorov",
+      "cardicon_mikhailova",
+      "cardicon_motolady",
+      "cardicon_nataliya_meklin",
+      "cardicon_neustroev",
+      "cardicon_newyear_23",
+      "cardicon_night_pilot",
+      "cardicon_night_soldier",
+      "cardicon_nikolai_gastello",
+      "cardicon_norman_schwarzkopf",
+      "cardicon_option",
+      "cardicon_paddy_mayne",
+      "cardicon_panfilov",
+      "cardicon_paratrooper",
+      "cardicon_pilot_ovechkin",
+      "cardicon_poddubny",
+      "cardicon_pyotr_pilyutov",
+      "cardicon_raymond_dronne",
+      "cardicon_reginald_mitchell",
+      "cardicon_richard_bong",
+      "cardicon_richard_winters",
+      "cardicon_robert_tuck",
+      "cardicon_roosevelt",
+      "cardicon_rosa_shanina",
+      "cardicon_royal_guardsman",
+      "cardicon_sailor_france_01",
+      "cardicon_sailor_france_02",
+      "cardicon_sailor_france_03",
+      "cardicon_sailor_france_04",
+      "cardicon_sailor_france_05",
+      "cardicon_sailor_germany_01",
+      "cardicon_sailor_germany_02",
+      "cardicon_sailor_germany_03",
+      "cardicon_sailor_germany_04",
+      "cardicon_sailor_germany_05",
+      "cardicon_sailor_italy_01",
+      "cardicon_sailor_italy_02",
+      "cardicon_sailor_italy_03",
+      "cardicon_sailor_italy_04",
+      "cardicon_sailor_italy_05",
+      "cardicon_sailor_italy_06",
+      "cardicon_sailor_japan_01",
+      "cardicon_sailor_japan_02",
+      "cardicon_sailor_japan_03",
+      "cardicon_sailor_japan_04",
+      "cardicon_sailor_japan_05",
+      "cardicon_sailor_uk_01",
+      "cardicon_sailor_uk_02",
+      "cardicon_sailor_uk_03",
+      "cardicon_sailor_uk_04",
+      "cardicon_sailor_uk_05",
+      "cardicon_sailor_usa_01",
+      "cardicon_sailor_usa_02",
+      "cardicon_sailor_usa_03",
+      "cardicon_sailor_usa_04",
+      "cardicon_sailor_usa_05",
+      "cardicon_sailor_ussr_01",
+      "cardicon_sailor_ussr_02",
+      "cardicon_sailor_ussr_03",
+      "cardicon_sailor_ussr_04",
+      "cardicon_sailor_ussr_05",
+      "cardicon_sailor_ussr_06",
+      "cardicon_santa_claus",
+      "cardicon_sorokin",
+      "cardicon_steve_pisanos",
+      "cardicon_strikemaster_pilot",
+      "cardicon_sw_01",
+      "cardicon_sw_famale",
+      "cardicon_sw_modern_01",
+      "cardicon_swimmer",
+      "cardicon_tanker_cn_01",
+      "cardicon_tanker_cn_02",
+      "cardicon_tanker_cn_modern_01",
+      "cardicon_tanker_fr_01",
+      "cardicon_tanker_fr_02",
+      "cardicon_tanker_fr_modern_01",
+      "cardicon_tanker_ger_01",
+      "cardicon_tanker_ger_02",
+      "cardicon_tanker_ger_03",
+      "cardicon_tanker_ger_04",
+      "cardicon_tanker_ger_05",
+      "cardicon_tanker_ger_06",
+      "cardicon_tanker_ger_07",
+      "cardicon_tanker_ger_08",
+      "cardicon_tanker_ger_modern_01",
+      "cardicon_tanker_il_01",
+      "cardicon_tanker_il_02",
+      "cardicon_tanker_il_modern_01",
+      "cardicon_tanker_it_01",
+      "cardicon_tanker_it_02",
+      "cardicon_tanker_it_03",
+      "cardicon_tanker_it_04",
+      "cardicon_tanker_it_modern_01",
+      "cardicon_tanker_jp_01",
+      "cardicon_tanker_jp_02",
+      "cardicon_tanker_jp_modern_01",
+      "cardicon_tanker_sw_01",
+      "cardicon_tanker_sw_modern_01",
+      "cardicon_tanker_sw_modern_02",
+      "cardicon_tanker_uk_01",
+      "cardicon_tanker_uk_02",
+      "cardicon_tanker_uk_03",
+      "cardicon_tanker_uk_04",
+      "cardicon_tanker_uk_modern_01",
+      "cardicon_tanker_us_01",
+      "cardicon_tanker_us_02",
+      "cardicon_tanker_us_03",
+      "cardicon_tanker_us_04",
+      "cardicon_tanker_us_05",
+      "cardicon_tanker_us_06",
+      "cardicon_tanker_us_07",
+      "cardicon_tanker_us_modern_01",
+      "cardicon_tanker_us_p",
+      "cardicon_tanker_ussr_01",
+      "cardicon_tanker_ussr_02",
+      "cardicon_tanker_ussr_03",
+      "cardicon_tanker_ussr_04",
+      "cardicon_tanker_ussr_05",
+      "cardicon_tanker_ussr_06",
+      "cardicon_tanker_ussr_07",
+      "cardicon_tanker_ussr_modern_01",
+      "cardicon_test_driver",
+      "cardicon_thunder_league_01",
+      "cardicon_thunder_league_02",
+      "cardicon_thunder_league_03",
+      "cardicon_uboat_captain",
+      "cardicon_uk_modern_01",
+      "cardicon_us_navy_commander",
+      "cardicon_usa_modern_01",
+      "cardicon_usagi",
+      "cardicon_ussr_modern_01",
+      "cardicon_william_shomo",
+      "cardicon_wilson",
+      "cardicon_winter_marathon_2024",
+      "cardicon_winter_marathon_2025",
+      "cardicon_woman_scout",
+      "cardicon_wtm_bday_26_pilot",
+      "cardicon_wtm_bday_26_sailor",
+      "cardicon_wtm_bday_26_tanker",
+      "cardicon_wtm_jp_tanker_early_access"
+    ]
+  },
+  "titles": {
+    "01_01_ny_2018_air_5_streak": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 11 个敌方玩家载具（历史模式 x4，全真模式 x6）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx6)"
+    ],
+    "01_01_ny_2018_tank_5_streak": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 11 个敌方玩家载具（历史模式 x2，全真模式 x3）",
+      "▔ Destroy 11 player-controlled vehicles using tank in 1 battle (RBx2, SBx3)"
+    ],
+    "01_01_winter_2020_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "01_01_winter_2020_air_5_streak": [
+      "▍ 助攻 10 次",
+      "▍ Assisted allies in destroying enemy vehicles 10 times"
+    ],
+    "01_01_winter_2020_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "01_01_winter_2020_tank_5_streak": [
+      "▔ 助攻 30 次",
+      "▔ Assisted allies in destroying enemy vehicles 30 times"
+    ],
+    "01_02_worldwar_season_2_5_streak": [
+      "╫ 在一场战斗中摧毁 10 辆玩家载具（或在所属联队的战斗中摧毁 5 辆玩家载具）",
+      "╫ Destroy 10 enemy player-controlled vehicles in one battle (or 5 as a participating member of a squadron)"
+    ],
+    "01_08_summer_2017_air_5_streak": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 11 个敌方玩家载具（历史模式 x4，全真模式 x6）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx6)"
+    ],
+    "01_08_summer_2017_tank_5_streak": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 11 个敌方玩家载具（历史模式 x2，全真模式 x3）",
+      "▔ Destroy 11 player-controlled vehicles using tank in 1 battle (RBx2, SBx3)"
+    ],
+    "02_01_new_year_2019_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "02_01_new_year_2019_air_5_streak": [
+      "▍ 助攻 6 次",
+      "▍ Assisted allies in destroying enemy vehicles 6 times"
+    ],
+    "02_01_new_year_2019_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "02_01_new_year_2019_tank_5_streak": [
+      "▔ 助攻 25 次",
+      "▔ Assisted allies in destroying enemy vehicles 25 times"
+    ],
+    "02_05_chronicle_2017_air_5_1": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 10 个敌方玩家载具（历史模式 x4，全真模式 x5）",
+      "▍ Destroy 10 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx5)"
+    ],
+    "02_05_chronicle_2017_tank_5_1": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 12 个敌方玩家载具（历史模式 x2，全真模式 x4）",
+      "▔ Destroy 12 player-controlled vehicles using tank in 1 battle (RBx2, SBx4)"
+    ],
+    "02_05_chronicle_2018_air_5_streak": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 11 个敌方玩家载具（历史模式 x4，全真模式 x6）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx6)"
+    ],
+    "02_05_chronicle_2018_tank_5_streak": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 11 个敌方玩家载具（历史模式 x2，全真模式 x3）",
+      "▔ Destroy 11 player-controlled vehicles using tank in 1 battle (RBx2, SBx3)"
+    ],
+    "02_08_summer_2019_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "02_08_summer_2019_air_5_streak": [
+      "▍ 助攻 7 次",
+      "▍ Assisted allies in destroying enemy vehicles 7 times"
+    ],
+    "02_08_summer_2019_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "02_08_summer_2019_tank_5_streak": [
+      "▔ 助攻 25 次",
+      "▔ Assisted allies in destroying enemy vehicles 25 times"
+    ],
+    "02_09_summer_2018_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "02_09_summer_2018_air_5_streak": [
+      "▍ 助攻 20 次",
+      "▍ Assisted allies in destroying enemy vehicles 20 times"
+    ],
+    "02_09_summer_2018_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "02_09_summer_2018_tank_5_streak": [
+      "▔ 助攻 20 次",
+      "▔ Assisted allies in destroying enemy vehicles 20 times"
+    ],
+    "03_01_ny_2018_air_5_streak": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 11 个敌方玩家载具（历史模式 x4，全真模式 x6）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx6)"
+    ],
+    "03_01_ny_2018_tank_5_streak": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 11 个敌方玩家载具（历史模式 x2，全真模式 x3）",
+      "▔ Destroy 11 player-controlled vehicles using tank in 1 battle (RBx2, SBx3)"
+    ],
+    "03_01_winter_2020_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "03_01_winter_2020_air_5_streak": [
+      "▍ 助攻 10 次",
+      "▍ Assisted allies in destroying enemy vehicles 10 times"
+    ],
+    "03_01_winter_2020_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "03_01_winter_2020_tank_5_streak": [
+      "▔ 助攻 30 次",
+      "▔ Assisted allies in destroying enemy vehicles 30 times"
+    ],
+    "03_02_worldwar_season_2_5_streak": [
+      "╫ 在一场战斗中摧毁 10 辆玩家载具（或在所属联队的战斗中摧毁 5 辆玩家载具）",
+      "╫ Destroy 10 enemy player-controlled vehicles in one battle (or 5 as a participating member of a squadron)"
+    ],
+    "03_08_summer_2017_air_5_streak": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 11 个敌方玩家载具（历史模式 x4，全真模式 x6）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx6)"
+    ],
+    "03_08_summer_2017_tank_5_streak": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 11 个敌方玩家载具（历史模式 x2，全真模式 x3）",
+      "▔ Destroy 11 player-controlled vehicles using tank in 1 battle (RBx2, SBx3)"
+    ],
+    "04_01_new_year_2019_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "04_01_new_year_2019_air_5_streak": [
+      "▍ 助攻 6 次",
+      "▍ Assisted allies in destroying enemy vehicles 6 times"
+    ],
+    "04_01_new_year_2019_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "04_01_new_year_2019_tank_5_streak": [
+      "▔ 助攻 25 次",
+      "▔ Assisted allies in destroying enemy vehicles 25 times"
+    ],
+    "04_05_chronicle_2017_air_5_1": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 10 个敌方玩家载具（历史模式 x4，全真模式 x5）",
+      "▍ Destroy 10 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx5)"
+    ],
+    "04_05_chronicle_2017_tank_5_1": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 12 个敌方玩家载具（历史模式 x2，全真模式 x4）",
+      "▔ Destroy 12 player-controlled vehicles using tank in 1 battle (RBx2, SBx4)"
+    ],
+    "04_05_chronicle_2018_air_5_streak": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 11 个敌方玩家载具（历史模式 x4，全真模式 x6）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx6)"
+    ],
+    "04_05_chronicle_2018_tank_5_streak": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 11 个敌方玩家载具（历史模式 x2，全真模式 x3）",
+      "▔ Destroy 11 player-controlled vehicles using tank in 1 battle (RBx2, SBx3)"
+    ],
+    "04_08_summer_2019_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "04_08_summer_2019_air_5_streak": [
+      "▍ 助攻 7 次",
+      "▍ Assisted allies in destroying enemy vehicles 7 times"
+    ],
+    "04_08_summer_2019_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "04_08_summer_2019_tank_5_streak": [
+      "▔ 助攻 25 次",
+      "▔ Assisted allies in destroying enemy vehicles 25 times"
+    ],
+    "04_09_summer_2018_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "04_09_summer_2018_air_5_streak": [
+      "▍ 助攻 20 次",
+      "▍ Assisted allies in destroying enemy vehicles 20 times"
+    ],
+    "04_09_summer_2018_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "04_09_summer_2018_tank_5_streak": [
+      "▔ 助攻 20 次",
+      "▔ Assisted allies in destroying enemy vehicles 20 times"
+    ],
+    "05_01_ny_2018_air_5_streak": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 11 个敌方玩家载具（历史模式 x4，全真模式 x6）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx6)"
+    ],
+    "05_01_ny_2018_tank_5_streak": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 11 个敌方玩家载具（历史模式 x2，全真模式 x3）",
+      "▔ Destroy 11 player-controlled vehicles using tank in 1 battle (RBx2, SBx3)"
+    ],
+    "05_01_winter_2020_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "05_01_winter_2020_air_5_streak": [
+      "▍ 助攻 10 次",
+      "▍ Assisted allies in destroying enemy vehicles 10 times"
+    ],
+    "05_01_winter_2020_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "05_01_winter_2020_tank_5_streak": [
+      "▔ 助攻 30 次",
+      "▔ Assisted allies in destroying enemy vehicles 30 times"
+    ],
+    "05_02_worldwar_season_2_5_streak": [
+      "╫ 在一场战斗中摧毁 10 辆玩家载具（或在所属联队的战斗中摧毁 5 辆玩家载具）",
+      "╫ Destroy 10 enemy player-controlled vehicles in one battle (or 5 as a participating member of a squadron)"
+    ],
+    "05_08_summer_2017_air_5_streak": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 11 个敌方玩家载具（历史模式 x4，全真模式 x6）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx6)"
+    ],
+    "05_08_summer_2017_tank_5_streak": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 11 个敌方玩家载具（历史模式 x2，全真模式 x3）",
+      "▔ Destroy 11 player-controlled vehicles using tank in 1 battle (RBx2, SBx3)"
+    ],
+    "06_01_new_year_2019_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "06_01_new_year_2019_air_5_streak": [
+      "▍ 助攻 6 次",
+      "▍ Assisted allies in destroying enemy vehicles 6 times"
+    ],
+    "06_01_new_year_2019_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "06_01_new_year_2019_tank_5_streak": [
+      "▔ 助攻 25 次",
+      "▔ Assisted allies in destroying enemy vehicles 25 times"
+    ],
+    "06_05_chronicle_2017_air_5_1": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 10 个敌方玩家载具（历史模式 x4，全真模式 x5）",
+      "▍ Destroy 10 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx5)"
+    ],
+    "06_05_chronicle_2017_tank_5_1": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 12 个敌方玩家载具（历史模式 x2，全真模式 x4）",
+      "▔ Destroy 12 player-controlled vehicles using tank in 1 battle (RBx2, SBx4)"
+    ],
+    "06_05_chronicle_2018_air_5_streak": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 11 个敌方玩家载具（历史模式 x4，全真模式 x6）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx6)"
+    ],
+    "06_05_chronicle_2018_tank_5_streak": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 11 个敌方玩家载具（历史模式 x2，全真模式 x3）",
+      "▔ Destroy 11 player-controlled vehicles using tank in 1 battle (RBx2, SBx3)"
+    ],
+    "06_06_2019_normandy_allies_3_streak": [
+      "▂ 在一场战斗中摧毁 8 个敌方玩家载具（历史模式 4 个，全真模式 3 个）",
+      "▂ Destroy 8 player-controlled vehicles in 1 battle (4 for RB 3 for SB)"
+    ],
+    "06_06_2019_normandy_axis_3_streak": [
+      "▀ 在一场战斗中摧毁 8 个敌方玩家载具（历史模式 4 个，全真模式 3 个）",
+      "▀ Destroy 8 player-controlled vehicles in 1 battle (4 for RB 3 for SB)"
+    ],
+    "06_08_summer_2019_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "06_08_summer_2019_air_5_streak": [
+      "▍ 助攻 7 次",
+      "▍ Assisted allies in destroying enemy vehicles 7 times"
+    ],
+    "06_08_summer_2019_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "06_08_summer_2019_tank_5_streak": [
+      "▔ 助攻 25 次",
+      "▔ Assisted allies in destroying enemy vehicles 25 times"
+    ],
+    "07_01_ny_2018_air_5_streak": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 11 个敌方玩家载具（历史模式 x4，全真模式 x6）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx6)"
+    ],
+    "07_01_ny_2018_tank_5_streak": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 11 个敌方玩家载具（历史模式 x2，全真模式 x3）",
+      "▔ Destroy 11 player-controlled vehicles using tank in 1 battle (RBx2, SBx3)"
+    ],
+    "07_01_winter_2020_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "07_01_winter_2020_air_5_streak": [
+      "▍ 助攻 10 次",
+      "▍ Assisted allies in destroying enemy vehicles 10 times"
+    ],
+    "07_01_winter_2020_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "07_01_winter_2020_tank_5_streak": [
+      "▔ 助攻 30 次",
+      "▔ Assisted allies in destroying enemy vehicles 30 times"
+    ],
+    "07_02_worldwar_season_2_5_streak": [
+      "╫ 在一场战斗中摧毁 10 辆玩家载具（或在所属联队的战斗中摧毁 5 辆玩家载具）",
+      "╫ Destroy 10 enemy player-controlled vehicles in one battle (or 5 as a participating member of a squadron)"
+    ],
+    "07_08_summer_2017_air_5_streak": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 11 个敌方玩家载具（历史模式 x4，全真模式 x6）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx6)"
+    ],
+    "07_08_summer_2017_tank_5_streak": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 11 个敌方玩家载具（历史模式 x2，全真模式 x3）",
+      "▔ Destroy 11 player-controlled vehicles using tank in 1 battle (RBx2, SBx3)"
+    ],
+    "08_01_new_year_2019_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "08_01_new_year_2019_air_5_streak": [
+      "▍ 助攻 6 次",
+      "▍ Assisted allies in destroying enemy vehicles 6 times"
+    ],
+    "08_01_new_year_2019_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "08_01_new_year_2019_tank_5_streak": [
+      "▔ 助攻 25 次",
+      "▔ Assisted allies in destroying enemy vehicles 25 times"
+    ],
+    "08_05_chronicle_2017_air_5_1": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 10 个敌方玩家载具（历史模式 x4，全真模式 x5）",
+      "▍ Destroy 10 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx5)"
+    ],
+    "08_05_chronicle_2017_tank_5_1": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 12 个敌方玩家载具（历史模式 x2，全真模式 x4）",
+      "▔ Destroy 12 player-controlled vehicles using tank in 1 battle (RBx2, SBx4)"
+    ],
+    "08_05_chronicle_2018_air_5_streak": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 11 个敌方玩家载具（历史模式 x4，全真模式 x6）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx6)"
+    ],
+    "08_05_chronicle_2018_tank_5_streak": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 11 个敌方玩家载具（历史模式 x2，全真模式 x3）",
+      "▔ Destroy 11 player-controlled vehicles using tank in 1 battle (RBx2, SBx3)"
+    ],
+    "08_08_summer_2019_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "08_08_summer_2019_air_5_streak": [
+      "▍ 助攻 7 次",
+      "▍ Assisted allies in destroying enemy vehicles 7 times"
+    ],
+    "08_08_summer_2019_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "08_08_summer_2019_tank_5_streak": [
+      "▔ 助攻 25 次",
+      "▔ Assisted allies in destroying enemy vehicles 25 times"
+    ],
+    "09_01_ny_2018_air_5_streak": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 11 个敌方玩家载具（历史模式 x4，全真模式 x6）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx6)"
+    ],
+    "09_01_ny_2018_tank_5_streak": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 11 个敌方玩家载具（历史模式 x2，全真模式 x3）",
+      "▔ Destroy 11 player-controlled vehicles using tank in 1 battle (RBx2, SBx3)"
+    ],
+    "09_01_winter_2020_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "09_01_winter_2020_air_5_streak": [
+      "▍ 助攻 10 次",
+      "▍ Assisted allies in destroying enemy vehicles 10 times"
+    ],
+    "09_01_winter_2020_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "09_01_winter_2020_tank_5_streak": [
+      "▔ 助攻 30 次",
+      "▔ Assisted allies in destroying enemy vehicles 30 times"
+    ],
+    "09_02_worldwar_season_2_5_streak": [
+      "╫ 在一场战斗中摧毁 10 辆玩家载具（或在所属联队的战斗中摧毁 5 辆玩家载具）",
+      "╫ Destroy 10 enemy player-controlled vehicles in one battle (or 5 as a participating member of a squadron)"
+    ],
+    "09_08_summer_2017_air_5_streak": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 11 个敌方玩家载具（历史模式 x4，全真模式 x6）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx6)"
+    ],
+    "09_08_summer_2017_tank_5_streak": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 11 个敌方玩家载具（历史模式 x2，全真模式 x3）",
+      "▔ Destroy 11 player-controlled vehicles using tank in 1 battle (RBx2, SBx3)"
+    ],
+    "10_01_new_year_2019_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "10_01_new_year_2019_air_5_streak": [
+      "▍ 助攻 6 次",
+      "▍ Assisted allies in destroying enemy vehicles 6 times"
+    ],
+    "10_01_new_year_2019_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "10_01_new_year_2019_tank_5_streak": [
+      "▔ 助攻 25 次",
+      "▔ Assisted allies in destroying enemy vehicles 25 times"
+    ],
+    "10_08_summer_2019_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "10_08_summer_2019_air_5_streak": [
+      "▍ 助攻 7 次",
+      "▍ Assisted allies in destroying enemy vehicles 7 times"
+    ],
+    "10_08_summer_2019_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "10_08_summer_2019_tank_5_streak": [
+      "▔ 助攻 25 次",
+      "▔ Assisted allies in destroying enemy vehicles 25 times"
+    ],
+    "11_01_ny_2018_air_5_streak": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 11 个敌方玩家载具（历史模式 x4，全真模式 x6）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx6)"
+    ],
+    "11_01_ny_2018_tank_5_streak": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 11 个敌方玩家载具（历史模式 x2，全真模式 x3）",
+      "▔ Destroy 11 player-controlled vehicles using tank in 1 battle (RBx2, SBx3)"
+    ],
+    "11_01_winter_2020_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "11_01_winter_2020_air_5_streak": [
+      "▍ 助攻 10 次",
+      "▍ Assisted allies in destroying enemy vehicles 10 times"
+    ],
+    "11_01_winter_2020_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "11_01_winter_2020_tank_5_streak": [
+      "▔ 助攻 30 次",
+      "▔ Assisted allies in destroying enemy vehicles 30 times"
+    ],
+    "11_02_worldwar_season_2_5_streak": [
+      "╫ 在一场战斗中摧毁 10 辆玩家载具（或在所属联队的战斗中摧毁 5 辆玩家载具）",
+      "╫ Destroy 10 enemy player-controlled vehicles in one battle (or 5 as a participating member of a squadron)"
+    ],
+    "11_08_summer_2017_air_5_streak": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 11 个敌方玩家载具（历史模式 x4，全真模式 x6）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx6)"
+    ],
+    "11_08_summer_2017_tank_5_streak": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 11 个敌方玩家载具（历史模式 x2，全真模式 x3）",
+      "▔ Destroy 11 player-controlled vehicles using tank in 1 battle (RBx2, SBx3)"
+    ],
+    "12_01_new_year_2019_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "12_01_new_year_2019_air_5_streak": [
+      "▍ 助攻 6 次",
+      "▍ Assisted allies in destroying enemy vehicles 6 times"
+    ],
+    "12_01_new_year_2019_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "12_01_new_year_2019_tank_5_streak": [
+      "▔ 助攻 25 次",
+      "▔ Assisted allies in destroying enemy vehicles 25 times"
+    ],
+    "12_08_summer_2019_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "12_08_summer_2019_air_5_streak": [
+      "▍ 助攻 7 次",
+      "▍ Assisted allies in destroying enemy vehicles 7 times"
+    ],
+    "12_08_summer_2019_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "12_08_summer_2019_tank_5_streak": [
+      "▔ 助攻 25 次",
+      "▔ Assisted allies in destroying enemy vehicles 25 times"
+    ],
+    "13_01_ny_2018_air_5_streak": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 11 个敌方玩家载具（历史模式 x4，全真模式 x6）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx6)"
+    ],
+    "13_01_ny_2018_tank_5_streak": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 11 个敌方玩家载具（历史模式 x2，全真模式 x3）",
+      "▔ Destroy 11 player-controlled vehicles using tank in 1 battle (RBx2, SBx3)"
+    ],
+    "13_08_summer_2017_air_5_streak": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 11 个敌方玩家载具（历史模式 x4，全真模式 x6）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx6)"
+    ],
+    "13_08_summer_2017_tank_5_streak": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 11 个敌方玩家载具（历史模式 x2，全真模式 x3）",
+      "▔ Destroy 11 player-controlled vehicles using tank in 1 battle (RBx2, SBx3)"
+    ],
+    "13_10_hidden_kill3_streak": [
+      "连续摧毁 3 架玩家载具",
+      "Series of 3 kills of player controlled vehicles"
+    ],
+    "14_04_chronicle_2017_air_5_1": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 10 个敌方玩家载具（历史模式 x4，全真模式 x5）",
+      "▍ Destroy 10 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx5)"
+    ],
+    "14_04_chronicle_2017_tank_5_1": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 12 个敌方玩家载具（历史模式 x2，全真模式 x4）",
+      "▔ Destroy 12 player-controlled vehicles using tank in 1 battle (RBx2, SBx4)"
+    ],
+    "14_04_chronicle_2018_air_5_streak": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 11 个敌方玩家载具（历史模式 x4，全真模式 x6）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx6)"
+    ],
+    "14_04_chronicle_2018_tank_5_streak": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 11 个敌方玩家载具（历史模式 x2，全真模式 x3）",
+      "▔ Destroy 11 player-controlled vehicles using tank in 1 battle (RBx2, SBx3)"
+    ],
+    "14_08_summer_2019_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "14_08_summer_2019_air_5_streak": [
+      "▍ 助攻 7 次",
+      "▍ Assisted allies in destroying enemy vehicles 7 times"
+    ],
+    "14_08_summer_2019_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "14_08_summer_2019_tank_5_streak": [
+      "▔ 助攻 25 次",
+      "▔ Assisted allies in destroying enemy vehicles 25 times"
+    ],
+    "14feb_base_capturer": [
+      "要爱，不要战争",
+      "MAKE LOVE NOT WAR"
+    ],
+    "15_01_ny_2018_air_5_streak": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 11 个敌方玩家载具（历史模式 x4，全真模式 x6）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx6)"
+    ],
+    "15_01_ny_2018_tank_5_streak": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 11 个敌方玩家载具（历史模式 x2，全真模式 x3）",
+      "▔ Destroy 11 player-controlled vehicles using tank in 1 battle (RBx2, SBx3)"
+    ],
+    "15_08_summer_2017_air_5_streak": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 11 个敌方玩家载具（历史模式 x4，全真模式 x6）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx6)"
+    ],
+    "15_08_summer_2017_tank_5_streak": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 11 个敌方玩家载具（历史模式 x2，全真模式 x3）",
+      "▔ Destroy 11 player-controlled vehicles using tank in 1 battle (RBx2, SBx3)"
+    ],
+    "16_04_chronicle_2017_air_5_1": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 10 个敌方玩家载具（历史模式 x4，全真模式 x5）",
+      "▍ Destroy 10 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx5)"
+    ],
+    "16_04_chronicle_2017_tank_5_1": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 12 个敌方玩家载具（历史模式 x2，全真模式 x4）",
+      "▔ Destroy 12 player-controlled vehicles using tank in 1 battle (RBx2, SBx4)"
+    ],
+    "16_04_chronicle_2018_air_5_streak": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 11 个敌方玩家载具（历史模式 x4，全真模式 x6）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx6)"
+    ],
+    "16_04_chronicle_2018_tank_5_streak": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 11 个敌方玩家载具（历史模式 x2，全真模式 x3）",
+      "▔ Destroy 11 player-controlled vehicles using tank in 1 battle (RBx2, SBx3)"
+    ],
+    "16_08_summer_2019_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "16_08_summer_2019_air_5_streak": [
+      "▍ 助攻 7 次",
+      "▍ Assisted allies in destroying enemy vehicles 7 times"
+    ],
+    "16_08_summer_2019_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "16_08_summer_2019_tank_5_streak": [
+      "▔ 助攻 25 次",
+      "▔ Assisted allies in destroying enemy vehicles 25 times"
+    ],
+    "17_01_ny_2018_air_5_streak": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 11 个敌方玩家载具（历史模式 x4，全真模式 x6）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx6)"
+    ],
+    "17_01_ny_2018_tank_5_streak": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 11 个敌方玩家载具（历史模式 x2，全真模式 x3）",
+      "▔ Destroy 11 player-controlled vehicles using tank in 1 battle (RBx2, SBx3)"
+    ],
+    "17_08_summer_2017_air_5_streak": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 11 个敌方玩家载具（历史模式 x4，全真模式 x6）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx6)"
+    ],
+    "17_08_summer_2017_tank_5_streak": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 11 个敌方玩家载具（历史模式 x2，全真模式 x3）",
+      "▔ Destroy 11 player-controlled vehicles using tank in 1 battle (RBx2, SBx3)"
+    ],
+    "17_08_summer_2018_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "17_08_summer_2018_air_5_streak": [
+      "▍ 助攻 20 次",
+      "▍ Assisted allies in destroying enemy vehicles 20 times"
+    ],
+    "17_08_summer_2018_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "17_08_summer_2018_tank_5_streak": [
+      "▔ 助攻 20 次",
+      "▔ Assisted allies in destroying enemy vehicles 20 times"
+    ],
+    "18_04_chronicle_2017_air_5_1": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 10 个敌方玩家载具（历史模式 x4，全真模式 x5）",
+      "▍ Destroy 10 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx5)"
+    ],
+    "18_04_chronicle_2017_tank_5_1": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 12 个敌方玩家载具（历史模式 x2，全真模式 x4）",
+      "▔ Destroy 12 player-controlled vehicles using tank in 1 battle (RBx2, SBx4)"
+    ],
+    "18_04_chronicle_2018_air_5_streak": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 11 个敌方玩家载具（历史模式 x4，全真模式 x6）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx6)"
+    ],
+    "18_04_chronicle_2018_tank_5_streak": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 11 个敌方玩家载具（历史模式 x2，全真模式 x3）",
+      "▔ Destroy 11 player-controlled vehicles using tank in 1 battle (RBx2, SBx3)"
+    ],
+    "18_08_summer_2019_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "18_08_summer_2019_air_5_streak": [
+      "▍ 助攻 7 次",
+      "▍ Assisted allies in destroying enemy vehicles 7 times"
+    ],
+    "18_08_summer_2019_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "18_08_summer_2019_tank_5_streak": [
+      "▔ 助攻 25 次",
+      "▔ Assisted allies in destroying enemy vehicles 25 times"
+    ],
+    "19_01_ny_2018_air_5_streak": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 11 个敌方玩家载具（历史模式 x4，全真模式 x6）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx6)"
+    ],
+    "19_01_ny_2018_tank_5_streak": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 11 个敌方玩家载具（历史模式 x2，全真模式 x3）",
+      "▔ Destroy 11 player-controlled vehicles using tank in 1 battle (RBx2, SBx3)"
+    ],
+    "19_08_summer_2017_air_5_streak": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 11 个敌方玩家载具（历史模式 x4，全真模式 x6）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx6)"
+    ],
+    "19_08_summer_2017_tank_5_streak": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 11 个敌方玩家载具（历史模式 x2，全真模式 x3）",
+      "▔ Destroy 11 player-controlled vehicles using tank in 1 battle (RBx2, SBx3)"
+    ],
+    "19_08_summer_2018_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "19_08_summer_2018_air_5_streak": [
+      "▍ 助攻 20 次",
+      "▍ Assisted allies in destroying enemy vehicles 20 times"
+    ],
+    "19_08_summer_2018_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "19_08_summer_2018_tank_5_streak": [
+      "▔ 助攻 20 次",
+      "▔ Assisted allies in destroying enemy vehicles 20 times"
+    ],
+    "2018_13_04_hidden_kill3_streak": [
+      "连续摧毁 3 架玩家载具",
+      "Series of 3 kills of player controlled vehicles"
+    ],
+    "2018_13_07_hidden_kill3_streak": [
+      "连续摧毁 3 架玩家载具",
+      "Series of 3 kills of player controlled vehicles"
+    ],
+    "2018_space_armstrong_streak": [
+      "单场战斗中取得 3 次助攻",
+      "Gain three assists in one battle"
+    ],
+    "2018_space_gagarin_streak": [
+      "单场战斗中取得 3 次助攻",
+      "Gain three assists in one battle"
+    ],
+    "2020_05_08_victory_day_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "2020_05_08_victory_day_air_5_streak": [
+      "▍ 助攻 15 次",
+      "▍ Assisted allies in destroying enemy vehicles 15 times"
+    ],
+    "2020_05_08_victory_day_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "2020_05_08_victory_day_tank_5_streak": [
+      "▔ 助攻 45 次",
+      "▔ Assisted allies in destroying enemy vehicles 45 times"
+    ],
+    "20_04_chronicle_2017_air_5_1": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 10 个敌方玩家载具（历史模式 x4，全真模式 x5）",
+      "▍ Destroy 10 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx5)"
+    ],
+    "20_04_chronicle_2017_tank_5_1": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 12 个敌方玩家载具（历史模式 x2，全真模式 x4）",
+      "▔ Destroy 12 player-controlled vehicles using tank in 1 battle (RBx2, SBx4)"
+    ],
+    "20_04_chronicle_2018_air_5_streak": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 11 个敌方玩家载具（历史模式 x4，全真模式 x6）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx6)"
+    ],
+    "20_04_chronicle_2018_tank_5_streak": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 11 个敌方玩家载具（历史模式 x2，全真模式 x3）",
+      "▔ Destroy 11 player-controlled vehicles using tank in 1 battle (RBx2, SBx3)"
+    ],
+    "20_08_summer_2019_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "20_08_summer_2019_air_5_streak": [
+      "▍ 助攻 7 次",
+      "▍ Assisted allies in destroying enemy vehicles 7 times"
+    ],
+    "20_08_summer_2019_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "20_08_summer_2019_tank_5_streak": [
+      "▔ 助攻 25 次",
+      "▔ Assisted allies in destroying enemy vehicles 25 times"
+    ],
+    "20_12_winter_2020_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "20_12_winter_2020_air_5_streak": [
+      "▍ 助攻 10 次",
+      "▍ Assisted allies in destroying enemy vehicles 10 times"
+    ],
+    "20_12_winter_2020_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "20_12_winter_2020_tank_5_streak": [
+      "▔ 助攻 30 次",
+      "▔ Assisted allies in destroying enemy vehicles 30 times"
+    ],
+    "21_08_summer_2017_air_5_streak": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 11 个敌方玩家载具（历史模式 x4，全真模式 x6）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx6)"
+    ],
+    "21_08_summer_2017_tank_5_streak": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 11 个敌方玩家载具（历史模式 x2，全真模式 x3）",
+      "▔ Destroy 11 player-controlled vehicles using tank in 1 battle (RBx2, SBx3)"
+    ],
+    "21_08_summer_2018_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "21_08_summer_2018_air_5_streak": [
+      "▍ 助攻 20 次",
+      "▍ Assisted allies in destroying enemy vehicles 20 times"
+    ],
+    "21_08_summer_2018_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "21_08_summer_2018_tank_5_streak": [
+      "▔ 助攻 20 次",
+      "▔ Assisted allies in destroying enemy vehicles 20 times"
+    ],
+    "21_12_new_year_2019_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "21_12_new_year_2019_air_5_streak": [
+      "▍ 助攻 6 次",
+      "▍ Assisted allies in destroying enemy vehicles 6 times"
+    ],
+    "21_12_new_year_2019_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "21_12_new_year_2019_tank_5_streak": [
+      "▔ 助攻 25 次",
+      "▔ Assisted allies in destroying enemy vehicles 25 times"
+    ],
+    "22_04_chronicle_2017_air_5_1": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 10 个敌方玩家载具（历史模式 x4，全真模式 x5）",
+      "▍ Destroy 10 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx5)"
+    ],
+    "22_04_chronicle_2017_tank_5_1": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 12 个敌方玩家载具（历史模式 x2，全真模式 x4）",
+      "▔ Destroy 12 player-controlled vehicles using tank in 1 battle (RBx2, SBx4)"
+    ],
+    "22_04_chronicle_2018_air_5_streak": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 11 个敌方玩家载具（历史模式 x4，全真模式 x6）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx6)"
+    ],
+    "22_04_chronicle_2018_tank_5_streak": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 11 个敌方玩家载具（历史模式 x2，全真模式 x3）",
+      "▔ Destroy 11 player-controlled vehicles using tank in 1 battle (RBx2, SBx3)"
+    ],
+    "22_08_summer_2019_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "22_08_summer_2019_air_5_streak": [
+      "▍ 助攻 7 次",
+      "▍ Assisted allies in destroying enemy vehicles 7 times"
+    ],
+    "22_08_summer_2019_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "22_08_summer_2019_tank_5_streak": [
+      "▔ 助攻 25 次",
+      "▔ Assisted allies in destroying enemy vehicles 25 times"
+    ],
+    "22_12_ny_2018_air_5_streak": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 11 个敌方玩家载具（历史模式 x4，全真模式 x6）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx6)"
+    ],
+    "22_12_ny_2018_tank_5_streak": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 11 个敌方玩家载具（历史模式 x2，全真模式 x3）",
+      "▔ Destroy 11 player-controlled vehicles using tank in 1 battle (RBx2, SBx3)"
+    ],
+    "22_12_winter_2020_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "22_12_winter_2020_air_5_streak": [
+      "▍ 助攻 10 次",
+      "▍ Assisted allies in destroying enemy vehicles 10 times"
+    ],
+    "22_12_winter_2020_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "22_12_winter_2020_tank_5_streak": [
+      "▔ 助攻 30 次",
+      "▔ Assisted allies in destroying enemy vehicles 30 times"
+    ],
+    "23_08_summer_2017_air_5_streak": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 11 个敌方玩家载具（历史模式 x4，全真模式 x6）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx6)"
+    ],
+    "23_08_summer_2017_tank_5_streak": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 11 个敌方玩家载具（历史模式 x2，全真模式 x3）",
+      "▔ Destroy 11 player-controlled vehicles using tank in 1 battle (RBx2, SBx3)"
+    ],
+    "23_08_summer_2018_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "23_08_summer_2018_air_5_streak": [
+      "▍ 助攻 20 次",
+      "▍ Assisted allies in destroying enemy vehicles 20 times"
+    ],
+    "23_08_summer_2018_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "23_08_summer_2018_tank_5_streak": [
+      "▔ 助攻 20 次",
+      "▔ Assisted allies in destroying enemy vehicles 20 times"
+    ],
+    "23_12_new_year_2019_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "23_12_new_year_2019_air_5_streak": [
+      "▍ 助攻 6 次",
+      "▍ Assisted allies in destroying enemy vehicles 6 times"
+    ],
+    "23_12_new_year_2019_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "23_12_new_year_2019_tank_5_streak": [
+      "▔ 助攻 25 次",
+      "▔ Assisted allies in destroying enemy vehicles 25 times"
+    ],
+    "24_04_chronicle_2017_air_5_1": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 10 个敌方玩家载具（历史模式 x4，全真模式 x5）",
+      "▍ Destroy 10 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx5)"
+    ],
+    "24_04_chronicle_2017_tank_5_1": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 12 个敌方玩家载具（历史模式 x2，全真模式 x4）",
+      "▔ Destroy 12 player-controlled vehicles using tank in 1 battle (RBx2, SBx4)"
+    ],
+    "24_04_chronicle_2018_air_5_streak": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 11 个敌方玩家载具（历史模式 x4，全真模式 x6）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx6)"
+    ],
+    "24_04_chronicle_2018_tank_5_streak": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 11 个敌方玩家载具（历史模式 x2，全真模式 x3）",
+      "▔ Destroy 11 player-controlled vehicles using tank in 1 battle (RBx2, SBx3)"
+    ],
+    "24_08_summer_2019_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "24_08_summer_2019_air_5_streak": [
+      "▍ 助攻 7 次",
+      "▍ Assisted allies in destroying enemy vehicles 7 times"
+    ],
+    "24_08_summer_2019_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "24_08_summer_2019_tank_5_streak": [
+      "▔ 助攻 25 次",
+      "▔ Assisted allies in destroying enemy vehicles 25 times"
+    ],
+    "24_12_ny_2018_air_5_streak": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 11 个敌方玩家载具（历史模式 x4，全真模式 x6）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx6)"
+    ],
+    "24_12_ny_2018_tank_5_streak": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 11 个敌方玩家载具（历史模式 x2，全真模式 x3）",
+      "▔ Destroy 11 player-controlled vehicles using tank in 1 battle (RBx2, SBx3)"
+    ],
+    "24_12_winter_2020_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "24_12_winter_2020_air_5_streak": [
+      "▍ 助攻 10 次",
+      "▍ Assisted allies in destroying enemy vehicles 10 times"
+    ],
+    "24_12_winter_2020_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "24_12_winter_2020_tank_5_streak": [
+      "▔ 助攻 30 次",
+      "▔ Assisted allies in destroying enemy vehicles 30 times"
+    ],
+    "25_08_summer_2017_air_5_streak": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 11 个敌方玩家载具（历史模式 x4，全真模式 x6）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx6)"
+    ],
+    "25_08_summer_2017_tank_5_streak": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 11 个敌方玩家载具（历史模式 x2，全真模式 x3）",
+      "▔ Destroy 11 player-controlled vehicles using tank in 1 battle (RBx2, SBx3)"
+    ],
+    "25_08_summer_2018_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "25_08_summer_2018_air_5_streak": [
+      "▍ 助攻 20 次",
+      "▍ Assisted allies in destroying enemy vehicles 20 times"
+    ],
+    "25_08_summer_2018_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "25_08_summer_2018_tank_5_streak": [
+      "▔ 助攻 20 次",
+      "▔ Assisted allies in destroying enemy vehicles 20 times"
+    ],
+    "25_12_new_year_2019_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "25_12_new_year_2019_air_5_streak": [
+      "▍ 助攻 6 次",
+      "▍ Assisted allies in destroying enemy vehicles 6 times"
+    ],
+    "25_12_new_year_2019_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "25_12_new_year_2019_tank_5_streak": [
+      "▔ 助攻 25 次",
+      "▔ Assisted allies in destroying enemy vehicles 25 times"
+    ],
+    "26_04_chronicle_2017_air_5_1": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 10 个敌方玩家载具（历史模式 x4，全真模式 x5）",
+      "▍ Destroy 10 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx5)"
+    ],
+    "26_04_chronicle_2017_tank_5_1": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 12 个敌方玩家载具（历史模式 x2，全真模式 x4）",
+      "▔ Destroy 12 player-controlled vehicles using tank in 1 battle (RBx2, SBx4)"
+    ],
+    "26_04_chronicle_2018_air_5_streak": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 11 个敌方玩家载具（历史模式 x4，全真模式 x6）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx6)"
+    ],
+    "26_04_chronicle_2018_tank_5_streak": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 11 个敌方玩家载具（历史模式 x2，全真模式 x3）",
+      "▔ Destroy 11 player-controlled vehicles using tank in 1 battle (RBx2, SBx3)"
+    ],
+    "26_12_ny_2018_air_5_streak": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 11 个敌方玩家载具（历史模式 x4，全真模式 x6）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx6)"
+    ],
+    "26_12_ny_2018_tank_5_streak": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 11 个敌方玩家载具（历史模式 x2，全真模式 x3）",
+      "▔ Destroy 11 player-controlled vehicles using tank in 1 battle (RBx2, SBx3)"
+    ],
+    "26_12_winter_2020_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "26_12_winter_2020_air_5_streak": [
+      "▍ 助攻 10 次",
+      "▍ Assisted allies in destroying enemy vehicles 10 times"
+    ],
+    "26_12_winter_2020_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "26_12_winter_2020_tank_5_streak": [
+      "▔ 助攻 30 次",
+      "▔ Assisted allies in destroying enemy vehicles 30 times"
+    ],
+    "27_08_summer_2018_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "27_08_summer_2018_air_5_streak": [
+      "▍ 助攻 20 次",
+      "▍ Assisted allies in destroying enemy vehicles 20 times"
+    ],
+    "27_08_summer_2018_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "27_08_summer_2018_tank_5_streak": [
+      "▔ 助攻 20 次",
+      "▔ Assisted allies in destroying enemy vehicles 20 times"
+    ],
+    "27_12_new_year_2019_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "27_12_new_year_2019_air_5_streak": [
+      "▍ 助攻 6 次",
+      "▍ Assisted allies in destroying enemy vehicles 6 times"
+    ],
+    "27_12_new_year_2019_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "27_12_new_year_2019_tank_5_streak": [
+      "▔ 助攻 25 次",
+      "▔ Assisted allies in destroying enemy vehicles 25 times"
+    ],
+    "28_01_worldwar_season_2_5_streak": [
+      "╫ 在一场战斗中摧毁 10 辆玩家载具（或在所属联队的战斗中摧毁 5 辆玩家载具）",
+      "╫ Destroy 10 enemy player-controlled vehicles in one battle (or 5 as a participating member of a squadron)"
+    ],
+    "28_04_chronicle_2017_air_5_1": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 10 个敌方玩家载具（历史模式 x4，全真模式 x5）",
+      "▍ Destroy 10 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx5)"
+    ],
+    "28_04_chronicle_2017_tank_5_1": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 12 个敌方玩家载具（历史模式 x2，全真模式 x4）",
+      "▔ Destroy 12 player-controlled vehicles using tank in 1 battle (RBx2, SBx4)"
+    ],
+    "28_04_chronicle_2018_air_5_streak": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 11 个敌方玩家载具（历史模式 x4，全真模式 x6）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx6)"
+    ],
+    "28_04_chronicle_2018_tank_5_streak": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 11 个敌方玩家载具（历史模式 x2，全真模式 x3）",
+      "▔ Destroy 11 player-controlled vehicles using tank in 1 battle (RBx2, SBx3)"
+    ],
+    "28_07_summer_2017_air_5_streak": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 11 个敌方玩家载具（历史模式 x4，全真模式 x6）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx6)"
+    ],
+    "28_07_summer_2017_tank_5_streak": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 11 个敌方玩家载具（历史模式 x2，全真模式 x3）",
+      "▔ Destroy 11 player-controlled vehicles using tank in 1 battle (RBx2, SBx3)"
+    ],
+    "28_12_ny_2018_air_5_streak": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 11 个敌方玩家载具（历史模式 x4，全真模式 x6）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx6)"
+    ],
+    "28_12_ny_2018_tank_5_streak": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 11 个敌方玩家载具（历史模式 x2，全真模式 x3）",
+      "▔ Destroy 11 player-controlled vehicles using tank in 1 battle (RBx2, SBx3)"
+    ],
+    "28_12_winter_2020_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "28_12_winter_2020_air_5_streak": [
+      "▍ 助攻 10 次",
+      "▍ Assisted allies in destroying enemy vehicles 10 times"
+    ],
+    "28_12_winter_2020_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "28_12_winter_2020_tank_5_streak": [
+      "▔ 助攻 30 次",
+      "▔ Assisted allies in destroying enemy vehicles 30 times"
+    ],
+    "29_08_summer_2018_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "29_08_summer_2018_air_5_streak": [
+      "▍ 助攻 20 次",
+      "▍ Assisted allies in destroying enemy vehicles 20 times"
+    ],
+    "29_08_summer_2018_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "29_08_summer_2018_tank_5_streak": [
+      "▔ 助攻 20 次",
+      "▔ Assisted allies in destroying enemy vehicles 20 times"
+    ],
+    "29_12_new_year_2019_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "29_12_new_year_2019_air_5_streak": [
+      "▍ 助攻 6 次",
+      "▍ Assisted allies in destroying enemy vehicles 6 times"
+    ],
+    "29_12_new_year_2019_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "29_12_new_year_2019_tank_5_streak": [
+      "▔ 助攻 25 次",
+      "▔ Assisted allies in destroying enemy vehicles 25 times"
+    ],
+    "30_01_worldwar_season_2_5_streak": [
+      "╫ 在一场战斗中摧毁 10 辆玩家载具（或在所属联队的战斗中摧毁 5 辆玩家载具）",
+      "╫ Destroy 10 enemy player-controlled vehicles in one battle (or 5 as a participating member of a squadron)"
+    ],
+    "30_04_chronicle_2017_air_5_1": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 10 个敌方玩家载具（历史模式 x4，全真模式 x5）",
+      "▍ Destroy 10 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx5)"
+    ],
+    "30_04_chronicle_2017_tank_5_1": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 12 个敌方玩家载具（历史模式 x2，全真模式 x4）",
+      "▔ Destroy 12 player-controlled vehicles using tank in 1 battle (RBx2, SBx4)"
+    ],
+    "30_04_chronicle_2018_air_5_streak": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 11 个敌方玩家载具（历史模式 x4，全真模式 x6）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx6)"
+    ],
+    "30_04_chronicle_2018_tank_5_streak": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 11 个敌方玩家载具（历史模式 x2，全真模式 x3）",
+      "▔ Destroy 11 player-controlled vehicles using tank in 1 battle (RBx2, SBx3)"
+    ],
+    "30_07_summer_2017_air_5_streak": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 11 个敌方玩家载具（历史模式 x4，全真模式 x6）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx6)"
+    ],
+    "30_07_summer_2017_tank_5_streak": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 11 个敌方玩家载具（历史模式 x2，全真模式 x3）",
+      "▔ Destroy 11 player-controlled vehicles using tank in 1 battle (RBx2, SBx3)"
+    ],
+    "30_12_ny_2018_air_5_streak": [
+      "▍ 在一场战斗中驾驶空中载具摧毁 11 个敌方玩家载具（历史模式 x4，全真模式 x6）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (RBx4, SBx6)"
+    ],
+    "30_12_ny_2018_tank_5_streak": [
+      "▔ 在一场战斗中驾驶地面载具摧毁 11 个敌方玩家载具（历史模式 x2，全真模式 x3）",
+      "▔ Destroy 11 player-controlled vehicles using tank in 1 battle (RBx2, SBx3)"
+    ],
+    "30_12_winter_2020_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "30_12_winter_2020_air_5_streak": [
+      "▍ 助攻 10 次",
+      "▍ Assisted allies in destroying enemy vehicles 10 times"
+    ],
+    "30_12_winter_2020_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "30_12_winter_2020_tank_5_streak": [
+      "▔ 助攻 30 次",
+      "▔ Assisted allies in destroying enemy vehicles 30 times"
+    ],
+    "31_08_summer_2018_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "31_08_summer_2018_air_5_streak": [
+      "▍ 助攻 20 次",
+      "▍ Assisted allies in destroying enemy vehicles 20 times"
+    ],
+    "31_08_summer_2018_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "31_08_summer_2018_tank_5_streak": [
+      "▔ 助攻 20 次",
+      "▔ Assisted allies in destroying enemy vehicles 20 times"
+    ],
+    "31_12_new_year_2019_air_4_streak": [
+      "▍ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 4 个，全真模式 2 个）",
+      "▍ Destroy 11 player-controlled vehicles using aircraft in 1 battle (4 for RB 2 for SB)"
+    ],
+    "31_12_new_year_2019_air_5_streak": [
+      "▍ 助攻 6 次",
+      "▍ Assisted allies in destroying enemy vehicles 6 times"
+    ],
+    "31_12_new_year_2019_tank_4_streak": [
+      "▔ 在一场战斗中摧毁 11 个敌方玩家载具（历史模式 6 个，全真模式 4 个）",
+      "▔ Destroy 11 player-controlled vehicles using tanks in 1 battle (6 for RB 4 for SB)"
+    ],
+    "31_12_new_year_2019_tank_5_streak": [
+      "▔ 助攻 25 次",
+      "▔ Assisted allies in destroying enemy vehicles 25 times"
+    ],
+    "all_titles": [
+      "所有头衔",
+      "All titles"
+    ],
+    "battle_royale_first_place_lost": [
+      "一步之遥",
+      "One step away from victory"
+    ],
+    "battle_royale_second_place": [
+      "第二名！",
+      "Second place!"
+    ],
+    "battle_royale_third_place": [
+      "第三名！",
+      "Third place!"
+    ],
+    "battlepass_season_1_champion": [
+      "战斗通行证 • 征服第 1 赛季",
+      "Champion of the BattlePass 1st Season"
+    ],
+    "bresults": [
+      "性能测试结果",
+      "Benchmark results"
+    ],
+    "cauldron_tech_chronicle_2018_air_11": [
+      "▍ 摧毁 9 架敌方空中载具（历史模式 5 架，全真模式 5 架）",
+      "▍ Destroy 9/5/5 enemy aircraft whilst not losing your vehicle (AB/RB/SB)"
+    ],
+    "cauldron_tech_chronicle_2018_air_4": [
+      "摧毁 1 架分房权重比自身高 1.0 及以上的敌方空中载具",
+      "Destroy an enemy aircraft that has BR 1.0 higher than yours"
+    ],
+    "cauldron_tech_chronicle_2018_air_7": [
+      "获得“以眼还眼”嘉奖",
+      "Get the \"Eye for Eye\" achievement"
+    ],
+    "cauldron_tech_chronicle_2018_air_8": [
+      "▍ 未受敌方命中情况下连续摧毁 5 架敌方空中载具",
+      "▍ Destroy 5 aircraft in a row without being hit in any way"
+    ],
+    "cauldron_tech_chronicle_2018_tank_11": [
+      "▔ 连续摧毁 11 架敌方空中载具（历史模式 6 架，全真模式 4 架）",
+      "▔ Destroy 11/6/4 enemies by not losing your vehicle (AB/RB/SB)"
+    ],
+    "cauldron_tech_chronicle_2018_tank_4": [
+      "摧毁分房权重比自身高 1.0 及以上的载具",
+      "Destroy a vehicle that has BR 1.0 higher than yours"
+    ],
+    "cauldron_tech_chronicle_2018_tank_7": [
+      "获得“以眼还眼”嘉奖",
+      "Get the \"Eye for Eye\" achievement"
+    ],
+    "cauldron_tech_chronicle_2018_tank_8": [
+      "▔ 未受敌方命中情况下击毁 5 个敌方单位",
+      "▔ Destroy 5 enemy without being hit in any way"
+    ],
+    "cauldron_tech_new_year_2019_air_11": [
+      "▍ 摧毁 9 架敌方空中载具（历史模式 5 架，全真模式 5 架）",
+      "▍ Destroy 9/5/5 enemy aircraft whilst not losing your vehicle (AB/RB/SB)"
+    ],
+    "cauldron_tech_new_year_2019_air_3": [
+      "摧毁分房权重比自身高 1.0 及以上的载具",
+      "Destroy a vehicle that has BR 1.0 higher than yours"
+    ],
+    "cauldron_tech_new_year_2019_air_4": [
+      "获得“以眼还眼”嘉奖",
+      "Get the \"Eye for Eye\" achievement"
+    ],
+    "cauldron_tech_new_year_2019_tank_11": [
+      "▔ 连续摧毁 11 架敌方空中载具（历史模式 6 架，全真模式 4 架）",
+      "▔ Destroy 11/6/4 enemies by not losing your vehicle (AB/RB/SB)"
+    ],
+    "cauldron_tech_new_year_2019_tank_3": [
+      "摧毁分房权重比自身高 1.0 及以上的载具",
+      "Destroy a vehicle that has BR 1.0 higher than yours"
+    ],
+    "cauldron_tech_new_year_2019_tank_4": [
+      "获得“以眼还眼”嘉奖",
+      "Get the \"Eye for Eye\" achievement"
+    ],
+    "cauldron_tech_ny_2018_air_11": [
+      "▍ 摧毁 9 架敌方空中载具（历史模式 5 架，全真模式 5 架）",
+      "▍ Destroy 9/5/5 enemy aircraft whilst not losing your vehicle (AB/RB/SB)"
+    ],
+    "cauldron_tech_ny_2018_air_4": [
+      "摧毁 1 架分房权重高于自身的敌方空中载具",
+      "Destroy an enemy aircraft of a BR higher than yours"
+    ],
+    "cauldron_tech_ny_2018_air_7": [
+      "获得“以眼还眼”嘉奖",
+      "Get the \"Eye for Eye\" achievement"
+    ],
+    "cauldron_tech_ny_2018_air_8": [
+      "▍ 未受敌方命中情况下连续摧毁 5 架敌方空中载具",
+      "▍ Destroy 5 aircraft in a row without being hit in any way"
+    ],
+    "cauldron_tech_ny_2018_tank_11": [
+      "▔ 连续摧毁 11 架敌方空中载具（历史模式 6 架，全真模式 4 架）",
+      "▔ Destroy 11/6/4 enemies by not losing your vehicle (AB/RB/SB)"
+    ],
+    "cauldron_tech_ny_2018_tank_4": [
+      "摧毁分房权重比自身高 1.0 及以上的载具",
+      "Destroy a vehicle that has BR 1.0 higher than yours"
+    ],
+    "cauldron_tech_ny_2018_tank_7": [
+      "获得“以眼还眼”嘉奖",
+      "Get the \"Eye for Eye\" achievement"
+    ],
+    "cauldron_tech_ny_2018_tank_8": [
+      "▔ 未受敌方命中情况下击毁 5 个敌方单位",
+      "▔ Destroy 5 enemy without being hit in any way"
+    ],
+    "chronicle_win_streak": [
+      "任务完成！",
+      "Victory in mission!"
+    ],
+    "clear_title": [
+      "清除头衔",
+      "Clear title"
+    ],
+    "defender_bomber": [
+      "轰炸机救星",
+      "Bomber Rescuer"
+    ],
+    "defender_fighter": [
+      "战斗机救星",
+      "Fighter Rescuer"
+    ],
+    "defender_ground": [
+      "地面部队救星",
+      "Ground Force Rescuer"
+    ],
+    "defender_ship": [
+      "舰船救星",
+      "Ship Rescuer"
+    ],
+    "defender_tank": [
+      "战车救星×%d",
+      "Tank Rescuer: x%d"
+    ],
+    "defender_water": [
+      "水面单位救星",
+      "Water troops Rescuer"
+    ],
+    "double_kill_air": [
+      "双杀！",
+      "Double strike!"
+    ],
+    "double_kill_ground": [
+      "双杀！",
+      "Double strike!"
+    ],
+    "double_kill_ship": [
+      "双杀！",
+      "Double strike!"
+    ],
+    "empty_title": [
+      "选择头衔",
+      "Choose title"
+    ],
+    "enlisted": [
+      "应征入伍",
+      "Enlisted"
+    ],
+    "esport_fan_avres": [
+      "AVReS 战队粉丝",
+      "AVReS Team Fan"
+    ],
+    "esport_fan_boisinhell": [
+      "BoisInHell 战队粉丝",
+      "BoisInHell Team Fan"
+    ],
+    "esport_fan_dodec": [
+      "DODEC 战队粉丝",
+      "DODEC Team Fan"
+    ],
+    "esport_fan_hide": [
+      "Hide 战队粉丝",
+      "Hide Team Fan"
+    ],
+    "esport_fan_leet": [
+      "LEET 战队粉丝",
+      "LEET Team Fan"
+    ],
+    "esport_fan_letsgo": [
+      "LetsGo 战队粉丝",
+      "LetsGo Team Fan"
+    ],
+    "esport_fan_rawr": [
+      "RAWR 战队粉丝",
+      "RAWR Team Fan"
+    ],
+    "esport_fan_restart": [
+      "Restart 战队粉丝",
+      "Restart Team Fan"
+    ],
+    "event_fire_ball_booster_streak": [
+      "坦克足球赛（30% 及以上活跃度）",
+      "Football match (activity 30% or higher)"
+    ],
+    "final_blow": [
+      "最后一击！",
+      "Final blow!"
+    ],
+    "first_blood": [
+      "先拔头筹！",
+      "First strike!"
+    ],
+    "fr_fighter_cross_streak": [
+      "敌方目标击毁数量全场第一",
+      "Destroyed the most vehicles"
+    ],
+    "fr_volunteer_cross_streak": [
+      "助攻",
+      "Assistance in the destruction"
+    ],
+    "global_avenge_friendly": [
+      "同仇敌忾",
+      "Avenger"
+    ],
+    "global_avenge_self": [
+      "以眼还眼",
+      "Eye for Eye"
+    ],
+    "global_base_capturer": [
+      "连续占领基地×%d！",
+      "Base capturer streak: x%d!"
+    ],
+    "global_base_defender": [
+      "连保基地不失×%d！",
+      "Base defender: x%d!"
+    ],
+    "global_destroy_enemy_marked_by_ally": [
+      "密接支援×%d",
+      "According to Intelligence: x%d"
+    ],
+    "global_kills_without_death": [
+      "势不可挡×%d",
+      "Professional: x%d"
+    ],
+    "global_shadow_assassin": [
+      "连续无伤歼敌×%d！",
+      "Shadow strike streak: x%d!"
+    ],
+    "heroic_bomber": [
+      "毁灭之王",
+      "Thunderer"
+    ],
+    "heroic_defender": [
+      "守护天使",
+      "Defender"
+    ],
+    "heroic_fighter": [
+      "空战英豪",
+      "Hero of the Sky"
+    ],
+    "heroic_human": [
+      "狙击精英",
+      "Marksman Elite"
+    ],
+    "heroic_human_punisher": [
+      "义无反顾",
+      "Against all odds"
+    ],
+    "heroic_human_survivor": [
+      "终极猎手",
+      "Predator"
+    ],
+    "heroic_juggernaut": [
+      "主宰者",
+      "Juggernaut"
+    ],
+    "heroic_mission_maker": [
+      "任务达人",
+      "Mission Maker"
+    ],
+    "heroic_punisher": [
+      "虎口拔牙",
+      "Punisher"
+    ],
+    "heroic_ship": [
+      "海战英豪",
+      "Terror of the Sea"
+    ],
+    "heroic_sniper": [
+      "百步穿杨",
+      "Sniper"
+    ],
+    "heroic_survivor": [
+      "天神下凡",
+      "Survivor"
+    ],
+    "heroic_tankman": [
+      "陆战英豪",
+      "Heavy Metal Hero"
+    ],
+    "heroic_water": [
+      "劈波斩浪",
+      "Tsunami"
+    ],
+    "heroic_wingman": [
+      "金牌僚机",
+      "Wingman"
+    ],
+    "hidden_david_1_kill": [
+      "摧毁了分房权重比自身高 1.0 的载具",
+      "Destroy one enemy on a vehicle that is by 1.0 battle rating higher than yours"
+    ],
+    "hidden_david_2_kill": [
+      "摧毁了 2 台分房权重比自身高 1.0 的载具",
+      "Destroy two enemies on vehicles that are by 1.0 battle rating higher than yours"
+    ],
+    "hidden_david_3_kill": [
+      "摧毁了 3 台分房权重比自身高 1.0 的载具",
+      "Destroy three enemies on vehicles that are by 1.0 battle rating higher than yours"
+    ],
+    "hidden_david_4_kill": [
+      "摧毁了 4 台分房权重比自身高 1.0 的载具",
+      "Destroy four enemies on vehicles that are by 1.0 battle rating higher than yours"
+    ],
+    "hidden_kill1_on_assault": [
+      "驾驶攻击机摧毁 1 个敌方单位",
+      "Destroy one enemy on a strike aircraft"
+    ],
+    "hidden_kill1_on_bomber": [
+      "驾驶轰炸机摧毁 1 个敌方单位",
+      "Destroy one enemy on a bomber"
+    ],
+    "hidden_kill1_on_fighter": [
+      "驾驶战斗机摧毁 1 个敌方单位",
+      "Destroy one enemy on a fighter"
+    ],
+    "hidden_kill1_on_heavy_tank": [
+      "驾驶重型坦克摧毁 1 个敌方单位",
+      "Destroy one enemy on a heavy tank"
+    ],
+    "hidden_kill1_on_tank": [
+      "驾驶轻型或中型坦克摧毁 1 个敌方单位",
+      "Destroy one enemy on a light or medium tank"
+    ],
+    "hidden_kill1_on_tank_destroyer": [
+      "驾驶坦克歼击车摧毁 1 个敌方单位",
+      "Destroy one enemy on a tank destroyer"
+    ],
+    "hidden_kill3_on_assault": [
+      "驾驶攻击机摧毁 3 个敌方单位",
+      "Destroy three enemies on a strike aircraft"
+    ],
+    "hidden_kill3_on_bomber": [
+      "驾驶轰炸机摧毁 3 个敌方单位",
+      "Destroy three enemies on a bomber"
+    ],
+    "hidden_kill3_on_fighter": [
+      "驾驶战斗机摧毁 3 个敌方单位",
+      "Destroy three enemies on a fighter"
+    ],
+    "hidden_kill3_on_heavy_tank": [
+      "驾驶重型坦克摧毁 3 个敌方单位",
+      "Destroy three enemies on a heavy tank"
+    ],
+    "hidden_kill3_on_tank": [
+      "驾驶轻型或中型坦克摧毁 3 个敌方单位",
+      "Destroy three enemies on a light or medium tank"
+    ],
+    "hidden_kill3_on_tank_destroyer": [
+      "驾驶坦克歼击车摧毁 3 个敌方单位",
+      "Destroy three enemies on a tank destroyer"
+    ],
+    "hidden_squad_streaks_stage": [
+      "在单次任务中实现“团队协作”与“火力支援”",
+      "Achieve \"Team Work\" or \"Supporting Fire\""
+    ],
+    "hidden_streak_2_targets_1_second": [
+      "使用航弹同时炸毁 2 架及以上敌军载具",
+      "Destroy two or more enemies simultaneously (using bombs)"
+    ],
+    "human_bullseye": [
+      "正中靶心 ×%d",
+      "Bullseye: x%d"
+    ],
+    "human_kill_entire_squad_rapid": [
+      "火力网 ×%d",
+      "Rapid fire: x%d"
+    ],
+    "human_row_ai_members_kill": [
+      "指挥官 ×%d",
+      "Commander: x%d"
+    ],
+    "human_row_melee_kill": [
+      "刺刀见红 ×%d",
+      "Close and Personal: x%d"
+    ],
+    "katusha_2017_1": [
+      "▔ 操纵 BM-8-24 击毁 5 辆敌方玩家载具",
+      "▔ Destroy 5 player-controlled vehicles using BM-8-24"
+    ],
+    "killStreak_attacker_survived": [
+      "安然无恙×%d：攻击机",
+      "Safe and Sound x%d: Attacker"
+    ],
+    "killStreak_bomber_nuclear_success": [
+      "末日审判！",
+      "Doomsday!"
+    ],
+    "killStreak_bomber_survived": [
+      "安然无恙×%d：轰炸机",
+      "Safe and Sound x%d: Bomber"
+    ],
+    "killStreak_fighter_survived": [
+      "安然无恙×%d：战斗机",
+      "Safe and Sound x%d: Fighter"
+    ],
+    "killStreak_helicopter_survived": [
+      "安然无恙×%d：直升机",
+      "Safe and Sound x%d: Helicopter"
+    ],
+    "killStreak_survived_extra_1kwp": [
+      "安然无恙 ×%d：额外奖励",
+      "Safe and Sound x%d: Additional reward"
+    ],
+    "killStreak_survived_extra_300wp": [
+      "安然无恙 ×%d：额外奖励",
+      "Safe and Sound x%d: Additional reward"
+    ],
+    "killStreak_survived_extra_3kwp": [
+      "安然无恙 ×%d：额外奖励",
+      "Safe and Sound x%d: Additional reward"
+    ],
+    "killStreak_survived_extra_5kwp": [
+      "安然无恙 ×%d：额外奖励",
+      "Safe and Sound x%d: Additional reward"
+    ],
+    "killStreak_survived_extra_750wp": [
+      "安然无恙 ×%d：额外奖励",
+      "Safe and Sound x%d: Additional reward"
+    ],
+    "last_man_standing": [
+      "最终赢家！",
+      "The last man standing!"
+    ],
+    "marks_10_bombers": [
+      "轰炸机梦魇",
+      "Bombers' Nightmare"
+    ],
+    "marks_10_fighters": [
+      "战斗机梦魇",
+      "Fighters' Nightmare"
+    ],
+    "marks_10_ships": [
+      "舰艇梦魇",
+      "Ships' Nightmare"
+    ],
+    "marks_10_tanks": [
+      "装甲梦魇",
+      "Tanks' Nightmare"
+    ],
+    "marks_3_times_killed_by_ram": [
+      "厄运连连",
+      "Chance meeting"
+    ],
+    "marks_4_bailouts": [
+      "坐立不安",
+      "Hot Seat"
+    ],
+    "marks_5_bombers": [
+      "轰炸机猎手",
+      "Bomber Hunter"
+    ],
+    "marks_5_fighters": [
+      "战斗机猎手",
+      "Fighter Hunter"
+    ],
+    "marks_5_ships": [
+      "舰船猎手",
+      "Ships Hunter"
+    ],
+    "marks_5_tanks": [
+      "装甲猎手",
+      "Tanks Hunter"
+    ],
+    "marks_5_times_killed_by_ram": [
+      "飞机磁铁",
+      "Plane Magnet"
+    ],
+    "marks_bomb_kill": [
+      "意外之喜！",
+      "Surprise!"
+    ],
+    "marks_break_streak": [
+      "连胜终结者",
+      "Streak Breaker"
+    ],
+    "marks_crash_landing_after_critical_hit": [
+      "硬着陆",
+      "Hard Landing"
+    ],
+    "marks_killed_plane_10_ranks_higher": [
+      "等级不是问题！",
+      "Rank does not matter"
+    ],
+    "marks_killed_plane_10_ranks_higher_planes": [
+      "等级不是问题！",
+      "Rank does not matter"
+    ],
+    "marks_killed_plane_10_ranks_higher_tanks": [
+      "等级不是问题！",
+      "Rank does not matter"
+    ],
+    "marks_killed_plane_15_ranks_higher": [
+      "技术碾压！",
+      "Skill matters"
+    ],
+    "marks_killed_plane_20_ranks_higher": [
+      "神挡杀神！",
+      "God Mode!"
+    ],
+    "marks_landing_after_critical_hit": [
+      "软着陆",
+      "Soft Landing"
+    ],
+    "marks_landing_with_stuck_engine": [
+      "滑翔机！",
+      "No Engine Required!"
+    ],
+    "marks_lost_8_planes": [
+      "鞠躬尽瘁！",
+      "Victory or Death!"
+    ],
+    "marks_rocket_kill": [
+      "火焰飞箭×%d",
+      "Fire Arrows x%d"
+    ],
+    "max_limit": [
+      "不高于 %d",
+      "Can't be more than %d"
+    ],
+    "max_streak_amount": [
+      "最高纪录：<color=@activeTextColor>x%s</color>",
+      "Best count in a row: <color=@activeTextColor>x%s</color>"
+    ],
+    "min_limit": [
+      "不低于 %d",
+      "Can't be less than %d"
+    ],
+    "min_max_limit": [
+      "不低于 %d 且不高于 %d",
+      "Can't be less than %d and more than %d"
+    ],
+    "mission_streak_10_defeats_in_row": [
+      "祸不单行？",
+      "Rainy day?"
+    ],
+    "mission_streak_10_matches_without_death": [
+      "不朽者",
+      "Immortal"
+    ],
+    "mission_streak_10_wins_in_row": [
+      "神乎其技",
+      "Skilled"
+    ],
+    "mission_streak_20_defeats_in_row": [
+      "屡败屡战！",
+      "Don't lose hope!"
+    ],
+    "mission_streak_20_wins_in_row": [
+      "所向披靡",
+      "Invincible"
+    ],
+    "mission_streak_2_matches_without_death": [
+      "铁布衫",
+      "Tough"
+    ],
+    "mission_streak_4_matches_without_death": [
+      "金钟罩",
+      "Uncrushable"
+    ],
+    "mission_streak_5_defeats_in_row": [
+      "倒霉蛋",
+      "Unlucky"
+    ],
+    "mission_streak_5_wins_in_row": [
+      "幸运儿",
+      "Lucky"
+    ],
+    "multi_kill_air": [
+      "%d 连杀！",
+      "Multi strike: x%d!"
+    ],
+    "multi_kill_ground": [
+      "地面载具 %d 连杀！",
+      "Ground multi strike x%d!"
+    ],
+    "multi_kill_human": [
+      "%d 连杀！",
+      "Multistrike x%d!"
+    ],
+    "multi_kill_ship": [
+      "水面单位 %d 连杀！",
+      "Water multi strike x%d!"
+    ],
+    "mustache_general": [
+      "我有胡子",
+      "Moustached"
+    ],
+    "no_titles": [
+      "没有可用的头衔",
+      "No titles to choose"
+    ],
+    "not_on_my_watch": [
+      "弹下留人",
+      "Not on my watch"
+    ],
+    "one_minute_to_midnight": [
+      "子夜钟鸣",
+      "One minute to midnight"
+    ],
+    "peaceful_atom": [
+      "和平原子",
+      "Peaceful atom"
+    ],
+    "rewarded_count": [
+      "获得 {count} 次",
+      "Rewarded {count} times."
+    ],
+    "row_air_assist": [
+      "连续助攻×%d！",
+      "Assists streak: x%d!"
+    ],
+    "row_air_kill": [
+      "连续歼敌×%d！",
+      "Win streak: x%d!"
+    ],
+    "row_ground_kill": [
+      "对地攻击连胜×%d！",
+      "Ground win streak: x%d!"
+    ],
+    "row_water_kill": [
+      "对舰攻击连胜×%d！",
+      "Water win streak: x%d!"
+    ],
+    "serious_damage_to_ship": [
+      "有效毁伤！",
+      "Battered!"
+    ],
+    "ship_biathlon_won_streak": [
+      "任务完成！",
+      "Victory in mission!"
+    ],
+    "squad_assist": [
+      "火力支援×%d！",
+      "Supporting Fire x%d"
+    ],
+    "squad_best": [
+      "最佳小队",
+      "The Best Squad"
+    ],
+    "squad_kill": [
+      "团队协作×%d",
+      "Teamwork: x%d"
+    ],
+    "tank_best_antiAircraft": [
+      "破羽碎翼",
+      "Wing Breaker"
+    ],
+    "tank_biathlon_won_streak": [
+      "任务完成！",
+      "Victory in mission!"
+    ],
+    "tank_die_hard": [
+      "铜墙铁壁",
+      "Adamant"
+    ],
+    "tank_help_with_extinguishing": [
+      "战场消防员x%d",
+      "Firefighter: x%d"
+    ],
+    "tank_help_with_repairing": [
+      "救死扶伤×%d",
+      "Help with Repairing: x%d"
+    ],
+    "tank_kill_without_fail": [
+      "百发百中",
+      "Without a miss"
+    ],
+    "tank_marked_enemy_destroyed_by_ally": [
+      "战场引导×%d",
+      "Intelligence: x%d"
+    ],
+    "tank_sniper_shot": [
+      "百步穿杨",
+      "Sniper"
+    ],
+    "the_end_is_near": [
+      "末日已至",
+      "The end is near"
+    ],
+    "thunder_league": [
+      "雷霆联赛",
+      "Thunder League"
+    ],
+    "thunder_league_stormer": [
+      "一往无前",
+      "Stormer"
+    ],
+    "title": [
+      "头衔",
+      "Title"
+    ],
+    "title_00_section": [
+      "00 区域",
+      "00 section"
+    ],
+    "title_10th_anniversary": [
+      "╊十╋",
+      "╊10╋"
+    ],
+    "title_150_level_attack_pilot": [
+      "150 级攻击机飞行员",
+      "Level 150 Attack Pilot"
+    ],
+    "title_1v1_duelist": [
+      "1v1 行家",
+      "1v1 Duelist"
+    ],
+    "title_1v1_hero": [
+      "决斗英雄",
+      "Duelist-hero"
+    ],
+    "title_1v1_master": [
+      "1v1 大师",
+      "1v1 Master-duelist"
+    ],
+    "title_1v1_racer": [
+      "1v1 赛手",
+      "1v1 Racer"
+    ],
+    "title_2026_challenger_mvp": [
+      "WTCS 2026 挑战者赛季 MVP",
+      "WTCS 2026 Challenger Season MVP"
+    ],
+    "title_2026_pro_mvp": [
+      "WTCS 2026 专业赛季 MVP",
+      "WTCS 2026 Pro Season MVP"
+    ],
+    "title_2v2_duelist": [
+      "2v2 行家",
+      "2v2 Duelist"
+    ],
+    "title_2v2_master": [
+      "2v2 大师",
+      "2v2 Master-Duelist"
+    ],
+    "title_3_years": [
+      "-- III --",
+      "-- III --"
+    ],
+    "title_aaa": [
+      "专业防空",
+      "Anti-Aircraft"
+    ],
+    "title_above_all": [
+      "凌云之志",
+      "Above All"
+    ],
+    "title_ace_of_the_sky": [
+      "长空之王",
+      "Ace of the Sky"
+    ],
+    "title_action_hero": [
+      "动作剧英雄",
+      "Action hero"
+    ],
+    "title_adamant": [
+      "坚定不移",
+      "Adamant"
+    ],
+    "title_adamant_fortress": [
+      "国之干城",
+      "Adamant Fortress"
+    ],
+    "title_aerial_predator": [
+      "鲨影贯空",
+      "Aerial Predator"
+    ],
+    "title_aerial_supremacy": [
+      "长空霸主",
+      "Aerial Supremacy"
+    ],
+    "title_aggressor": [
+      "入侵者",
+      "Aggressor"
+    ],
+    "title_air_hero": [
+      "空战竞技场英雄",
+      "Air Tournaments Hero"
+    ],
+    "title_air_master_4x4": [
+      "作战大师 4×4",
+      "Combat master 4x4"
+    ],
+    "title_air_superiority": [
+      "苍空卫士",
+      "Air Superiority"
+    ],
+    "title_air_superiority_2024": [
+      "2024“苍空卫士”锦标赛冠军",
+      "Air Superiority 2024 Champion"
+    ],
+    "title_air_superiority_contender": [
+      "苍空卫士参赛者",
+      "Air Superiority Contender"
+    ],
+    "title_air_test_evaluation_department": [
+      "飞行实验部",
+      "Air Test and Evaluation Department"
+    ],
+    "title_aircraft_designer": [
+      "气动模型设计师",
+      "Flight Model Designer"
+    ],
+    "title_all": [
+      "▂▀▄▅▃",
+      "▂▀▄▅▃"
+    ],
+    "title_all_you_need_is_snail": [
+      "蜗壳轮回",
+      "All You Need is Snail"
+    ],
+    "title_alpha_test_veteran": [
+      "资深内测人员",
+      "Alpha Test Veteran"
+    ],
+    "title_alpha_tester": [
+      "内测人员",
+      "Alpha Tester"
+    ],
+    "title_alpine_tiger": [
+      "阿尔卑斯之虎",
+      "Alpine Tiger"
+    ],
+    "title_altitude_speed_maneuver_fire": [
+      "保持高度，注意速度机动—开火！",
+      "Altitude - speed - maneuver - fire!"
+    ],
+    "title_ambush_master": [
+      "草丛在说话",
+      "Ambush Master"
+    ],
+    "title_american_tanker": [
+      "美国坦克大师",
+      "American Tanks Expert"
+    ],
+    "title_anarchist": [
+      "火箭狂",
+      "Blaster"
+    ],
+    "title_ancient_rus": [
+      "斯拉夫古人",
+      "Ancient Rus"
+    ],
+    "title_annihiltator": [
+      "唤雷者",
+      "Thunderer"
+    ],
+    "title_anti_government_army": [
+      "反抗军",
+      "Anti-government army"
+    ],
+    "title_anti_ship_gang_leader": [
+      "対艦番長",
+      "Anti-Ship Gang Leader"
+    ],
+    "title_any_time_wingman": [
+      "忠诚僚机",
+      "Any time Wingman"
+    ],
+    "title_apache": [
+      "阿帕奇战士",
+      "Apache"
+    ],
+    "title_apollo_chariot": [
+      "阿波罗战车",
+      "Apollo’s Chariot"
+    ],
+    "title_area88": [
+      "战区 88",
+      "AREA 88"
+    ],
+    "title_armed_to_the_teeth": [
+      "武装到牙齿",
+      "Armed to the Teeth"
+    ],
+    "title_armor_hard": [
+      "钢胆神威",
+      "Armor Hard"
+    ],
+    "title_armor_of_victory": [
+      "胜利战车",
+      "Armor of Victory"
+    ],
+    "title_armored_apex_2024": [
+      "2024 重装竞技场冠军",
+      "Armored Apex 2024 Champion"
+    ],
+    "title_artist_of_war": [
+      "战场艺术家",
+      "Artist of War"
+    ],
+    "title_aspiring_whale": [
+      "奋进巨鲸",
+      "Aspiring Whale"
+    ],
+    "title_atomic_heart": [
+      "原子之心",
+      "Atomic Heart"
+    ],
+    "title_author": [
+      "原创者",
+      "Author"
+    ],
+    "title_aye_of_the_tiger": [
+      "脑唬之眼",
+      "Aye of the Tigor"
+    ],
+    "title_back_in_black": [
+      "隐入黑暗",
+      "Back in Black"
+    ],
+    "title_balkan_attack_wing": [
+      "巴尔干攻击大队",
+      "Balkan Attack Wing"
+    ],
+    "title_baptized_by_fire": [
+      "炮火洗礼",
+      "Baptized by Fire"
+    ],
+    "title_bared_fangs": [
+      "锋芒毕露",
+      "Bared Fangs"
+    ],
+    "title_battering_ram": [
+      "攻城锤",
+      "Battering Ram"
+    ],
+    "title_battle_veteran": [
+      "百战老兵",
+      "Battle Veteran"
+    ],
+    "title_beach_heroes": [
+      "喋血滩头",
+      "Beach Heroes"
+    ],
+    "title_beachhead_gold": [
+      "浴血黄金滩头",
+      "Beachhead Gold"
+    ],
+    "title_beachhead_omaha": [
+      "浴血奥马哈滩头",
+      "Beachhead Omaha"
+    ],
+    "title_beard_man": [
+      "胡须男",
+      "Beard man"
+    ],
+    "title_bedouin": [
+      "贝都因人",
+      "Bedouin"
+    ],
+    "title_beeline": [
+      "嗡嗡嗡嗡",
+      "Bzzzzzzz"
+    ],
+    "title_bengal_tiger": [
+      "孟加拉勇虎",
+      "Bengal tiger"
+    ],
+    "title_berserker": [
+      "狂战士",
+      "Berserker"
+    ],
+    "title_best_buddies": [
+      "战场兄弟",
+      "Best Buddies"
+    ],
+    "title_best_goalkeeper_2023": [
+      "最佳门将 2023",
+      "Best Goalkeeper 2023"
+    ],
+    "title_best_goalkeeper_2024": [
+      "最佳门将 2024",
+      "Best Goalkeeper 2024"
+    ],
+    "title_best_goalkeeper_2025": [
+      "最佳门将 2025",
+      "Best Goalkeeper 2025"
+    ],
+    "title_best_goalkeeper_2026": [
+      "最佳门将 2026",
+      "Best Goalkeeper 2026"
+    ],
+    "title_best_striker_2023": [
+      "最佳前锋 2023",
+      "Best Striker 2023"
+    ],
+    "title_best_striker_2024": [
+      "最佳前锋 2024",
+      "Best Striker 2024"
+    ],
+    "title_best_striker_2025": [
+      "最佳前锋 2025",
+      "Best Striker 2025"
+    ],
+    "title_best_striker_2026": [
+      "最佳前锋 2026",
+      "Best Striker 2026"
+    ],
+    "title_best_winger_2023": [
+      "最佳边锋 2023",
+      "Best Winger 2023"
+    ],
+    "title_best_winger_2024": [
+      "最佳边锋 2024",
+      "Best Winger 2024"
+    ],
+    "title_best_winger_2025": [
+      "最佳边锋 2025",
+      "Best Winger 2025"
+    ],
+    "title_best_winger_2026": [
+      "最佳边锋 2026",
+      "Best Winger 2026"
+    ],
+    "title_beyond_reproach": [
+      "完美无瑕",
+      "Beyond Reproach"
+    ],
+    "title_big_ben": [
+      "大本钟",
+      "Big Ben"
+    ],
+    "title_big_gun": [
+      "大炮配大腕",
+      "Big Gun"
+    ],
+    "title_bird_of_passage": [
+      "候鸟",
+      "Bird of Passage"
+    ],
+    "title_bite_hard": [
+      "全力一击",
+      "Bite Hard"
+    ],
+    "title_black_luxury": [
+      "黑色致臻",
+      "Black Luxury"
+    ],
+    "title_black_shark": [
+      "黑鲨",
+      "Black Shark"
+    ],
+    "title_blitzwing": [
+      "闪电之翼",
+      "Blitzwing"
+    ],
+    "title_blue_blood": [
+      "蓝血贵族",
+      "Blue Blood"
+    ],
+    "title_born_to_win": [
+      "为胜利而生",
+      "Born to win"
+    ],
+    "title_brainiac": [
+      "超能天才",
+      "Brainiac"
+    ],
+    "title_brave_archer": [
+      "英勇射手",
+      "Brave Archer"
+    ],
+    "title_breton_corsair": [
+      "布列塔尼海盗",
+      "Breton Corsair"
+    ],
+    "title_british_tanker": [
+      "英国坦克大师",
+      "British Tank Expert"
+    ],
+    "title_brother_in_arms": [
+      "浴血兄弟",
+      "Brother in Arms"
+    ],
+    "title_brother_of_the_brush": [
+      "油漆工",
+      "Brother of the Brush"
+    ],
+    "title_brt": [
+      "Brrrrrrrrrrrrrrrrrrrrrrrt",
+      "Brrrrrrrrrrrrrrrrrrrrrrrt"
+    ],
+    "title_camp_girls": [
+      "驻屯地娘",
+      "Camp Girls"
+    ],
+    "title_cannon_fodder": [
+      "炮灰",
+      "Cannon Fodder"
+    ],
+    "title_cavalier_cross_distinguished_service": [
+      "杰出服役十字章获得者",
+      "Cavalier of the Distinguished Service Cross"
+    ],
+    "title_cavalier_cross_merit_of_war": [
+      "战功十字章勋位骑士",
+      "Cavalier of the Cross of Merit of War"
+    ],
+    "title_cavalier_german_gold_cross": [
+      "金质德意志十字战争勋章获得者",
+      "Cavalier of the German Cross in Gold"
+    ],
+    "title_cavalier_grand_sword_cross": [
+      "皇家骑士大十字宝剑勋章勋位骑士",
+      "Knight of the Grand Sword Cross"
+    ],
+    "title_cavalier_knight_kross": [
+      "骑士铁十字章获得者",
+      "Cavalier of the Knights Cross"
+    ],
+    "title_cavalier_legion_of_honour": [
+      "国家荣誉军团勋章勋位骑士",
+      "Chevalier of the Legion of Honour"
+    ],
+    "title_cavalier_liberation": [
+      "法国解放勋章勋位骑士",
+      "Cavalier of the Order of Liberation"
+    ],
+    "title_cavalier_medal_of_honor": [
+      "荣誉勋章获得者",
+      "Cavalier of the Medal of Honor"
+    ],
+    "title_cavalier_order_cloud_banner": [
+      "云麾勋章受章者",
+      "Cavalier of the Order of the Cloud and Banner"
+    ],
+    "title_cavalier_order_crown_italy": [
+      "意大利王冠勋章勋位骑士",
+      "Cavalier of the Order of the Crown of Italy"
+    ],
+    "title_cavalier_order_distinguished_service": [
+      "杰出服务勋章勋位骑士",
+      "Cavalier of the Distinguished Service Order"
+    ],
+    "title_cavalier_order_golden_kite": [
+      "获颁金鸱勋章",
+      "Cavalier of the Order of the Golden Kite"
+    ],
+    "title_cavalier_order_of_glory": [
+      "荣膺光荣勋章",
+      "Cavalier of the Order of Glory"
+    ],
+    "title_cavalier_order_patriotic_war": [
+      "荣膺卫国战争勋章",
+      "Cavalier of the Order of the Patriotic War"
+    ],
+    "title_cavalier_order_precious_tripod": [
+      "宝鼎勋章受章者",
+      "Cavalier of the Order of Precious Tripod"
+    ],
+    "title_cavalier_order_red_banner": [
+      "荣膺红旗勋章",
+      "Cavalier of the Order of the Red Banner"
+    ],
+    "title_cavalier_order_red_star": [
+      "荣膺红星勋章",
+      "Cavalier of the Order of the Red Star"
+    ],
+    "title_cavalier_order_rising_sun": [
+      "获颁旭日章",
+      "Cavalier of the Order of the Rising Sun"
+    ],
+    "title_cavalier_order_sacred_treasure": [
+      "获颁瑞宝章",
+      "Cavalier of the Order of the Sacred Treasure"
+    ],
+    "title_cavalier_order_savoy": [
+      "萨伏依军功勋章勋位骑士",
+      "Cavalier of the Order of Savoy"
+    ],
+    "title_cavalier_sword_cross": [
+      "皇家宝剑徽章勋位骑士",
+      "Cavalier of the Order of the Sword Cross"
+    ],
+    "title_cavalier_victoria_cross": [
+      "维多利亚十字章勋位骑士",
+      "Cavalier of the Victoria Cross"
+    ],
+    "title_centurion": [
+      "百夫长",
+      "Centurion"
+    ],
+    "title_certain_victory_sure_victory_invincibility": [
+      "必胜不败",
+      "Certain victory, Sure victory, Invincibility"
+    ],
+    "title_chainsaw_killer": [
+      "电锯杀人狂",
+      "Chainsaw Killer"
+    ],
+    "title_challenger_grand_champion_2026": [
+      "2026 冠军挑战者",
+      "Challenger Grand Champion 2026"
+    ],
+    "title_chameleon": [
+      "变色龙",
+      "Chameleon"
+    ],
+    "title_champion": [
+      "我是冠军",
+      "Champion"
+    ],
+    "title_chat_moderator": [
+      "聊天频道管理员",
+      "Chat Moderator"
+    ],
+    "title_chevalier": [
+      "荣誉骑士",
+      "Chevalier"
+    ],
+    "title_chevalier_of_france": [
+      "国家功勋勋章勋位骑士",
+      "Chevalier of the Order of Merit of France"
+    ],
+    "title_chief_mate": [
+      "海军大副",
+      "Chief mate"
+    ],
+    "title_chief_research_pilot": [
+      "高级飞行研究员",
+      "Senior Research Pilot"
+    ],
+    "title_china_cbt_elite": [
+      "内测元勋",
+      "CBT Elite"
+    ],
+    "title_china_cbt_hero": [
+      "集结精英",
+      "CBT Hero"
+    ],
+    "title_chronicle": [
+      "战争胜利者",
+      "Champion of War"
+    ],
+    "title_cinnamon_collector": [
+      "调料收藏家",
+      "Cinnamon collector"
+    ],
+    "title_combat_proven": [
+      "身经百战",
+      "Combat Proven"
+    ],
+    "title_combined_hero": [
+      "联动战斗竞技场英雄",
+      "Combined Tournaments Hero"
+    ],
+    "title_community_helper": [
+      "社区助理",
+      "Community Helper"
+    ],
+    "title_community_manager": [
+      "社区管理员",
+      "Community Manager"
+    ],
+    "title_comrade": [
+      "革命同志",
+      "Comrade"
+    ],
+    "title_connoisseur": [
+      "载具鉴赏家",
+      "Connoisseur"
+    ],
+    "title_conqueror": [
+      "征服者",
+      "Conqueror"
+    ],
+    "title_conqueror_of_pandora": [
+      "潘多拉星征服者",
+      "Conqueror of Pandora"
+    ],
+    "title_content_partner": [
+      "恰逢其时",
+      "Under the Wire"
+    ],
+    "title_cool_hand": [
+      "无情铁手",
+      "Cool Hand"
+    ],
+    "title_copa_hispana": [
+      "鏖战“西班牙杯”",
+      "Copa Hispana"
+    ],
+    "title_council_member": [
+      "玩家理事会成员",
+      "Council Member"
+    ],
+    "title_cowboy": [
+      "▃ 牛仔 ▃",
+      "▃ Cowboy ▃"
+    ],
+    "title_crawl_buy_repeat": [
+      "爬行·消费·轮回",
+      "Crawl. Buy. Repeat."
+    ],
+    "title_creating_the_game": [
+      "属于我的游戏",
+      "Creating the Game"
+    ],
+    "title_crimson_angel": [
+      "猩红天使",
+      "Crimson angel"
+    ],
+    "title_crusher": [
+      "重拳出击",
+      "Crusher"
+    ],
+    "title_cyber_competitor": [
+      "赛博行者",
+      "Cyber-Competitor"
+    ],
+    "title_cyber_warrior": [
+      "赛博战士",
+      "Cyber Warrior"
+    ],
+    "title_dab_hand": [
+      "军事行家",
+      "Dab Hand"
+    ],
+    "title_daiku": [
+      "日式长弓",
+      "Daikyu"
+    ],
+    "title_dancing_dragon": [
+      "龙举云兴",
+      "Dancing dragon"
+    ],
+    "title_daredevil": [
+      "胆大妄为",
+      "Daredevil"
+    ],
+    "title_dark_menace": [
+      "暗影危机",
+      "Dark Menace"
+    ],
+    "title_dark_strike_witcher": [
+      "异形军母巢",
+      "Dark Strike Witcher"
+    ],
+    "title_dashing_hussar": [
+      "骑兵队，进攻！",
+      "Dashing Hussar"
+    ],
+    "title_death_gods": [
+      "收割者",
+      "Reaper"
+    ],
+    "title_deception_master": [
+      "兵者诡道",
+      "Deception Master"
+    ],
+    "title_deck_the_halls": [
+      "节日到来乐满堂",
+      "Deck the Halls"
+    ],
+    "title_deeds_not_words": [
+      "行胜于言",
+      "Deeds not Words"
+    ],
+    "title_defender_of_london": [
+      "伦敦守护者",
+      "Defender of London"
+    ],
+    "title_defender_of_pandora": [
+      "潘多拉星守护者",
+      "Defender of Pandora"
+    ],
+    "title_defender_of_the_fatherland": [
+      "祖国保卫者",
+      "Defender of the Fatherland"
+    ],
+    "title_defender_realm": [
+      "国境守卫者",
+      "Defender of the Realm"
+    ],
+    "title_demolition_man": [
+      "毁灭者",
+      "Destroyer"
+    ],
+    "title_demon_camber": [
+      "恶魔改装",
+      "Demon of Camber"
+    ],
+    "title_desert_lion": [
+      "沙漠之狮",
+      "Desert Lion"
+    ],
+    "title_desert_predator": [
+      "沙漠掠食者",
+      "Desert Predator"
+    ],
+    "title_desert_wind": [
+      "沙漠之风",
+      "Desert Wind"
+    ],
+    "title_desert_wolf": [
+      "沙漠之狼",
+      "Desert Wolf"
+    ],
+    "title_destroy_every_enemy": [
+      "见敌必杀",
+      "Destroy Every Enemy"
+    ],
+    "title_devastator": [
+      "凌弱暴寡",
+      "Devastator"
+    ],
+    "title_developer": [
+      "开发人员",
+      "Developer"
+    ],
+    "title_devil_dog": [
+      "恶魔之犬",
+      "Devil Dog"
+    ],
+    "title_devilish_sting": [
+      "恶魔蛰刺",
+      "Devilish Sting"
+    ],
+    "title_devils_disciple": [
+      "魔鬼使徒",
+      "The Devil's Disciple"
+    ],
+    "title_dial_m_for_marder": [
+      "转轮金枪客",
+      "Dial M for Marder"
+    ],
+    "title_diavolo_rosso": [
+      "红色恶魔",
+      "Diavolo Rosso"
+    ],
+    "title_die_hard": [
+      "至死方休",
+      "Die Hard"
+    ],
+    "title_disco_tanker": [
+      "迪斯科坦克手",
+      "Disco Tanker"
+    ],
+    "title_disguise_expert": [
+      "伪装大师",
+      "Master of Disguise"
+    ],
+    "title_dive_dive_dive": [
+      "Dive, dive, dive!",
+      "Dive, dive, dive!"
+    ],
+    "title_diving_threat": [
+      "空中送葬者",
+      "Diving Threat"
+    ],
+    "title_djinn_of_all_deserts": [
+      "大漠灯神",
+      "Djinn of All Deserts"
+    ],
+    "title_dmm_achiever_of_wt": [
+      "2021 • War Thunder 见证者",
+      "Achiever of War Thunder 2021"
+    ],
+    "title_dmm_games_15th_anniversary": [
+      "DMM GAMES 平台 15 周年",
+      "DMM GAMES Platform 15th Anniversary"
+    ],
+    "title_dmm_games_wt_japan_10th_anniversary": [
+      "日本 DMM GAMES WT 十周年",
+      "DMM GAMES WT Japan 10th Anniversary"
+    ],
+    "title_don_quixote": [
+      "唐·吉坷德",
+      "Don Quixote"
+    ],
+    "title_doppelganger": [
+      "二重身",
+      "Doppelganger"
+    ],
+    "title_down": [
+      "一路向下！",
+      "Down!"
+    ],
+    "title_eagle": [
+      "▀ 战鹰 ▀",
+      "▀ Eagle ▀"
+    ],
+    "title_educator": [
+      "循循善诱",
+      "Educator"
+    ],
+    "title_elite_commander": [
+      "精英指挥官",
+      "Elite Commander"
+    ],
+    "title_elite_strike_witcher": [
+      "♪ 我所能做的事 ♪",
+      "Elite Strike Witcher"
+    ],
+    "title_elsa_fan": [
+      "爱尔莎粉丝",
+      "Elsa's fan"
+    ],
+    "title_elusive_musketeer": [
+      "神秘火枪手",
+      "The Elusive Musketeer"
+    ],
+    "title_emily_fan": [
+      "艾米莉粉丝",
+      "Fan of Emily"
+    ],
+    "title_esport_enjoyer": [
+      "电竞忠实粉丝",
+      "eSport Enjoyer"
+    ],
+    "title_esport_manager": [
+      "电竞赛事经理",
+      "eSport Manager"
+    ],
+    "title_esport_master": [
+      "eSports 大师",
+      "eSports Master"
+    ],
+    "title_esportsready_champion": [
+      "专业电竞游戏大赛冠军",
+      "eSportsReady Champion"
+    ],
+    "title_esportsready_contender": [
+      "专业电竞游戏大赛参与者",
+      "eSportsReady Contender"
+    ],
+    "title_esportsready_fan": [
+      "专业电竞游戏粉丝",
+      "eSportsReady Fan"
+    ],
+    "title_etranger": [
+      "异乡人",
+      "étranger"
+    ],
+    "title_everything_for_the_fatherland": [
+      "一切为了祖国",
+      "Everything for the Fatherland"
+    ],
+    "title_experienced_pilot": [
+      "空战专家",
+      "Fighter"
+    ],
+    "title_experimental": [
+      "实践出真知",
+      "Experimental"
+    ],
+    "title_explorer": [
+      "探险家",
+      "Explorer"
+    ],
+    "title_faithful_warrior": [
+      "忠诚赞歌",
+      "Faithful Warrior"
+    ],
+    "title_falcon": [
+      "▂ 猎鹰 ▂",
+      "▂ Falcon ▂"
+    ],
+    "title_falcon_slayer": [
+      "猎隼对决",
+      "Falcon Slayer"
+    ],
+    "title_fanboy": [
+      "蜗牛小迷弟",
+      "Fanboy"
+    ],
+    "title_fangs_of_steel": [
+      "披坚执锐",
+      "Fangs of Steel"
+    ],
+    "title_fb_quiz_expert": [
+      "Answer 7 of 10 questions correctly using FB application.",
+      "Answer 7 of 10 questions correctly using FB application."
+    ],
+    "title_fear_naught": [
+      "无畏",
+      "Fear Naught"
+    ],
+    "title_fearless": [
+      "无所畏惧",
+      "Fearless"
+    ],
+    "title_ferocious": [
+      "狂风肆虐",
+      "Ferocious"
+    ],
+    "title_fighter_superiority": [
+      "格斗至上",
+      "Fighter Superiority"
+    ],
+    "title_fighting_for_justice": [
+      "为正义而战",
+      "Fighting for justice"
+    ],
+    "title_fighting_mary": [
+      "战斗玛丽",
+      "Fighting Mary"
+    ],
+    "title_fightingest": [
+      "头号勇士",
+      "Fightingest"
+    ],
+    "title_final_goal_keeper_of_defense": [
+      "国土防卫最后堡垒",
+      "Final Goal Keeper of Defense"
+    ],
+    "title_fine_art_expert": [
+      "艺术家",
+      "Fine Art Expert"
+    ],
+    "title_fire_breathing": [
+      "喷射火焰",
+      "Fire-Breathing"
+    ],
+    "title_fire_raiser": [
+      "空中点火者",
+      "Fire-Raiser"
+    ],
+    "title_fireball": [
+      "火球",
+      "Fire Ball"
+    ],
+    "title_firebringer": [
+      "传火者",
+      "Firebringer"
+    ],
+    "title_firefront": [
+      "烈火前线",
+      "Fire Front"
+    ],
+    "title_first_in_deed": [
+      "敢为人先",
+      "First in Deed"
+    ],
+    "title_first_line_of_defense": [
+      "快速响应为防卫关键",
+      "Key to Defense, Ready Anytime"
+    ],
+    "title_first_on_the_track": [
+      "抢先试驾",
+      "First on the Track"
+    ],
+    "title_first_things_first_planes": [
+      "首先当然是飞机！",
+      "First things first - planes!"
+    ],
+    "title_first_to_fight": [
+      "一骑当先",
+      "First to Fight"
+    ],
+    "title_fitter": [
+      "装配匠",
+      "Fitter"
+    ],
+    "title_five_minutes_of_fame": [
+      "值得纪念的五分钟",
+      "Five Minutes of Fame"
+    ],
+    "title_fivesticks_team_fan": [
+      "FiveSticks 战队粉丝",
+      "FiveSticks Team Fan"
+    ],
+    "title_flaming_arrow": [
+      "烈焰穿云",
+      "Flaming Arrow"
+    ],
+    "title_flying_ace": [
+      "空战王牌",
+      "Ace"
+    ],
+    "title_flying_dragon": [
+      "飞龙在天",
+      "Flying Dragon"
+    ],
+    "title_flying_leopard": [
+      "飞豹",
+      "Flying leopard"
+    ],
+    "title_flying_tank": [
+      "飞行坦克",
+      "Flying Tank"
+    ],
+    "title_flying_tiger": [
+      "飞虎",
+      "Flying Tiger"
+    ],
+    "title_follow_me": [
+      "同志们，跟我来！",
+      "Follow me, comrades!"
+    ],
+    "title_followme_if_you_have_the_will": [
+      "有志者，随我上阵",
+      "Follow Me If You Have the Will"
+    ],
+    "title_football_fan": [
+      "狂热球迷",
+      "Football Fan"
+    ],
+    "title_football_league_2026": [
+      "2026 足球联赛",
+      "Football League 2026"
+    ],
+    "title_football_league_2026_champion": [
+      "2026 足球联赛冠军",
+      "Football League 2026 Champion"
+    ],
+    "title_footballer": [
+      "足球运动员",
+      "Footballer"
+    ],
+    "title_forum_moderator": [
+      "论坛管理员",
+      "Forum Moderator"
+    ],
+    "title_freedom_fighter": [
+      "自由战士",
+      "Freedom Fighter"
+    ],
+    "title_french_tanker": [
+      "法国坦克大师",
+      "French Tank Expert"
+    ],
+    "title_fuji_school_brigade": [
+      "富士教导团",
+      "Fuji School Brigade"
+    ],
+    "title_fullsterkur": [
+      "力敌千钧",
+      "Fullsterkur"
+    ],
+    "title_furinkazan": [
+      "风林火山",
+      "Fūrinkazan"
+    ],
+    "title_future_belongs_to_the_snail": [
+      "未来属于蜗们！",
+      "Future belongs to the Snail"
+    ],
+    "title_gaijin_administrator": [
+      "Gaijin 高管",
+      "Gaijin Administrator"
+    ],
+    "title_gaijin_legion": [
+      "蜗牛军团",
+      "Gaijin Legion"
+    ],
+    "title_gaijin_shogun": [
+      "异邦将军",
+      "Gaijin Shogun"
+    ],
+    "title_gallant": [
+      "勇气之歌",
+      "Gallant"
+    ],
+    "title_gambling_dragon": [
+      "游龙戏珠",
+      "Gambling Dragon"
+    ],
+    "title_game_master": [
+      "游戏管理员",
+      "Game Master"
+    ],
+    "title_german_tanker": [
+      "德国坦克大师",
+      "German Tank Expert"
+    ],
+    "title_gf_challenger_mvp": [
+      "挑战者联赛总决赛 MVP",
+      "Grand Finals Challenger MVP"
+    ],
+    "title_gf_pro_mvp": [
+      "专业联赛总决赛 MVP",
+      "Grand Finals Pro MVP"
+    ],
+    "title_gladiators4v4": [
+      "4v4 角斗士",
+      "Gladiators 4v4"
+    ],
+    "title_gladiators_2x2": [
+      "2v2 角斗士",
+      "Gladiators 2x2"
+    ],
+    "title_glorious_corsair": [
+      "光荣私掠",
+      "Glorious Corsair"
+    ],
+    "title_glorious_hit": [
+      "光荣暴击",
+      "Glorious Hit"
+    ],
+    "title_god_of_thunder": [
+      "雷神",
+      "God of Thunder"
+    ],
+    "title_god_of_vengeance": [
+      "复仇女神",
+      "God of Vengeance"
+    ],
+    "title_god_of_war": [
+      "战争教父",
+      "God of War"
+    ],
+    "title_god_thunder_corps": [
+      "神雷部队",
+      "God Thunder Corps"
+    ],
+    "title_gold_must_flow": [
+      "金鹰必须流动",
+      "The Gold must flow"
+    ],
+    "title_golden_eagle": [
+      "金色雄鹰",
+      "Golden Eagle"
+    ],
+    "title_golden_eye": [
+      "黄金眼",
+      "Golden Eye"
+    ],
+    "title_golden_legion": [
+      "黄金圣域",
+      "Golden Legion"
+    ],
+    "title_golden_puppy": [
+      "金毛犬",
+      "Golden Puppy"
+    ],
+    "title_golden_spears_and_iron_horses": [
+      "金戈铁马",
+      "Golden Spears and Iron Horses"
+    ],
+    "title_golden_tank": [
+      "黄金坦",
+      "Golden Tank"
+    ],
+    "title_got_a_cruiser": [
+      "开上我的巡洋舰！",
+      "I've got a cruiser!"
+    ],
+    "title_grand_final_champion": [
+      "天梯总决赛冠军",
+      "Grand Final Champion"
+    ],
+    "title_grand_master_champion_2026": [
+      "2026 大满冠",
+      "Grand Master Champion 2026"
+    ],
+    "title_grandmaster": [
+      "决斗大师",
+      "Grandmaster"
+    ],
+    "title_grasping": [
+      "贪得无厌",
+      "Grasping"
+    ],
+    "title_greasemonkey": [
+      "专业维修",
+      "Greasemonkey"
+    ],
+    "title_great_war_veteran": [
+      "欧战英豪",
+      "Great War Veteran"
+    ],
+    "title_green_dragon": [
+      "青龙偃月",
+      "Green Dragon"
+    ],
+    "title_griffin": [
+      "狮鹫",
+      "Griffin"
+    ],
+    "title_ground_attack_genius": [
+      "舔地小天才",
+      "Ground attack genius"
+    ],
+    "title_guardian": [
+      "皇家卫队",
+      "Royal Guard"
+    ],
+    "title_guardian_of_empire": [
+      "国门卫士",
+      "Guardian of Empire"
+    ],
+    "title_gunner_for_one": [
+      "一个人的装填",
+      "Gunner for one"
+    ],
+    "title_guns_actually": [
+      "口径至上",
+      "Guns Actually"
+    ],
+    "title_hammerhead": [
+      "锤头狂鲨",
+      "Hammerhead"
+    ],
+    "title_handyman": [
+      "巧手先生",
+      "Handyman"
+    ],
+    "title_hear_me_rawr": [
+      "且听战吼！",
+      "Hear me RAWR!"
+    ],
+    "title_heat_seeker": [
+      "热力追踪",
+      "Heat Seeker"
+    ],
+    "title_hell_on_wheels": [
+      "地狱之轮",
+      "Hell on Wheels"
+    ],
+    "title_helper": [
+      "论坛帮手",
+      "Forum Helper"
+    ],
+    "title_hero_colosseum": [
+      "斗兽场英雄",
+      "Hero of the Colosseum"
+    ],
+    "title_hero_of_dover": [
+      "多佛英雄",
+      "Hero of Dover"
+    ],
+    "title_hero_of_kursk": [
+      "库尔斯克英雄",
+      "Hero of Kursk"
+    ],
+    "title_hero_of_midway": [
+      "中途岛英雄",
+      "Hero of Midway"
+    ],
+    "title_hero_of_stalingrad": [
+      "斯大林格勒英雄",
+      "Hero of Stalingrad"
+    ],
+    "title_hero_olympus": [
+      "奧林匹斯英豪",
+      "Hero of the Olympus"
+    ],
+    "title_hidalgo": [
+      "西班牙贵族",
+      "Hidalgo"
+    ],
+    "title_high_roller": [
+      "挥金如土",
+      "High Roller"
+    ],
+    "title_his_majestys_finest": [
+      "皇家精英",
+      "His Majesty's Finest"
+    ],
+    "title_honour_and_glory": [
+      "光荣颂歌",
+      "Honour and Glory"
+    ],
+    "title_hornet": [
+      "破坏者",
+      "Demolition Man"
+    ],
+    "title_horrendous": [
+      "毛骨悚然",
+      "Horrendous"
+    ],
+    "title_hot_headed": [
+      "鲁莽从事",
+      "Hot-Headed"
+    ],
+    "title_hot_shot": [
+      "炽烈弹丸",
+      "Hot Shot"
+    ],
+    "title_hotshot": [
+      "炙手可热",
+      "Hotshot"
+    ],
+    "title_hovering_threat": [
+      "空中女武神",
+      "Hovering Threat"
+    ],
+    "title_i_dont_want_it_until_i_win": [
+      "胜战之前，私欲止步",
+      "I don't want it until I win"
+    ],
+    "title_if_not_us_then_who": [
+      "若非我部，谁承其责？",
+      "If Not Us, Then Who?"
+    ],
+    "title_ignis_avis_team_fan": [
+      "Ignis Avis 战队粉丝",
+      "Ignis Avis Team Fan"
+    ],
+    "title_im_here_to_stay": [
+      "百年好合",
+      "I'm here to stay"
+    ],
+    "title_imperial_japanese_navy": [
+      "軍海國帝本日大",
+      "Imperial Japanese Navy"
+    ],
+    "title_impetuous": [
+      "横冲直撞",
+      "Impetuous"
+    ],
+    "title_in_the_black": [
+      "夜黑金曜",
+      "In the Black"
+    ],
+    "title_inapproachable": [
+      "飞行刺猬",
+      "Unapproachable"
+    ],
+    "title_incinerator": [
+      "焚烧殆尽",
+      "Incinerator"
+    ],
+    "title_indra": [
+      "因陀罗",
+      "Indra"
+    ],
+    "title_inhabitants_of_the_planet_wt": [
+      "WT 星人",
+      "Inhabitants of the Planet WT"
+    ],
+    "title_intellectual": [
+      "知识学爆",
+      "Intellectual"
+    ],
+    "title_iron_claw": [
+      "爪牙之士",
+      "Iron Claw"
+    ],
+    "title_iron_duke": [
+      "铁公爵",
+      "Iron Duke"
+    ],
+    "title_iron_heart": [
+      "钢胆雄心",
+      "Iron Heart"
+    ],
+    "title_iron_warrior": [
+      "铁血勇士",
+      "Iron Warrior"
+    ],
+    "title_jack_of_all_trades": [
+      "全能战士",
+      "Jack of all Trades"
+    ],
+    "title_janissary": [
+      "耶尼切里",
+      "Janissary"
+    ],
+    "title_japanese_tanker": [
+      "日本坦克大师",
+      "Japanese Tank Expert"
+    ],
+    "title_jet_powered": [
+      "喷气动力",
+      "Jet-Powered"
+    ],
+    "title_jgsdf_girls": [
+      "陆自娘",
+      "JGSDF Girls"
+    ],
+    "title_judgment_day": [
+      "审判日",
+      "Judgment Day"
+    ],
+    "title_jungle_warrior": [
+      "丛林勇士",
+      "Jungle Warrior"
+    ],
+    "title_kate_fan": [
+      "凯特粉丝",
+      "Kate's fan"
+    ],
+    "title_key_to_defense_ready_anytime": [
+      "海上防卫第一线",
+      "First Line of Defense"
+    ],
+    "title_key_to_victory": [
+      "科学技术是空战胜利之本",
+      "Technological Supremacy Dictates the Battle in the Sky"
+    ],
+    "title_keyboard_snail": [
+      "论坛幸存者",
+      "Forum Survivor"
+    ],
+    "title_knight": [
+      "▄ 骑士 ▄",
+      "▄ Knight ▄"
+    ],
+    "title_knight_of_the_azure_sky": [
+      "碧空骑士",
+      "Knight of the Azure Sky"
+    ],
+    "title_knight_of_the_north": [
+      "北方骑士",
+      "Knight of the North"
+    ],
+    "title_kraken": [
+      "海妖",
+      "Sea dog"
+    ],
+    "title_last_legionnaire": [
+      "最后的军团战士",
+      "The Last Legionnaire"
+    ],
+    "title_league_champion": [
+      "War Thunder 联赛冠军",
+      "War Thunder League Champion"
+    ],
+    "title_league_winner": [
+      "War Thunder 联赛获胜者",
+      "War Thunder League Winner"
+    ],
+    "title_legendary_pilot": [
+      "传奇飞行员",
+      "Legendary Pilot"
+    ],
+    "title_legionnaire": [
+      "军团战士",
+      "Legionnaire"
+    ],
+    "title_let_the_shells_fly": [
+      "让榴弹飞",
+      "Let the Shells Fly"
+    ],
+    "title_lets_go": [
+      "我出发了！",
+      "Let’s go!"
+    ],
+    "title_liberator": [
+      "解放者",
+      "Liberator"
+    ],
+    "title_lightning_attack": [
+      "闪电奇袭",
+      "Lightning attack"
+    ],
+    "title_ling_fan": [
+      "阿翎粉丝",
+      "Fan of Ling"
+    ],
+    "title_lion_cub": [
+      "幼狮",
+      "Lion Cub"
+    ],
+    "title_lionhearted": [
+      "狮心骑士",
+      "Lionhearted"
+    ],
+    "title_live_moderator": [
+      "Live 团队",
+      "Live Moderator"
+    ],
+    "title_lizard": [
+      "蜥蜴人",
+      "Lizard"
+    ],
+    "title_long_lance": [
+      "深海长矛",
+      "Long Lance"
+    ],
+    "title_lookout": [
+      "蓝海守望者",
+      "Lookout"
+    ],
+    "title_loongs_awakening": [
+      "巨龙觉醒",
+      "Loong's Awakening"
+    ],
+    "title_loot_carrier": [
+      "废土之光",
+      "Loot carrier"
+    ],
+    "title_lord_of_the_night": [
+      "终夜霸主",
+      "Lord of the Night"
+    ],
+    "title_loyal": [
+      "忠贞不渝",
+      "Loyal"
+    ],
+    "title_lucky_ship": [
+      "幸运舰",
+      "Lucky Ship"
+    ],
+    "title_luxury_is_the_enemy": [
+      "奢侈是胜战之敌",
+      "Luxury is the enemy"
+    ],
+    "title_mad_as_a_hornet": [
+      "凌厉狂蜂",
+      "Mad as a Hornet"
+    ],
+    "title_made_in_usa": [
+      "美国制造",
+      "Made in USA"
+    ],
+    "title_madman": [
+      "狂人！",
+      "Madman!"
+    ],
+    "title_maestro": [
+      "战斗大师",
+      "Maestro"
+    ],
+    "title_major_1_challenger_champion": [
+      "挑战者 Major I 冠军",
+      "Major I Challenger Champion"
+    ],
+    "title_major_1_challenger_mvp": [
+      "挑战者 Major I MVP",
+      "Major I Challenger MVP"
+    ],
+    "title_major_1_pro_champion": [
+      "专业联赛 Major I 冠军",
+      "Major I Pro Champion"
+    ],
+    "title_major_1_pro_mvp": [
+      "专业联赛 Major I MVP",
+      "Major I Pro MVP"
+    ],
+    "title_major_2_challenger_champion": [
+      "挑战者 Major II 冠军",
+      "Major II Challenger Champion"
+    ],
+    "title_major_2_challenger_mvp": [
+      "挑战者 Major II MVP",
+      "Major II Challenger MVP"
+    ],
+    "title_major_2_pro_champion": [
+      "专业联赛 Major II 冠军",
+      "Major II Pro Champion"
+    ],
+    "title_major_2_pro_mvp": [
+      "专业联赛 Major II MVP",
+      "Major II Pro MVP"
+    ],
+    "title_major_3_challenger_champion": [
+      "挑战者 Major III 冠军",
+      "Major III Challenger Champion"
+    ],
+    "title_major_3_challenger_mvp": [
+      "挑战者 Major III MVP",
+      "Major III Challenger MVP"
+    ],
+    "title_major_3_pro_champion": [
+      "专业联赛 Major III 冠军",
+      "Major III Pro Champion"
+    ],
+    "title_major_3_pro_mvp": [
+      "专业联赛 Major III MVP",
+      "Major III Pro MVP"
+    ],
+    "title_mans_dignity": [
+      "挽尊",
+      "Man's Dignity"
+    ],
+    "title_maria_fan": [
+      "玛丽亚粉丝",
+      "Maria's fan"
+    ],
+    "title_master_aircraft_designer": [
+      "高级气动模型设计师",
+      "Senior Flight Model Designer"
+    ],
+    "title_master_harpooner": [
+      "炸鱼高手",
+      "Master Harpooner"
+    ],
+    "title_master_of_destruction": [
+      "毁灭宗师",
+      "Master of Destruction"
+    ],
+    "title_matador": [
+      "斗牛士",
+      "Matador"
+    ],
+    "title_maverick": [
+      "独行侠",
+      "Maverick"
+    ],
+    "title_meijin": [
+      "统率名人",
+      "Meijin"
+    ],
+    "title_meister": [
+      "武斗宗师",
+      "Meister"
+    ],
+    "title_melomaniac": [
+      "音乐狂",
+      "Melomaniac"
+    ],
+    "title_mercenary": [
+      "雇佣兵",
+      "Mercenary"
+    ],
+    "title_merciless": [
+      "残酷无情",
+      "Merciless"
+    ],
+    "title_mighty_endeavor": [
+      "卓绝的努力",
+      "The Mighty Endeavor"
+    ],
+    "title_mobile_warrior": [
+      "机动步兵",
+      "Mobile Warrior"
+    ],
+    "title_musketeer": [
+      "火枪手",
+      "Musketeer"
+    ],
+    "title_my_castle": [
+      "我的温馨城堡",
+      "My castle"
+    ],
+    "title_national_coordinator": [
+      "社区协调员",
+      "National Coordinator"
+    ],
+    "title_neptune": [
+      "海王星行动",
+      "Neptune"
+    ],
+    "title_never_pass_a_fault": [
+      "不容有失",
+      "Never Pass a Fault"
+    ],
+    "title_nine_lived": [
+      "九条命",
+      "Nine Lives"
+    ],
+    "title_no_one_but_us": [
+      "舍我其谁",
+      "No one but us"
+    ],
+    "title_nomad": [
+      "游牧民",
+      "Nomad"
+    ],
+    "title_normandy_ace": [
+      "诺曼底王牌",
+      "Normandy Ace"
+    ],
+    "title_olyst_champion": [
+      "OlySt 杯冠军",
+      "OlySt CUP Champion"
+    ],
+    "title_olyst_champion_2": [
+      "第二届 OlySt 杯冠军",
+      "OlySt CUP II Champion"
+    ],
+    "title_olyst_contender": [
+      "OlySt 杯参赛者",
+      "OlySt CUP Contender"
+    ],
+    "title_olyst_contender_2": [
+      "第二届 OlySt 杯参赛者",
+      "OlySt CUP II Contender"
+    ],
+    "title_olyst_fan": [
+      "OlySt 队粉丝",
+      "OlySt Team Fan"
+    ],
+    "title_omega_predator": [
+      "欧米茄掠食者",
+      "Omega Predator"
+    ],
+    "title_on_a_roll": [
+      "好运连连",
+      "On a roll"
+    ],
+    "title_on_full_alert": [
+      "全面警戒",
+      "On Full Alert"
+    ],
+    "title_on_the_plus_side": [
+      "居高临下",
+      "On the plus side"
+    ],
+    "title_one_for_all": [
+      "一骑当千",
+      "One for All"
+    ],
+    "title_one_in_a_phillion": [
+      "百万 Phly 粉",
+      "One In A Phillion"
+    ],
+    "title_oni_no_yamashiro": [
+      "鬼之山城",
+      "Oni no Yamashiro"
+    ],
+    "title_onriedo_gongujodo": [
+      "厌离秽土 欣求净土",
+      "Onriedo-Gongujodo"
+    ],
+    "title_opposing_force": [
+      "针锋相对",
+      "Opposing force"
+    ],
+    "title_orochi": [
+      "八岐大蛇",
+      "Orochi"
+    ],
+    "title_overclocked": [
+      "性能超频",
+      "Overclocked"
+    ],
+    "title_overlord": [
+      "战争霸主",
+      "Overlord"
+    ],
+    "title_paladin_of_sovereignty": [
+      "主权骑士",
+      "The paladin of sovereignty"
+    ],
+    "title_panfilov": [
+      "潘菲洛夫勇士",
+      "Panfilov's Guardsman"
+    ],
+    "title_pathfinder": [
+      "开拓者",
+      "Pathfinder"
+    ],
+    "title_pathway_to_stars": [
+      "直抵繁星",
+      "Pathway to the Stars"
+    ],
+    "title_peoples_avenger": [
+      "抗争怒潮",
+      "People's Avenger"
+    ],
+    "title_per_ardua_ad_astra": [
+      "循此苦旅，以达天际",
+      "Per Ardua Ad Astra"
+    ],
+    "title_perfectionist": [
+      "完美主义者",
+      "Perfectionist"
+    ],
+    "title_phantom_forever": [
+      "永远的鬼怪",
+      "Phantom Forever"
+    ],
+    "title_phantom_menace": [
+      "魅影危机",
+      "Phantom Menace"
+    ],
+    "title_phantom_strike": [
+      "鬼怪突袭",
+      "Phantom Strike"
+    ],
+    "title_piercing_arrow": [
+      "百步穿杨",
+      "Piercing Arrow"
+    ],
+    "title_pioneering": [
+      "先锋队",
+      "Pioneering"
+    ],
+    "title_pitch_black": [
+      "玄兵神武",
+      "Pitch Black"
+    ],
+    "title_poseidon": [
+      "波塞冬",
+      "Poseidon"
+    ],
+    "title_possessed": [
+      "恶鬼附身",
+      "Possessed"
+    ],
+    "title_predator": [
+      "顶级掠食者",
+      "Predator"
+    ],
+    "title_primus_pilus": [
+      "首列百夫长",
+      "Primus Pilus"
+    ],
+    "title_prince": [
+      "王储",
+      "Prince"
+    ],
+    "title_promising_pilot": [
+      "空战老手",
+      "Pilot"
+    ],
+    "title_protector_of_people": [
+      "公民之盾",
+      "Protector of the People"
+    ],
+    "title_prowler_in_the_night": [
+      "暗夜徘徊者",
+      "Prowler in the Night"
+    ],
+    "title_purple_thunder": [
+      "紫电青霜",
+      "Purple Thunder"
+    ],
+    "title_pyromaniac": [
+      "纵火师",
+      "Pyromaniac"
+    ],
+    "title_quiz_mastermind": [
+      "War Thunder 智多星",
+      "War Thunder Mastermind"
+    ],
+    "title_race_hero": [
+      "竞速赛竞技场英雄",
+      "Racing Tournaments Hero"
+    ],
+    "title_rammer": [
+      "灾星",
+      "Rammer"
+    ],
+    "title_ranking_season_1_participant": [
+      "勇攀天梯第 1 赛季参赛者",
+      "Rankings Challenge Season 1 Participant"
+    ],
+    "title_rapid_deploy": [
+      "快反部队",
+      "Rapid Deployment"
+    ],
+    "title_rating_battle_tester": [
+      "勇攀天梯",
+      "Rankings Challenge Tester"
+    ],
+    "title_rattlesnake": [
+      "响尾蛇",
+      "Rattlesnake"
+    ],
+    "title_ready_to_respond": [
+      "精强即应",
+      "Ready to Respond"
+    ],
+    "title_real_free_abrams": [
+      "@realFreeAbrams",
+      "@realFreeAbrams"
+    ],
+    "title_reaper": [
+      "飞行收割者",
+      "Reaper"
+    ],
+    "title_rebellious": [
+      "桀骜不驯",
+      "Rebellious"
+    ],
+    "title_reconstructor": [
+      "传奇演绎者",
+      "Re-Enactor"
+    ],
+    "title_red_falcon": [
+      "红色猎鹰",
+      "Red Falcon"
+    ],
+    "title_red_scare": [
+      "赤色恐惧",
+      "Red Scare"
+    ],
+    "title_research_pilot": [
+      "飞行研究员",
+      "Research Pilot"
+    ],
+    "title_retributuin_from_above": [
+      "天谴降下",
+      "Retribution from Above"
+    ],
+    "title_rev_the_engine": [
+      "发动引擎！！",
+      "Rev the engine!!"
+    ],
+    "title_revolutionary": [
+      "全面革命",
+      "Revolutionary"
+    ],
+    "title_riding_to_snailhalla": [
+      "奔赴蜗尔哈拉",
+      "Riding to Snailhalla"
+    ],
+    "title_risky": [
+      "不可向迩",
+      "Risky"
+    ],
+    "title_river_hunter": [
+      "河道猎手",
+      "River Hunter"
+    ],
+    "title_rocketman": [
+      "火箭狂人",
+      "Rocketman"
+    ],
+    "title_ronin": [
+      "浪人",
+      "Ronin"
+    ],
+    "title_rookie": [
+      "菜鸟",
+      "Rookie"
+    ],
+    "title_royal_asran_air_force": [
+      "亚斯兰皇家空军",
+      "ROYAL ASLAN AIR FORCE"
+    ],
+    "title_royal_blood": [
+      "王室血统",
+      "Royal Blood"
+    ],
+    "title_royal_canadian": [
+      "加拿大皇家军团",
+      "Royal Canadian"
+    ],
+    "title_royal_engineer": [
+      "皇家工兵",
+      "Royal Engineer"
+    ],
+    "title_runestone_dragon": [
+      "卢恩石之龙",
+      "Runestone Dragon"
+    ],
+    "title_russian_bias": [
+      "苏维埃亲爹之力",
+      "Master of Russian Bias"
+    ],
+    "title_ruthless": [
+      "寡恩少义",
+      "Ruthless"
+    ],
+    "title_saber_toothed": [
+      "剑齿凶兽",
+      "Saber-Toothed"
+    ],
+    "title_sampoer": [
+      "游戏漫谈家",
+      "Sampoer"
+    ],
+    "title_samurai": [
+      "▅ 武士 ▅",
+      "▅ Samurai ▅"
+    ],
+    "title_santa_ny2014": [
+      "圣诞送温暖",
+      "Santa's Little Helper"
+    ],
+    "title_sapper": [
+      "战斗工兵",
+      "Sapper"
+    ],
+    "title_savate_master": [
+      "法式拳术大师",
+      "Savate Master"
+    ],
+    "title_scarper_to_the_clouds": [
+      "云中舞者",
+      "Scarper to the clouds"
+    ],
+    "title_scourge": [
+      "苦痛之鞭",
+      "Scourge"
+    ],
+    "title_screaming_eagle": [
+      "呼啸神鹰",
+      "Screaming Eagle"
+    ],
+    "title_sea_dog": [
+      "看门狗",
+      "Watchdog"
+    ],
+    "title_sea_eagle": [
+      "海鹰",
+      "Sea Eagle"
+    ],
+    "title_sea_hawk": [
+      "海上雄鹰",
+      "Sea Hawk"
+    ],
+    "title_sea_kraken": [
+      "北海巨妖",
+      "Kraken"
+    ],
+    "title_sea_raider": [
+      "大洋猎手",
+      "Sea hunter"
+    ],
+    "title_sea_robber": [
+      "海贼",
+      "Sea Robber"
+    ],
+    "title_sea_sword": [
+      "海洋利剑",
+      "Sea Sword"
+    ],
+    "title_sea_wolf": [
+      "海狼",
+      "Sea Wolf"
+    ],
+    "title_second_to_none": [
+      "精锐无比",
+      "Second to None"
+    ],
+    "title_senrai_maidens": [
+      "战雷少女",
+      "Senrai Maidens"
+    ],
+    "title_sentinel": [
+      "哨兵",
+      "Sentinel"
+    ],
+    "title_sergey_strikes_back": [
+      "谢尔盖的反击！",
+      "Sergey Strikes Back!"
+    ],
+    "title_serpent_rising": [
+      "地发杀机，龙蛇起陆",
+      "Serpent Rising"
+    ],
+    "title_sharp-toothed": [
+      "钩爪锯牙",
+      "Sharp-Toothed"
+    ],
+    "title_shell_alone": [
+      "小鬼蹲家",
+      "Shell alone"
+    ],
+    "title_sherman_capturer": [
+      "智取“谢尔曼”",
+      "Sherman Hunter"
+    ],
+    "title_shichisho_hokoku": [
+      "七生报国",
+      "Shichisho Hokoku"
+    ],
+    "title_shifu": [
+      "百世之师",
+      "Shifu"
+    ],
+    "title_ship_cbt": [
+      "乘风破浪",
+      "Sea Master"
+    ],
+    "title_shopaholic": [
+      "超市是我家",
+      "Shopaholic"
+    ],
+    "title_siege_master": [
+      "攻城师",
+      "Siege Master"
+    ],
+    "title_signed_the_sleepover_certificate": [
+      "狂欢契约署名者",
+      "Signed the Sleepover certificate"
+    ],
+    "title_silver_cat": [
+      "银猫",
+      "Silver Cat"
+    ],
+    "title_silver_sky_fox": [
+      "空中银狐",
+      "Silver sky fox"
+    ],
+    "title_silver_swallow": [
+      "银翼飞燕",
+      "Silver Swallow"
+    ],
+    "title_skald": [
+      "边塞诗雄",
+      "Skald"
+    ],
+    "title_skilled_marksman": [
+      "天兵神射手",
+      "Skilled Marksman"
+    ],
+    "title_skillful_mahout": [
+      "驯象大手子",
+      "Skillful Mahout"
+    ],
+    "title_sky_dragon": [
+      "空中飞龙",
+      "Sky Dragon"
+    ],
+    "title_sky_piercing_strike_witcher": [
+      "强袭魔女",
+      "Sky Piercing Strike Witcher"
+    ],
+    "title_sky_pirate": [
+      "空中海盗",
+      "Sky Pirate"
+    ],
+    "title_skyblazer": [
+      "天空传播者",
+      "Skyblazer"
+    ],
+    "title_skylark": [
+      "云雀",
+      "Skylark"
+    ],
+    "title_slasher": [
+      "杀人魔",
+      "Slasher"
+    ],
+    "title_slashing_pike": [
+      "枪出如龙",
+      "Slashing Pike"
+    ],
+    "title_sledgehammer": [
+      "破敌重锤",
+      "Sledgehammer"
+    ],
+    "title_sleipnir": [
+      "天马斯莱普尼尔",
+      "Sleipnir"
+    ],
+    "title_slick_flanker": [
+      "人类高质量侧卫",
+      "Slick flanker"
+    ],
+    "title_slimy_relative": [
+      "蛞蝓的亲戚，软体的关系",
+      "Slimy Relative"
+    ],
+    "title_snail_and_his_friends": [
+      "欢乐蜗的朋友们",
+      "Snail and His Friends"
+    ],
+    "title_snail_cuddler": [
+      "蜗牛抱抱",
+      "Snail Cuddler"
+    ],
+    "title_snail_enhanced_player": [
+      "蜗牛赐福之力",
+      "Snail Enhanced Player"
+    ],
+    "title_snail_lord": [
+      "蜗牛领主",
+      "Snail Lord"
+    ],
+    "title_snailmas_special": [
+      "蜗诞节特映",
+      "Snailmas special"
+    ],
+    "title_snailonidas": [
+      "蜗巴达王",
+      "Snailonidas"
+    ],
+    "title_snails_apprentice": [
+      "窝弹老人的学徒",
+      "Snail's Apprentice"
+    ],
+    "title_snake_charmer": [
+      "蛇力非凡",
+      "Snake Charmer"
+    ],
+    "title_soviet_hammer": [
+      "慈父之锤",
+      "Soviet Hammer"
+    ],
+    "title_soviet_tanker": [
+      "苏联坦克大师",
+      "Soviet Tank Expert"
+    ],
+    "title_spear_of_the_nation": [
+      "护国长枪",
+      "Spear of the Nation"
+    ],
+    "title_spearhead_force": [
+      "突破矛头",
+      "Spearhead Force"
+    ],
+    "title_spinning_rotors_nonstop_chatter": [
+      "引擎不停，闲谈不止",
+      "Spinning Rotors, Nonstop Chatter"
+    ],
+    "title_stand_on_guard": [
+      "夙夜守望",
+      "Stand on Guard"
+    ],
+    "title_star_fighter": [
+      "星战士",
+      "Star Fighter"
+    ],
+    "title_steam_moderator": [
+      "Steam 管理团队",
+      "Steam Moderator"
+    ],
+    "title_steel_fury": [
+      "钢铁狂怒",
+      "Steel Fury"
+    ],
+    "title_steel_general": [
+      "钢铁上将",
+      "Steel General"
+    ],
+    "title_steel_guardian": [
+      "赤色铁卫",
+      "Steel Guardian"
+    ],
+    "title_steel_legion": [
+      "钢铁之心",
+      "Steel Legion"
+    ],
+    "title_steel_shell": [
+      "钢铁之躯",
+      "Steel shell"
+    ],
+    "title_stiff_upperlipped": [
+      "处事不惊",
+      "Stiff Upperlipped"
+    ],
+    "title_sting_like_a_ray": [
+      "刺鳐突刺",
+      "Sting like a ray"
+    ],
+    "title_stinger": [
+      "致命毒刺",
+      "Stinger"
+    ],
+    "title_storm_petrel": [
+      "风暴海燕",
+      "Storm Petrel"
+    ],
+    "title_storm_rider": [
+      "掣风御暴",
+      "Rider on the Storm"
+    ],
+    "title_strategist": [
+      "雄韬伟略",
+      "Strategist"
+    ],
+    "title_strike_witcher": [
+      "第 501 统合战斗航空团",
+      "Strike Witcher"
+    ],
+    "title_strong_role_model": [
+      "宝刀未老",
+      "Strong role model"
+    ],
+    "title_suggestion_helper": [
+      "玩家建议整理团队",
+      "Suggestion Moderator"
+    ],
+    "title_superheavy": [
+      "超重量级选手",
+      "Superheavy"
+    ],
+    "title_superhero": [
+      "超级英雄",
+      "Superhero"
+    ],
+    "title_superior": [
+      "胜人一等",
+      "Superior"
+    ],
+    "title_supersonic_samurai": [
+      "音速武士",
+      "Supersonic Samurai"
+    ],
+    "title_support_and_destruction": [
+      "助阵铁雨",
+      "Support and Destruction"
+    ],
+    "title_survivor": [
+      "天神下凡",
+      "Survivor"
+    ],
+    "title_swimming_with_sharks": [
+      "与鲨共舞",
+      "Swimming with Sharks"
+    ],
+    "title_swing_wing": [
+      "摇摆机翼",
+      "Swing Wing"
+    ],
+    "title_swordfish": [
+      "箭鱼",
+      "Swordfish"
+    ],
+    "title_t34_test_engineer": [
+      "T-34 测试工程师",
+      "T-34 Test Engineer"
+    ],
+    "title_tactical_support": [
+      "战术支援",
+      "Tactical Support"
+    ],
+    "title_tank": [
+      "坦克专家",
+      "Tankman"
+    ],
+    "title_tank_destroyer": [
+      "坦克猎手",
+      "Tank Destroyer"
+    ],
+    "title_tank_experienced": [
+      "坦克大师",
+      "Armored Officer"
+    ],
+    "title_tank_hero": [
+      "陆战竞技场英雄",
+      "Tank Tournaments Hero"
+    ],
+    "title_tank_universiade": [
+      "作战运动会",
+      "Universiade Fighter"
+    ],
+    "title_tanks_pioneer": [
+      "坦克先锋",
+      "Tank Pioneer"
+    ],
+    "title_target_for_tonight": [
+      "今夜目标",
+      "Target for Tonight"
+    ],
+    "title_teammate": [
+      "风雨同舟",
+      "Teammate"
+    ],
+    "title_technical_moderator": [
+      "技术团队",
+      "Technical Moderator"
+    ],
+    "title_tenkahubu": [
+      "天下布武",
+      "Tenka Fubu"
+    ],
+    "title_terminator": [
+      "终结者",
+      "Terminator"
+    ],
+    "title_test_engineer": [
+      "测试工程师",
+      "Test engineer"
+    ],
+    "title_tester_first_sample": [
+      "初号机试车员",
+      "Tester of the First Sample"
+    ],
+    "title_teutonic_giant": [
+      "条顿巨兽",
+      "Teutonic Giant"
+    ],
+    "title_tgs_special_reconnaissance": [
+      "TGS 特殊侦察队",
+      "TGS Special Reconnaissance Unit"
+    ],
+    "title_the_battle_hero": [
+      "英雄战士",
+      "The Battle Hero"
+    ],
+    "title_the_brandenburg_merrymaker": [
+      "勃兰登堡狂欢者",
+      "The Brandenburg Merrymaker"
+    ],
+    "title_the_dark_stallion": [
+      "玄黑神驹",
+      "The Dark Stallion"
+    ],
+    "title_the_duke": [
+      "旋翼公爵",
+      "The Duke"
+    ],
+    "title_the_eternal_tank": [
+      "坚如磐石",
+      "The Eternal Tank"
+    ],
+    "title_the_fireworks_expert": [
+      "烟花专业户",
+      "The Fireworks Expert"
+    ],
+    "title_the_grape_chief": [
+      "首席葡萄顾问",
+      "The Grape Chief"
+    ],
+    "title_the_irony_of_shooting": [
+      "命中的捉弄",
+      "The Irony of Shooting"
+    ],
+    "title_the_kings_speech": [
+      "国王的演讲",
+      "The King's Speech"
+    ],
+    "title_the_last_all_gun": [
+      "重炮绝唱",
+      "The last all-gun"
+    ],
+    "title_the_last_one_standing": [
+      "“站”至最后一刻",
+      "The Last One Standing"
+    ],
+    "title_the_leaning_hero": [
+      "倾斜舞步豪杰",
+      "The Leaning Hero"
+    ],
+    "title_the_lightning": [
+      "电闪雷鸣",
+      "The Lightning"
+    ],
+    "title_the_missile_knows": [
+      "导弹知道它自己在哪",
+      "The Missile Knows Where It Is"
+    ],
+    "title_the_new_year_champion": [
+      "新年竞技场冠军",
+      "The New Year Champion"
+    ],
+    "title_the_old_guard": [
+      "开路先锋",
+      "The Old Guard"
+    ],
+    "title_the_party_samurai": [
+      "派对武士",
+      "The Party Samurai"
+    ],
+    "title_the_pub_crawler": [
+      "酒吧串门狂饮人",
+      "The Pub Crawler"
+    ],
+    "title_the_red_dragon": [
+      "红龙",
+      "The Red Dragon"
+    ],
+    "title_the_saloon_frequenter": [
+      "聚会常客",
+      "The Saloon Frequenter"
+    ],
+    "title_the_smart_fighter": [
+      "智能战斗机",
+      "The Smart Fighter"
+    ],
+    "title_the_spirit_never_to_surrender_thats_a_sailor": [
+      "水手精神，永不言败",
+      "The Spirit Never to Surrender. That's a Sailor."
+    ],
+    "title_the_wolf_of_snail_street": [
+      "蜗尔街之狼",
+      "The Wolf of Snail Street"
+    ],
+    "title_thick_skinned": [
+      "铁石心肠",
+      "Thick-Skinned"
+    ],
+    "title_thunder_cup_2023_champion": [
+      "雷霆杯 2023 冠军",
+      "Thunder CUP 2023 Champion"
+    ],
+    "title_thunder_cup_2023_contender": [
+      "雷霆杯 2023 参赛者",
+      "Thunder CUP 2023 Contender"
+    ],
+    "title_thunder_cup_2024_champion": [
+      "雷霆杯 2024 冠军",
+      "Thunder CUP 2024 Champion"
+    ],
+    "title_thunder_cup_champion": [
+      "雷霆杯冠军",
+      "Thunder CUP Champion"
+    ],
+    "title_thunder_front": [
+      "雷霆前线",
+      "Thunder Front"
+    ],
+    "title_thunderer": [
+      "驱雷策电",
+      "Lightning Strike"
+    ],
+    "title_tiger_from_north": [
+      "雪国凶虎",
+      "Tiger from the North"
+    ],
+    "title_titanomachy": [
+      "泰坦之战",
+      "Titanomachy"
+    ],
+    "title_top_scorer": [
+      "天才射门员",
+      "First Striker"
+    ],
+    "title_top_secret": [
+      "窃密必被抓",
+      "Top Secret"
+    ],
+    "title_top_secret_cu": [
+      "苞米杆事",
+      "TOP SECRET"
+    ],
+    "title_topracer": [
+      "头号赛手",
+      "Top Racer"
+    ],
+    "title_tornado": [
+      "狂风过境",
+      "Tornado"
+    ],
+    "title_tough_guy": [
+      "硬汉",
+      "Tough Guy"
+    ],
+    "title_treasure_hunter": [
+      "宝藏猎人",
+      "Treasure Hunter"
+    ],
+    "title_trench_fighter": [
+      "堑壕奇兵",
+      "Trench fighter"
+    ],
+    "title_triarius": [
+      "后备兵",
+      "Triarius"
+    ],
+    "title_tridactyl": [
+      "三指杀手",
+      "Tridactyl"
+    ],
+    "title_triple_ace": [
+      "三张王牌",
+      "Triple Ace"
+    ],
+    "title_triumphant": [
+      "高唱凯歌",
+      "Triumphant"
+    ],
+    "title_true_action_hero": [
+      "武打巨星",
+      "True Action Hero"
+    ],
+    "title_true_australian": [
+      "澳洲人",
+      "True Australian"
+    ],
+    "title_trustworthy_teacher": [
+      "可靠导师",
+      "Trustworthy Teacher"
+    ],
+    "title_truth_alone_triumphs": [
+      "唯真理得胜",
+      "Truth Alone Triumphs"
+    ],
+    "title_unconquerable_resolve": [
+      "不屈的意志",
+      "The Unconquerable Resolve"
+    ],
+    "title_undefeated": [
+      "战无不胜",
+      "Undefeated"
+    ],
+    "title_usagi_fan": [
+      "兔子车长粉丝",
+      "Fan of Usagi"
+    ],
+    "title_vaisravana": [
+      "毗沙门天",
+      "Vaiśravaṇa"
+    ],
+    "title_valiant": [
+      "骁勇善战",
+      "Valiant"
+    ],
+    "title_vengeance_from_above": [
+      "复仇之翼",
+      "Vengeance From Above"
+    ],
+    "title_veni_vidi_vici": [
+      "我来，我见，我征服",
+      "Veni, vidi, vici"
+    ],
+    "title_venomous": [
+      "蛇蝎心肠",
+      "Venomous"
+    ],
+    "title_veteran_2077": [
+      "2077 战争老兵",
+      "Veteran 2077"
+    ],
+    "title_victorious": [
+      "胜券在握",
+      "Victorious"
+    ],
+    "title_victory_marshal": [
+      "常胜元帅",
+      "Victory Marshal"
+    ],
+    "title_victorycup_champion": [
+      "胜利杯冠军",
+      "Victory Cup Champion"
+    ],
+    "title_vigilant": [
+      "甄心动惧",
+      "Vigilant"
+    ],
+    "title_viking": [
+      "维京来客",
+      "Viking"
+    ],
+    "title_viper_zero": [
+      "蝰蛇零战",
+      "Viper Zero"
+    ],
+    "title_virtual_ace": [
+      "模飞王牌",
+      "Virtual Ace"
+    ],
+    "title_virtual_pilot": [
+      "模飞专家",
+      "Virtual Pilot"
+    ],
+    "title_virtuoso": [
+      "战场老手",
+      "Virtuoso"
+    ],
+    "title_vk_quiz_expert": [
+      "Answer 7 of 10 questions correctly using FB application.",
+      "Answer 7 of 10 questions correctly using FB application."
+    ],
+    "title_vk_quiz_expert_16": [
+      "War Thunder 智多星",
+      "War Thunder Mastermind"
+    ],
+    "title_voltigeur": [
+      "腾跃兵",
+      "Voltigeur"
+    ],
+    "title_voyager_team_fan": [
+      "Voyager 战队粉丝",
+      "Voyager Team Fan"
+    ],
+    "title_wall_breaker": [
+      "打破高墙",
+      "Wall Breaker"
+    ],
+    "title_war_elephant": [
+      "战象",
+      "War Elephant"
+    ],
+    "title_war_kite": [
+      "战鸢",
+      "War kite"
+    ],
+    "title_warrior_of_the_night": [
+      "黯影战士",
+      "Warrior of the Night"
+    ],
+    "title_wasted_time_team_fan": [
+      "WastedTime 战队粉丝",
+      "WastedTime Team Fan"
+    ],
+    "title_weapon_girls": [
+      "武器娘",
+      "Weapon Girls"
+    ],
+    "title_whispering_death": [
+      "死亡低语",
+      "Whispering Death"
+    ],
+    "title_white_lily": [
+      "白百合",
+      "White Lily"
+    ],
+    "title_who_wills_aye_finds_a_way": [
+      "有志者事竟成",
+      "Who wills aye finds a way"
+    ],
+    "title_wiki_team": [
+      "百科团队",
+      "Wiki Team"
+    ],
+    "title_will_to_uphold": [
+      "矢志坚守",
+      "Will to Uphold"
+    ],
+    "title_wind_of_change": [
+      "变迁之风",
+      "Wind of Change"
+    ],
+    "title_wings_of_the_desert": [
+      "沙漠之翼",
+      "Wings of the Desert"
+    ],
+    "title_wings_of_the_motherland": [
+      "印尼祖国之翼",
+      "Wings of the Motherland"
+    ],
+    "title_wings_of_victory": [
+      "胜利之翼",
+      "Wings of Victory"
+    ],
+    "title_wings_that_protect": [
+      "庇护之翼",
+      "Wings that Protect"
+    ],
+    "title_winter_warrior": [
+      "冬日战士",
+      "Winter Warrior"
+    ],
+    "title_wonder_of_the_seas": [
+      "海上奇才",
+      "Wonder of the Seas"
+    ],
+    "title_world_on_fire": [
+      "点燃世界",
+      "World on Fire"
+    ],
+    "title_world_warrior": [
+      "战火纷飞的世界",
+      "World Warrior"
+    ],
+    "title_worldwar_attack_from_the_sea": [
+      "╫ 赛季老兵 • 逐梦深蓝",
+      "╫ Veteran of the season: Attack from the Sea"
+    ],
+    "title_worldwar_road_to_the_west": [
+      "╫ 赛季老兵 • 西方之路",
+      "╫ Veteran of the season: Road to the West"
+    ],
+    "title_wtcs_2025_champion": [
+      "WTCS 2025 泰坦对决冠军",
+      "WTCS TITAN 2025 Champion"
+    ],
+    "title_wtcs_2025_mvp": [
+      "WTCS 2025 泰坦对决 MVP",
+      "WTCS TITAN 2025 MVP"
+    ],
+    "title_wtcs_air_superiority_2025_champion": [
+      "WTCS 2025 苍空卫士冠军",
+      "WTCS AIR SUPERIORITY 2025 Champion"
+    ],
+    "title_wtcs_air_superiority_2025_mvp": [
+      "WTCS 2025 苍空卫士 MVP",
+      "WTCS AIR SUPERIORITY 2025 MVP"
+    ],
+    "title_wtcs_armored_apex_2025_champion": [
+      "WTCS 2025 重装竞技场冠军",
+      "WTCS ARMORED APEX 2025 Champion"
+    ],
+    "title_wtcs_armored_apex_2025_mvp": [
+      "WTCS 2025 重装竞技场 MVP",
+      "WTCS ARMORED APEX 2025 MVP"
+    ],
+    "title_wtcs_contender": [
+      "WTCS 参赛者",
+      "WTCS Contender"
+    ],
+    "title_wtcs_gf_2025_champion": [
+      "WTCS 2025 总决赛冠军",
+      "WTCS Grand Finals 2025 Champion"
+    ],
+    "title_wtcs_gf_2025_mvp": [
+      "WTCS 2025 总决赛 MVP",
+      "WTCS Grand Finals 2025 MVP"
+    ],
+    "title_wtcs_rising_challenger": [
+      "WTCS 挑战新星",
+      "WTCS Rising Challenger"
+    ],
+    "title_wtcs_season_2025_mvp": [
+      "WTCS 2025 赛季 MVP",
+      "WTCS Season 2025 MVP"
+    ],
+    "title_yamato_air_lines": [
+      "大和航空",
+      "Yamato Air Lines"
+    ],
+    "title_yamato_damashii": [
+      "大和魂",
+      "Yamato-damashii"
+    ],
+    "title_yee_haw": [
+      "噫—哈—！",
+      "Yee-Haw!"
+    ],
+    "title_youtube_cup_champion": [
+      "YouTube 杯冠军",
+      "YouTube Cup Champion"
+    ],
+    "tl_fan_arcade": [
+      "Arcade eSports 队粉丝",
+      "Arcade eSports Fan"
+    ],
+    "tl_fan_dislike": [
+      "Dislike Team 队粉丝",
+      "Dislike Team Fan"
+    ],
+    "tl_fan_verve": [
+      "Verve Team 队粉丝",
+      "Verve Team Fan"
+    ],
+    "triple_kill_air": [
+      "三杀！",
+      "Triple strike!"
+    ],
+    "triple_kill_ground": [
+      "三杀！",
+      "Triple strike!"
+    ],
+    "triple_kill_ship": [
+      "三杀！",
+      "Triple strike!"
+    ],
+    "trophy_near_bomber": [
+      "破坏机器",
+      "Antimech"
+    ],
+    "trophy_near_defender": [
+      "守护天使",
+      "Guardian"
+    ],
+    "trophy_near_fighter": [
+      "空中杀手",
+      "Terror of the Sky"
+    ],
+    "trophy_near_human": [
+      "弹无虚发",
+      "Marksman"
+    ],
+    "trophy_near_juggernaut": [
+      "无畏者",
+      "Dreadnought"
+    ],
+    "trophy_near_punisher": [
+      "刀尖舔血",
+      "Balancer"
+    ],
+    "trophy_near_ship": [
+      "大洋屠夫",
+      "Terror of the Ocean"
+    ],
+    "trophy_near_sniper": [
+      "弹无虚发",
+      "Marksman"
+    ],
+    "trophy_near_survivor": [
+      "毫发无伤",
+      "Bulletproof"
+    ],
+    "trophy_near_tankman": [
+      "装甲克星",
+      "Heavy Metal Fury"
+    ],
+    "trophy_near_water": [
+      "乘风破浪",
+      "Rogue wave"
+    ],
+    "trophy_near_wingman": [
+      "一臂之力",
+      "On Hand"
+    ]
+  }
+}

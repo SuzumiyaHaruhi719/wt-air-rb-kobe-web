@@ -1,0 +1,1110 @@
+/* TSS tournament hub — layout only, scoped to #tss, on top of site-nav.css tokens and components. */
+#tss {
+  --panel: var(--surface);
+  --raised: var(--surface-2);
+  --well-bg: var(--well);
+  --ink: var(--text);
+  --mint: var(--pos);
+  --mint-bg: var(--pos-bg);
+  --mint-edge: var(--pos-edge);
+
+  display: block;
+  box-sizing: border-box;
+  max-width: var(--shell-max);
+  margin: 0 auto;
+  padding: var(--sp-2) var(--shell-pad-x) var(--sp-8);
+  font: var(--fw-regular) var(--fs-14) / var(--lh) var(--font-sans);
+  color: var(--ink);
+  background: transparent;
+  color-scheme: dark;
+}
+
+/* Initial loading text before the hub mounts */
+#tss:not(.tss) {
+  padding-block: var(--sp-10);
+  color: var(--muted);
+  font-size: var(--fs-13);
+}
+#tss:not(.tss)::before {
+  content: "";
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin-right: var(--sp-2);
+  vertical-align: -1px;
+  border-radius: 999px;
+  border: 1.5px solid var(--edge);
+  border-top-color: var(--accent);
+  animation: ui-spin 0.9s linear infinite;
+}
+
+#tss[data-state="error"] {
+  color: var(--neg);
+}
+#tss[data-state="error"]::before {
+  display: none;
+}
+
+:where(#tss) * {
+  box-sizing: border-box;
+}
+
+:where(#tss) [hidden] {
+  display: none !important;
+}
+
+:where(#tss) :where(button, input, select, summary) {
+  font: inherit;
+  color: inherit;
+}
+
+/* Default control = shared secondary button / field */
+/* Buttons, selects and disclosure summaries are capsules; text inputs are square troughs (below). */
+:where(#tss) :where(button, select, input:not([type="checkbox"]), summary) {
+  border: 1px solid var(--surface-3);
+  background: var(--surface-2);
+  border-radius: var(--r-pill);
+  padding: 0 var(--sp-3);
+  min-height: var(--ctrl-h);
+  cursor: pointer;
+  max-width: 100%;
+  font-size: var(--fs-13);
+  transition: background-color var(--dur-fast) var(--ease), border-color var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease);
+}
+:where(#tss) :where(button, summary) {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+:where(#tss) :where(button:hover:not(:disabled), select:hover, summary:hover) {
+  background: var(--surface-3);
+  border-color: var(--edge);
+}
+
+#tss tr[data-expand]:hover,
+#tss tr[data-game]:hover {
+  background: var(--surface-2);
+}
+
+:where(#tss) :focus-visible,
+#tss .match:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+:where(#tss) input[type="checkbox"] {
+  accent-color: var(--plate);
+  width: 14px;
+  height: 14px;
+  margin: 0;
+  cursor: pointer;
+}
+
+:where(#tss) :disabled {
+  cursor: default;
+  opacity: 0.5;
+}
+
+#tss :is(.sr-only) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+#tss :is(h1, h2, h3, h4, p) { margin: 0; }
+#tss h1:focus { outline: 0; }
+#tss h2 { color: var(--text); font-size: 18px; font-weight: 700; line-height: 1.4; }
+#tss h3 { font-size: var(--fs-14); font-weight: var(--fw-semibold); }
+#tss :is(small, .muted) { color: var(--muted); font-size: var(--fs-12); }
+#tss :is(.line, .heading, .side, .match-id, .pager) { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+#tss :is(.heading, .match-id) { justify-content: space-between; }
+#tss .match-id { width: 100%; min-height: 24px; padding: 0; border: 0; border-radius: 0; background: none; color: var(--muted); font-size: var(--fs-12); }
+#tss .match-id:hover { color: var(--text); }
+#tss .row-toggle { min-height: 28px; margin: -4px 0; padding: 0; gap: 6px; border: 0; border-radius: 0; background: none; color: inherit; font-weight: var(--fw-medium); }
+#tss .heading { margin: var(--sp-6) 0 var(--sp-3); }
+#tss .section-title { margin: var(--sp-8) 0 var(--sp-3); }
+#tss .foot-note { padding-top: var(--sp-4); }
+
+/* Icons drawn from the shared masks */
+#tss :is(.back, .event .go, .ev-result.has b)::before,
+#tss :is([data-track], .side button[data-goto], .advance-final, .tss-pilot-badge)::after,
+#tss .champion::before {
+  content: "";
+  flex: none;
+  width: 14px;
+  height: 14px;
+  background: currentColor;
+  -webkit-mask: var(--icon) center / 14px no-repeat;
+  mask: var(--icon) center / 14px no-repeat;
+}
+#tss .back { --icon: var(--i-arrow-left); }
+#tss :is([data-track], .side button[data-goto], .advance-final, .event .go) { --icon: var(--i-chevron-right); }
+#tss .tss-pilot-badge { --icon: var(--i-external); }
+#tss :is(.ev-result b, .champion) { --icon: var(--i-trophy); }
+
+/* ── Head, answer ─────────────────────────────────────────────────────────── */
+#tss { padding-top: 0; }
+#tss .ui-insight { min-height: 88px; padding-block: var(--sp-4); }
+#tss .ui-insight__title { font-size: var(--fs-20); font-weight: 700; }
+#tss .ui-insight__title em { overflow-wrap: anywhere; }
+#tss .ui-insight__body { margin-top: 6px; }
+#tss .show-all { display: flex; width: 100%; min-height: 44px; margin-top: var(--sp-3); justify-content: center; }
+#tss .tss-answer:empty { display: none; }
+/* The winner's strip: the one yellow of an event page. */
+#tss .tss-answer-slot > .ui-contour { display: none; }
+
+/* ── Segments ─────────────────────────────────────────────────────────────── */
+#tss .seg {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  max-width: 100%;
+  padding: 2px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  border: 1px solid var(--surface-3);
+  border-radius: 18px;
+  background: var(--well);
+}
+#tss .seg button {
+  flex: none;
+  justify-content: center;
+  min-height: calc(var(--ctrl-h) - 6px);
+  padding: 0 12px;
+  border-color: transparent;
+  background: none;
+  color: var(--body);
+  font-weight: var(--fw-medium);
+  white-space: nowrap;
+}
+#tss .seg button:hover { background: var(--surface-2); color: var(--text); }
+#tss .seg button:focus-visible { outline-offset: -2px; }
+/* The plate itself is drawn and moved by site-nav.css §9.1. */
+#tss .seg button[aria-pressed="true"],
+#tss .seg button[aria-pressed="true"]:hover { color: var(--on-plate); }
+#tss .wrap { flex-wrap: wrap; }
+
+/* ── Filters ──────────────────────────────────────────────────────────────── */
+#tss .filters { display: grid; gap: var(--sp-2); padding: var(--sp-3) 0; }
+#tss label { display: inline-flex; align-items: center; gap: var(--sp-2); min-width: 0; color: var(--muted); font-size: var(--fs-13); white-space: nowrap; }
+#tss select { min-width: 0; background: var(--surface-2); color: var(--text); }
+#tss .check-pill { min-height: var(--ctrl-h); color: var(--body); cursor: pointer; }
+#tss .br-range { display: inline-flex; gap: var(--sp-2); }
+#tss .more-toggle::after,
+#tss :is(.col-picker, .more-menu) summary::after {
+  content: "";
+  width: 12px;
+  height: 12px;
+  background: currentColor;
+  -webkit-mask: var(--i-chevron-down) center / 12px no-repeat;
+  mask: var(--i-chevron-down) center / 12px no-repeat;
+}
+#tss .more-toggle[aria-expanded="true"]::after,
+#tss :is(.col-picker, .more-menu)[open] summary::after { transform: rotate(180deg); }
+
+#tss .tss-search-box { position: relative; flex: 0 1 300px; margin-left: auto; }
+#tss .tss-search-box svg { position: absolute; left: 10px; top: 50%; width: 14px; height: 14px; margin-top: -7px; fill: none; stroke: var(--muted); stroke-width: 1.5; stroke-linecap: round; pointer-events: none; }
+#tss .tss-search-box input { width: 100%; padding: 0 34px 0 32px; border: 1px solid var(--field-edge); border-radius: 0; background: var(--well); color: var(--text); cursor: text; }
+#tss .tss-search-box input::placeholder { color: var(--muted); }
+#tss .search-clear { position: absolute; right: 3px; top: 50%; width: 26px; min-height: 26px; margin-top: -13px; padding: 0; justify-content: center; border: 0; background: transparent; }
+#tss .search-clear svg { position: static; margin: 0; }
+
+/* ── Directory: one row per event ─────────────────────────────────────────── */
+#tss .event, #tss .event-cols {
+  display: grid;
+  grid-template-columns: 52px minmax(200px, 1.5fr) 48px 88px minmax(96px, .7fr) minmax(150px, 1.1fr) 60px 118px 16px;
+  align-items: center;
+  column-gap: var(--sp-4);
+  padding: 0 var(--sp-4);
+}
+#tss .event-cols { height: 28px; color: var(--muted); font-size: var(--fs-12); }
+#tss .month { margin-bottom: var(--sp-4); }
+#tss .month > summary {
+  position: sticky;
+  top: var(--site-sticky-top, 56px);
+  z-index: 3;
+  display: flex;
+  gap: var(--sp-3);
+  min-height: 40px;
+  padding: 0 var(--sp-4);
+  border: 0;
+  border-radius: 0;
+  background: var(--surface-2);
+  color: var(--muted);
+  font-size: var(--fs-12);
+  list-style: none;
+}
+#tss .month > summary::-webkit-details-marker { display: none; }
+#tss .month > summary::after { content: ""; width: 14px; height: 14px; margin-left: auto; background: currentColor; -webkit-mask: var(--i-chevron-down) center / 14px no-repeat; mask: var(--i-chevron-down) center / 14px no-repeat; }
+#tss .month[open] > summary::after { transform: rotate(180deg); }
+#tss .month > summary:hover { background: var(--surface-3); }
+#tss .month > summary:focus-visible { outline-offset: -2px; }
+#tss .event-list { display: grid; gap: 1px; }
+#tss .event {
+  width: 100%;
+  min-height: 44px;
+  border: 0;
+  border-radius: 0;
+  background: var(--surface);
+  color: var(--body);
+  text-align: left;
+  font-size: var(--fs-13);
+  scroll-margin-top: calc(var(--site-sticky-top, 56px) + 44px);
+}
+#tss .event:hover { background: var(--surface-2); }
+#tss .event:focus-visible { outline-offset: -2px; }
+#tss .event > * { min-width: 0; }
+#tss .ev-date { color: var(--muted); font-variant-numeric: tabular-nums; }
+#tss .ev-name { color: var(--text); font-size: var(--fs-14); font-weight: var(--fw-medium); overflow-wrap: anywhere; }
+#tss .ev-result { color: var(--muted); }
+#tss .ev-result.has { display: flex; align-items: baseline; gap: var(--sp-2); }
+#tss .ev-result b { display: inline-flex; align-items: center; gap: 6px; min-width: 0; color: var(--text); font-weight: var(--fw-semibold); overflow-wrap: anywhere; }
+#tss .ev-result b::before { color: var(--muted); }
+#tss .ev-result small { white-space: nowrap; }
+@media (max-width: 900px) { #tss .ev-result.has { flex-wrap: wrap; column-gap: var(--sp-2); row-gap: 0; } #tss .tss-search-box { flex: 1 1 240px; } }
+#tss .ev-teams { white-space: nowrap; }
+#tss .ev-replay { position: relative; padding-bottom: 5px; font-variant-numeric: tabular-nums; }
+#tss .ev-replay i { position: absolute; left: 0; bottom: 0; width: 72px; height: 2px; background: linear-gradient(var(--info), var(--info)) 0 0 / var(--w) 100% no-repeat var(--surface-3); }
+#tss .event .go { display: inline-flex; color: var(--muted); }
+
+/* Tags: neutral, square */
+#tss .tag { display: inline-flex; align-items: center; min-height: 20px; padding: 0 6px; background: var(--surface-3); color: var(--body); font-size: var(--fs-12); font-weight: var(--fw-medium); }
+
+/* ── Teams ────────────────────────────────────────────────────────────────── */
+#tss .cards { display: grid; gap: var(--sp-3); grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
+#tss .roster { padding: var(--sp-4); background: var(--surface); min-width: 0; overflow-wrap: anywhere; }
+#tss .roster strong { color: var(--text); font-size: var(--fs-16); font-weight: var(--fw-semibold); }
+#tss .roster .line > .tag { margin-left: auto; }
+#tss .roster p { margin: var(--sp-1) 0 var(--sp-2); color: var(--muted); font-size: var(--fs-12); }
+#tss .person { padding: var(--sp-2) 0; border-top: 1px solid var(--line); }
+#tss .person b { font-weight: var(--fw-medium); color: var(--text); }
+#tss .person small { float: right; }
+#tss .person > span { color: var(--muted); font-size: var(--fs-12); }
+#tss .roster button { min-height: var(--ctrl-h-sm); margin-top: var(--sp-2); padding: 0 6px 0 var(--sp-3); font-size: var(--fs-12); }
+#tss .roster .to-squad { margin-left: var(--sp-2); padding-right: var(--sp-3); }
+
+/* ── Standings ────────────────────────────────────────────────────────────── */
+#tss .standings { display: grid; grid-template-columns: minmax(340px, 1fr) 2fr; gap: var(--sp-5); align-items: start; margin: var(--sp-4) 0; }
+#tss .swiss { display: grid; gap: var(--sp-3); grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); }
+#tss .scroll { max-width: 100%; overflow: auto; scrollbar-width: thin; scrollbar-color: var(--edge) var(--bg); }
+
+#tss .match { min-width: 0; border: 1px solid transparent; background: var(--surface); overflow-wrap: anywhere; }
+
+/* Bracket rails */
+#tss .tree {
+  min-width: 0;
+  margin: var(--sp-6) 0;
+}
+
+#tss .tree .heading {
+  margin: 0 0 var(--sp-2);
+}
+
+#tss .tree .jumps {
+  gap: 6px;
+  margin: 0;
+}
+
+#tss .tree .jumps button[aria-pressed="true"] {
+  color: var(--on-plate);
+  background: var(--plate);
+  border-color: var(--plate);
+}
+
+#tss .rail {
+  min-width: 0;
+  border: 0;
+  border-radius: 0;
+  background: var(--well);
+}
+
+#tss .rail + .rail {
+  margin-top: var(--sp-6);
+}
+
+#tss .rail-head,
+#tss .rail-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+#tss .rail-head {
+  padding: 10px var(--sp-4);
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+}
+
+#tss .rail-head h3 {
+  font-size: var(--fs-14);
+  color: var(--text);
+}
+
+#tss .rail[data-rail="lower"] h3 {
+  color: var(--body);
+}
+
+#tss .rail-controls button {
+  width: var(--ctrl-h);
+  padding: 0;
+  justify-content: center;
+}
+
+#tss .rail-controls button:disabled {
+  opacity: 0.35;
+}
+
+#tss .rail-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: visible;
+  scroll-behavior: smooth;
+  scrollbar-color: var(--edge) var(--well);
+  scrollbar-width: thin;
+  cursor: grab;
+}
+
+#tss .rail-scroll.panning {
+  cursor: grabbing;
+  user-select: none;
+  scroll-behavior: auto;
+}
+
+#tss .rounds {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-8);
+  width: max-content;
+  padding: var(--sp-3) var(--sp-4) var(--sp-5);
+}
+
+#tss .round {
+  width: min(268px, 75vw);
+  flex: none;
+}
+
+#tss .round h4 {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  font-size: var(--fs-13);
+  font-weight: var(--fw-semibold);
+  min-height: 28px;
+  margin-bottom: var(--sp-2);
+}
+
+#tss .round:not(:last-child) h4::after {
+  content: "";
+  position: absolute;
+  left: calc(100% + 9px);
+  width: 14px;
+  height: 14px;
+  background: var(--muted);
+  -webkit-mask: var(--i-arrow-right) center / 14px no-repeat;
+  mask: var(--i-arrow-right) center / 14px no-repeat;
+}
+
+#tss .round h4 small {
+  font-weight: var(--fw-regular);
+}
+
+#tss .pairs {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: var(--sp-3);
+}
+
+#tss .match.traced {
+  opacity: 1;
+  border-color: var(--plate);
+}
+
+/* The traced pilot's line: the one yellow of the bracket (通栏黄行, ink on yellow). */
+#tss .side.traced {
+  border-radius: 0;
+  box-shadow: 0 0 0 3px var(--accent);
+  background: var(--accent);
+  color: var(--on-accent);
+}
+#tss .side.traced :is(span, b, strong, small, a) { color: var(--on-accent); }
+
+#tss .match[data-bye] {
+  border-style: dashed;
+}
+
+#tss .terminal {
+  width: min(216px, 66vw);
+}
+
+#tss .champion,
+#tss .advance-final {
+  width: 100%;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+  font-weight: var(--fw-semibold);
+  overflow-wrap: anywhere;
+}
+
+#tss .terminal .advance-final {
+  padding: var(--sp-3) var(--sp-4);
+  min-height: 48px;
+  color: var(--text);
+  text-align: left;
+}
+
+#tss .champion strong,
+#tss .advance-final strong {
+  flex: 1;
+  min-width: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #tss .rail-scroll {
+    scroll-behavior: auto;
+  }
+}
+
+#tss .match {
+  scroll-margin-top: calc(var(--site-sticky-top, 56px) + 12px);
+  scroll-margin-bottom: 12px;
+  position: relative;
+  z-index: 1;
+  cursor: pointer;
+  border-radius: 0;
+  padding: 10px var(--sp-3);
+}
+
+#tss .match:hover {
+  border-color: var(--edge-strong);
+}
+
+#tss .featured {
+  border-color: var(--plate);
+}
+
+#tss .dim {
+  opacity: 0.55;
+}
+
+#tss .side {
+  margin-top: var(--sp-1);
+  min-height: 28px;
+  flex-wrap: nowrap;
+  gap: 6px;
+  color: var(--body);
+}
+
+#tss .side > span {
+  flex: 1;
+  min-width: 0;
+}
+
+#tss .side button {
+  font-size: var(--fs-12);
+  min-height: 26px;
+  padding: 0 4px 0 8px;
+  gap: 2px;
+  color: var(--body);
+  background: transparent;
+  border-color: var(--surface-3);
+}
+
+#tss .side button::after {
+  width: 12px !important;
+  height: 12px !important;
+  -webkit-mask-size: 12px !important;
+  mask-size: 12px !important;
+}
+
+#tss .won {
+  color: var(--text);
+  font-weight: var(--fw-semibold);
+}
+
+#tss .strip {
+  display: grid;
+  gap: var(--sp-1);
+  margin-top: var(--sp-2);
+}
+
+#tss .strip button {
+  font-size: var(--fs-12);
+  min-height: 26px;
+  padding: 0 var(--sp-2);
+  text-align: left;
+  justify-content: flex-start;
+  /* Winner side as a 6px category square, not a coloured left stripe (anti-slop.md §1). */
+  border-radius: 0;
+  border-color: transparent;
+  padding-left: 22px;
+  background: var(--well) linear-gradient(var(--side-a), var(--side-a)) no-repeat 8px 50% / 6px 6px;
+}
+
+#tss .strip .nowin {
+  background-image: linear-gradient(var(--edge), var(--edge));
+}
+
+#tss .strip .bwin {
+  background-image: linear-gradient(var(--side-b), var(--side-b));
+}
+
+#tss .champion {
+  padding: var(--sp-3) var(--sp-4);
+  color: var(--text);
+  background: var(--surface);
+  border: 0;
+  border-radius: 0;
+  justify-content: flex-start;
+}
+
+#tss .champion::before {
+  color: var(--warn);
+  width: 16px;
+  height: 16px;
+  -webkit-mask-size: 16px;
+  mask-size: 16px;
+}
+
+#tss .champion strong {
+  display: block;
+  font-size: var(--fs-16);
+}
+
+/* ── Match dialog ─────────────────────────────────────────────────────────── */
+#tss { --side-a: var(--viz-cyan); --side-b: var(--viz-coral); }
+#tss dialog { width: min(920px, 94vw); max-height: 90dvh; padding: 0; overflow-y: auto; border: 0; background: var(--surface); color: var(--text); box-shadow: var(--shadow-dialog); }
+#tss dialog::backdrop { background: var(--scrim); }
+#tss .modal-box { padding: 0 var(--sp-5) var(--sp-5); }
+#tss .modal-head { position: sticky; top: 0; z-index: 9; margin: 0 calc(-1 * var(--sp-5)); background: var(--surface); }
+#tss .score { display: flex; align-items: center; gap: var(--sp-3); padding: var(--sp-3) var(--sp-3) var(--sp-3) var(--sp-5); }
+#tss .score h2 { flex: 1; min-width: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px var(--sp-3); color: var(--body); font-size: var(--fs-20); overflow-wrap: anywhere; }
+#tss .score h2 b { color: var(--text); font: 700 var(--fs-24) / 1.2 var(--font-tech); white-space: nowrap; }
+#tss .score .won { color: var(--text); }
+#tss :is(.team, .seat i).t-a { --side: var(--side-a); }
+#tss :is(.team, .seat i).t-b { --side: var(--side-b); }
+#tss .team::before, #tss .seat i { content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 8px; background: var(--side); }
+#tss .close { flex: none; justify-content: center; width: 40px; min-height: 40px; padding: 0; }
+#tss .game-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--sp-2) var(--sp-4); padding: var(--sp-2) var(--sp-5); background: var(--surface-2); }
+#tss .game-bar h3 { color: var(--text); font-size: var(--fs-16); }
+#tss .game-bar h3 small { margin-left: var(--sp-3); font-weight: var(--fw-regular); font-size: var(--fs-13); color: var(--body); }
+#tss .game-actions { display: flex; align-items: center; gap: var(--sp-2); }
+#tss .game-actions .is-main { min-height: 36px; padding: 0 var(--sp-4); border-color: var(--accent); background: var(--accent); color: var(--on-accent); font-size: var(--fs-13); font-weight: var(--fw-semibold); }
+#tss .game-actions .is-main:hover { background: var(--accent-strong); color: var(--on-accent); }
+#tss .modal-meta { padding: var(--sp-3) 0; color: var(--muted); font-size: var(--fs-12); }
+#tss .games { margin-bottom: var(--sp-3); }
+
+#tss :is(.more-menu, .col-picker) { position: relative; }
+#tss .more-menu summary { min-height: 36px; list-style: none; }
+#tss :is(.more-menu, .col-picker) summary::-webkit-details-marker { display: none; }
+#tss :is(.more-menu__list, .choices) { position: absolute; right: 0; top: calc(100% + 4px); z-index: 12; display: grid; min-width: 190px; padding: var(--sp-1); background: var(--surface-3); box-shadow: var(--shadow-pop); }
+#tss .more-menu__list > * { display: flex; align-items: center; gap: var(--sp-2); min-height: 40px; padding: 0 var(--sp-3); border: 0; border-radius: 0; background: none; color: var(--text); font-size: var(--fs-13); font-weight: var(--fw-medium); text-decoration: none; white-space: nowrap; }
+#tss .more-menu__list > *:hover { background: var(--edge); }
+#tss .more-menu__list > *:focus-visible { outline-offset: -2px; }
+#tss button.download:disabled { opacity: 0.72; cursor: wait; }
+#tss a.download::before { content: ""; width: 14px; height: 14px; background: currentColor; -webkit-mask: var(--i-download) center / 14px no-repeat; mask: var(--i-download) center / 14px no-repeat; }
+#tss a.download { display: inline-flex; align-items: center; gap: 6px; border-radius: var(--r-pill); text-decoration: none; }
+
+#tss .board td:first-child { min-width: 190px; }
+#tss .seat { display: block; margin-top: 1px; color: var(--muted); font-size: var(--fs-12); }
+#tss .seat i { width: 6px; height: 6px; margin-right: 6px; vertical-align: 1px; }
+#tss .seat span { display: inline-block; margin-right: var(--sp-3); }
+#tss .board .zero { color: var(--muted); }
+#tss .multi { display: inline-flex; align-items: center; gap: 6px; }
+#tss .multi b { min-width: 24px; padding: 2px 6px; background: var(--accent); color: var(--on-accent); font-weight: var(--fw-semibold); text-align: center; }
+#tss .multi small { color: var(--text); }
+#tss .board .side-start td { border-top: 4px solid var(--well); }
+
+/* ── Leaderboards ─────────────────────────────────────────────────────────── */
+#tss .board-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--sp-2) var(--sp-4); margin: 0 0 var(--sp-3); scroll-margin-top: calc(var(--site-sticky-top, 56px) + 8px); }
+#tss[data-view="stats"] .filters { padding-bottom: var(--sp-2); }
+#tss .choices { padding: var(--sp-3); gap: var(--sp-1); }
+#tss .choices label { min-height: 26px; color: var(--text); cursor: pointer; }
+#tss .kpis { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1px; }
+#tss .kpi { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; min-width: 0; padding: var(--sp-3) var(--sp-4); border: 0; border-radius: 0; background: var(--surface); text-align: left; overflow-wrap: anywhere; }
+#tss button.kpi:hover:not(:disabled) { background: var(--surface-2); }
+#tss .kpi strong { color: var(--text); font-size: var(--fs-20); font-weight: var(--fw-semibold); }
+#tss .kpi > span { color: var(--muted); font-size: var(--fs-12); }
+#tss .method { margin-top: var(--sp-5); color: var(--muted); font-size: var(--fs-12); }
+#tss .method summary { width: fit-content; }
+#tss .method p { max-width: 76ch; margin-top: var(--sp-3); line-height: 1.7; }
+
+#tss table { width: 100%; border-spacing: 0; background: var(--surface); color: var(--text); font-size: var(--fs-13); font-variant-numeric: tabular-nums; }
+#tss :is(td, th) { padding: 9px var(--sp-3); border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
+#tss tbody tr:last-child > td { border-bottom: 0; }
+#tss th { background: var(--well); color: var(--muted); font-size: var(--fs-12); font-weight: var(--fw-medium); }
+#tss th button { min-height: 24px; padding: 0; gap: 4px; border: 0; background: none; color: inherit; font-size: var(--fs-12); font-weight: inherit; }
+#tss th button:hover { background: none; color: var(--text); }
+#tss th i { width: 10px; height: 10px; background: currentColor; opacity: 0; -webkit-mask: var(--i-chevron-down) center / 10px no-repeat; mask: var(--i-chevron-down) center / 10px no-repeat; }
+#tss th button:hover i { opacity: .5; }
+#tss th[aria-sort] { color: var(--text); }
+#tss th[aria-sort] i { opacity: 1; }
+#tss th[aria-sort="ascending"] i { transform: rotate(180deg); }
+#tss :is(td, th):is(:first-child, .t) { text-align: left; }
+#tss :is(td, th).rank { width: 1%; padding-right: 0; color: var(--muted); text-align: left; }
+#tss .ci { display: block; margin-top: 1px; color: var(--muted); font-size: var(--fs-12); line-height: 1.2; }
+#tss tr.thin > td { color: var(--muted); }
+#tss .thin-line td { padding-block: var(--sp-2); background: var(--well); color: var(--muted); font-size: var(--fs-12); text-align: left; }
+#tss .thin-line span { position: sticky; left: var(--sp-3); }
+#tss .cell-clip { max-width: 175px; overflow: hidden; text-overflow: ellipsis; }
+#tss :is(tr[data-game], tr[data-expand]) { cursor: pointer; }
+#tss tr:is([data-game], [data-expand]):focus-visible { outline-offset: -2px; }
+#tss .detail > td { padding: var(--sp-3); background: var(--well); }
+#tss .detail .scroll { max-width: min(1400px, 85vw); }
+#tss .standings td { white-space: normal; overflow-wrap: anywhere; }
+
+/* Column headers stay under the sticky site header */
+@media (min-width: 1528px) {
+  #tss .stats-main-scroll { overflow: visible; }
+  #tss .stats-main-scroll > table > thead > tr > th { position: sticky; top: var(--site-sticky-top, 56px); z-index: 5; }
+}
+
+#tss .pager { justify-content: center; margin: var(--sp-4) 0; color: var(--muted); font-size: var(--fs-13); }
+#tss .empty { margin-top: 10px; padding: var(--sp-8) var(--sp-3); background: var(--surface); color: var(--muted); font-size: var(--fs-13); text-align: center; white-space: normal; }
+#tss .tss-wtcb-slot { margin-top: var(--sp-6); }
+/* Expand caret drawn in CSS; rotated by the row's aria-expanded */
+#tss .expand-caret {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin-right: 2px;
+  vertical-align: -1px;
+  background: var(--muted);
+  -webkit-mask: var(--i-chevron-right) center / 12px no-repeat;
+  mask: var(--i-chevron-right) center / 12px no-repeat;
+  transition: transform var(--dur) var(--ease);
+}
+
+#tss tr[data-open] .expand-caret {
+  transform: rotate(90deg);
+}
+
+#tss .detail > td {
+  padding: var(--sp-3);
+  background: var(--well);
+}
+
+#tss .detail .scroll {
+  max-width: min(1400px, 85vw);
+}
+
+#tss .trail {
+  display: flex;
+  align-items: stretch;
+  gap: var(--sp-5);
+  overflow-x: auto;
+  padding-bottom: 10px;
+  margin-bottom: var(--sp-3);
+}
+
+#tss .trail button {
+  position: relative;
+  display: grid;
+  gap: 2px;
+  flex: none;
+  min-width: 134px;
+  padding: var(--sp-2) var(--sp-3);
+  text-align: left;
+  border: 0;
+  border-radius: 0;
+  background: var(--surface);
+}
+
+#tss .trail button b {
+  font-size: var(--fs-14);
+  color: var(--text);
+}
+
+#tss .trail button.fail b {
+  color: var(--neg);
+}
+
+#tss .trail button.success b {
+  color: var(--pos);
+}
+
+#tss .trail button + button::before {
+  content: "";
+  position: absolute;
+  left: -17px;
+  top: calc(50% - 7px);
+  width: 14px;
+  height: 14px;
+  background: var(--muted);
+  -webkit-mask: var(--i-arrow-right) center / 14px no-repeat;
+  mask: var(--i-arrow-right) center / 14px no-repeat;
+}
+
+#tss .jumps {
+  margin: var(--sp-3) 0;
+}
+
+#tss .jumps button {
+  font-size: var(--fs-12);
+  min-height: var(--ctrl-h-sm);
+}
+
+#tss .trail button > span {
+  font-size: var(--fs-12);
+  color: var(--body);
+}
+
+#tss td button.type-record {
+  padding: 2px;
+  min-height: 0;
+  color: inherit;
+  font: inherit;
+  background: transparent;
+  border: 0;
+  text-underline-offset: 4px;
+  text-decoration: underline dotted var(--edge-strong);
+}
+
+#tss td button.type-record:hover,
+#tss td button.type-record:focus-visible {
+  color: var(--text);
+  text-decoration-style: solid;
+  text-decoration-color: var(--accent);
+  background: transparent;
+}
+
+/* Player links: body ink + quiet underline */
+#tss .tss-pilot {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--edge);
+  text-underline-offset: 3px;
+}
+
+#tss .tss-pilot:hover {
+  color: var(--text);
+  text-decoration-color: var(--accent);
+}
+
+#tss .tss-pilot-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  margin-left: 6px;
+  padding: 0 4px 0 6px;
+  min-height: 20px;
+  border-radius: var(--r-sm);
+  background: var(--surface-3);
+  color: var(--body);
+  font-size: var(--fs-12);
+  font-weight: var(--fw-medium);
+  text-decoration: none;
+  vertical-align: middle;
+}
+
+#tss .tss-pilot-badge::after {
+  width: 12px;
+  height: 12px;
+  -webkit-mask-size: 12px;
+  mask-size: 12px;
+}
+
+#tss .tss-pilot-badge:hover {
+  background: var(--edge);
+  color: var(--text);
+  text-decoration: none;
+}
+
+/* State colours of the time axis; tss-tactics-model.json refers to them by name. */
+#tss { --st-range: #4a7be8; --st-flank: #00a888; --st-turn: #d28e05; --st-close: #c03a6b; --st-form: #5e5e5e; --st-run: #9a9a9a; --st-alone: #3a3a3a; }
+/* List ↔ team ↔ comparison: named parts travel, the rest of the page changes underneath (tss_ui.js, morph). */
+@media (prefers-reduced-motion: no-preference) {
+  #tss.is-morph .is-traveller { view-transition-name: squad-name; width: fit-content; }
+  #tss.is-morph .tss-answer-slot { view-transition-name: squad-answer; }
+  #tss.is-morph .tss-tabs { view-transition-name: squad-tabs; }
+  ::view-transition-group(squad-name),
+  ::view-transition-group(squad-answer),
+  ::view-transition-group(squad-tabs) { animation: revert; animation-duration: 420ms; animation-timing-function: var(--ease-spring, ease); }
+  /* Scale the name by its line height: the row and the title differ in box width, not in what they say. */
+  ::view-transition-old(squad-name), ::view-transition-new(squad-name) { width: auto; height: 100%; }
+  ::view-transition-old(squad-name), ::view-transition-old(squad-answer) { display: block; animation: tss-vt-out 160ms linear both; }
+  ::view-transition-new(squad-name), ::view-transition-new(squad-answer) { animation: tss-vt-in 220ms linear 60ms both; }
+}
+@keyframes tss-vt-out { to { opacity: 0 } }
+@keyframes tss-vt-in { from { opacity: 0 } }
+#tss[data-view="squads"] .ui-insight { min-height: 112px; }
+#tss[data-view="squads"] .body { min-height: 70vh; }
+
+/* ── 队伍: list ───────────────────────────────────────────────────────────── */
+#tss .squad, #tss .squad-cols {
+  display: grid;
+  grid-template-columns: minmax(150px, 1.1fr) 44px minmax(180px, 1.5fr) 118px 158px minmax(150px, 1.3fr) 16px;
+  align-items: center;
+  column-gap: var(--sp-4);
+  padding: 0 var(--sp-4);
+}
+#tss .squad-cols { height: 28px; color: var(--muted); font-size: var(--fs-12); }
+#tss .squad-list { display: grid; gap: 1px; }
+#tss .squad { width: 100%; min-height: 56px; padding-block: 8px; border: 0; border-radius: 0; background: var(--surface); color: var(--body); text-align: left; font-size: var(--fs-13); scroll-margin-top: calc(var(--site-sticky-top, 56px) + 8px); }
+#tss .squad:hover { background: var(--surface-2); }
+#tss .squad:focus-visible { outline-offset: -2px; }
+#tss .squad > * { min-width: 0; overflow-wrap: anywhere; }
+#tss .squad small { display: block; margin-top: 1px; }
+#tss .squad strong { color: var(--text); font-size: var(--fs-14); font-weight: var(--fw-medium); }
+#tss .squad .via { color: var(--text); }
+#tss .sq-core { color: var(--body); }
+#tss .sq-when { color: var(--muted); font-variant-numeric: tabular-nums; }
+#tss .sq-record { font-variant-numeric: tabular-nums; }
+#tss .sq-record b { color: var(--text); font-weight: var(--fw-medium); }
+#tss .squad .go { --icon: var(--i-chevron-right); display: inline-flex; color: var(--muted); }
+#tss .squad .go::before { content: ""; width: 14px; height: 14px; background: currentColor; -webkit-mask: var(--icon) center / 14px no-repeat; mask: var(--icon) center / 14px no-repeat; }
+#tss .squad-sort { white-space: nowrap; }
+
+/* ── 队伍: one team, two teams ────────────────────────────────────────────── */
+#tss .sq-block { margin-top: var(--sp-6); min-width: 0; }
+#tss .sq-block > h2 { margin-bottom: var(--sp-3); }
+#tss .sq-two { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: 0 var(--sp-6); align-items: start; }
+#tss .sq-two > :only-child { grid-column: 1 / -1; }
+#tss .squad-link { min-height: 24px; padding: 0; border: 0; border-radius: 0; background: none; color: inherit; font: inherit; text-align: left; text-decoration: underline; text-decoration-color: var(--edge); text-underline-offset: 3px; overflow-wrap: anywhere; }
+#tss .squad-link:hover { background: none; color: var(--text); text-decoration-color: var(--accent); }
+#tss .crew, #tss .names, #tss .sq-event { display: grid; gap: 1px; margin: 0; padding: 0; list-style: none; }
+#tss .crew-row { display: grid; grid-template-columns: minmax(0, 1.2fr) 150px minmax(0, 1.4fr); align-items: center; gap: 4px var(--sp-4); min-height: 52px; padding: 8px var(--sp-4); background: var(--surface); }
+#tss .crew-name { min-width: 0; overflow-wrap: anywhere; }
+#tss .crew-name b { color: var(--text); font-weight: var(--fw-medium); }
+#tss .crew-name .tag { margin-left: var(--sp-2); }
+#tss .crew-name small { display: block; }
+#tss .crew-share { color: var(--muted); font-size: var(--fs-12); font-variant-numeric: tabular-nums; }
+#tss .crew-share i { display: block; height: 4px; margin-bottom: 4px; background: linear-gradient(var(--info), var(--info)) 0 0 / var(--w) 100% no-repeat var(--surface-3); }
+#tss .crew-role { color: var(--body); font-size: var(--fs-13); }
+#tss .names li { display: grid; grid-template-columns: 116px minmax(0, 1fr); gap: 0 var(--sp-3); padding: 9px var(--sp-4); background: var(--surface); }
+#tss .names time { grid-row: span 2; color: var(--muted); font-size: var(--fs-12); line-height: 1.7; font-variant-numeric: tabular-nums; }
+#tss .names b { color: var(--text); font-weight: var(--fw-medium); overflow-wrap: anywhere; }
+#tss .sq-games-list { display: grid; gap: var(--sp-4); }
+#tss .sq-event h3 { padding: 0 0 6px; color: var(--body); }
+#tss .sq-event h3 small { margin-left: var(--sp-3); font-weight: var(--fw-regular); }
+#tss .sq-game { display: grid; grid-template-columns: 28px minmax(0, 1.4fr) minmax(0, 1fr) auto; align-items: center; gap: 4px var(--sp-4); min-height: 48px; padding: 6px var(--sp-4); background: var(--surface); }
+#tss .sq-game .res { color: var(--body); font-weight: var(--fw-semibold); }
+#tss .sq-game .res.pos { color: var(--pos); }
+#tss .sq-game .res.neg { color: var(--neg); }
+#tss .sq-game .foe { color: var(--text); overflow-wrap: anywhere; }
+#tss .sq-game .map { color: var(--muted); }
+#tss .sq-game .acts { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-2) var(--sp-3); }
+
+#tss .sq-heading { margin: 0 0 var(--sp-3); }
+#tss .versus select { max-width: 260px; }
+#tss table.style th[scope="row"] { background: none; color: var(--text); font-size: var(--fs-13); font-weight: var(--fw-medium); text-align: left; cursor: help; }
+#tss table.style .ui-ci { min-width: 180px; }
+#tss table.style .sure { color: var(--text); font-weight: var(--fw-medium); }
+#tss table.style td.t:not(.sure) { color: var(--muted); }
+#tss table.style tbody tr:last-child > th { border-bottom: 0; }
+#tss .method br { line-height: 2; }
+#tss .duel-head, #tss .duel { display: grid; gap: 1px; margin-top: var(--sp-4); }
+#tss .duel-head { grid-template-columns: 1fr 1fr; }
+#tss .duel-head > div { padding: var(--sp-3) var(--sp-4); background: var(--surface); }
+#tss .duel-head > div:last-child { text-align: right; }
+#tss .duel-head .squad-link { color: var(--text); font-size: var(--fs-16); font-weight: var(--fw-semibold); }
+#tss .duel-head small { display: block; margin-top: 2px; }
+#tss .duel-row { display: grid; grid-template-columns: 88px minmax(0, 1fr) 150px minmax(0, 1fr) 88px; align-items: center; gap: var(--sp-3); min-height: 48px; padding: 6px var(--sp-4); background: var(--surface); color: var(--muted); font-variant-numeric: tabular-nums; }
+#tss .duel-row .duel-v:last-child { text-align: right; }
+#tss .duel-k { text-align: center; }
+#tss .duel-k b { display: block; color: var(--text); font-weight: var(--fw-medium); }
+#tss .duel-row .ui-ci { --ci: var(--muted); min-width: 0; }
+#tss .duel-row.sure .duel-v { color: var(--text); font-weight: var(--fw-semibold); }
+#tss .duel-row.sure .is-a { --ci: var(--side-a); }
+#tss .duel-row.sure .is-b { --ci: var(--side-b); }
+
+/* ── 这局怎么打的 ─────────────────────────────────────────────────────────── */
+#tss .flown { margin-top: var(--sp-5); }
+#tss .flown h3 { font-size: var(--fs-16); }
+#tss .flown h4 { margin: var(--sp-4) 0 6px; font-size: var(--fs-13); font-weight: var(--fw-semibold); }
+#tss .flown h4 small { margin-left: var(--sp-3); font-weight: var(--fw-regular); }
+#tss .flown-lead { margin-top: 6px; color: var(--text); font-size: var(--fs-14); }
+#tss .flown-note { margin: 4px 0 var(--sp-3); }
+#tss .flown-row { display: grid; grid-template-columns: 128px minmax(0, 1fr); align-items: center; gap: var(--sp-3); min-height: 24px; }
+#tss .flown-row > span { overflow: hidden; color: var(--body); font-size: var(--fs-12); text-overflow: ellipsis; white-space: nowrap; }
+#tss .flown-row.is-team { min-height: 34px; }
+#tss .flown-row.is-team > span { color: var(--text); font-weight: var(--fw-semibold); }
+#tss .fl-track { position: relative; height: 12px; background: var(--well); }
+#tss .is-team .fl-track { height: 22px; }
+#tss .fl-track > i { position: absolute; top: 0; bottom: 0; background: var(--c); box-shadow: inset -1px 0 0 var(--surface); }
+#tss .fl-dead { position: absolute; top: -3px; bottom: -3px; width: 2px; background: var(--text); }
+#tss .fl-dead::after { content: "×"; position: absolute; left: 5px; top: 50%; color: var(--text); font-size: 13px; line-height: 0; }
+#tss .flown-axis > div { position: relative; height: 18px; }
+#tss .flown-axis > div span { position: absolute; color: var(--muted); font-size: var(--fs-12); transform: translateX(-50%); white-space: nowrap; }
+#tss .flown-legend { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px var(--sp-5); margin: 0 0 var(--sp-3); padding: 0; list-style: none; }
+#tss .flown-legend li { display: grid; grid-template-columns: 12px auto minmax(0, 1fr); align-items: baseline; gap: var(--sp-2); font-size: var(--fs-12); }
+#tss .flown-legend i { width: 10px; height: 10px; background: var(--c); }
+#tss .flown-legend b { color: var(--text); font-weight: var(--fw-medium); white-space: nowrap; }
+#tss .flown-legend span { color: var(--muted); }
+#tss .modal-teams { margin-top: var(--sp-4); }
+
+@media (max-width: 1100px), (min-width: 1200px) and (max-width: 1236px) {
+  #tss .kpis { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  #tss .standings { grid-template-columns: 1fr; }
+  #tss .event, #tss .event-cols { grid-template-columns: 52px minmax(150px, 1.4fr) 48px 80px minmax(130px, 1fr) 104px 16px; }
+  #tss :is(.event .ev-rule, .event .ev-teams, .event-cols span:nth-child(5), .event-cols span:nth-child(7)) { display: none; }
+}
+
+@media (max-width: 1100px), (min-width: 1200px) and (max-width: 1236px) {
+  #tss .squad, #tss .squad-cols { grid-template-columns: minmax(130px, 1fr) 44px minmax(150px, 1.2fr) 150px minmax(130px, 1fr) 16px; }
+  #tss :is(.squad .sq-when, .squad-cols span:nth-child(4)) { display: none; }
+}
+@media (max-width: 900px) { #tss .sq-two { grid-template-columns: 1fr; } }
+
+@media (max-width: 680px) {
+  #tss .seg button { padding: 0 10px; }
+  #tss .back { flex: none; width: 44px; min-height: 44px; padding: 0; justify-content: center; font-size: 0; gap: 0; }
+  #tss .ui-insight { min-height: 84px; padding: 8px var(--sp-4); }
+  #tss .ui-insight__body { margin-top: var(--sp-1); font-size: var(--fs-13); line-height: 1.5; }
+  #tss .filters { padding: 6px 0; }
+  #tss .filters .line { gap: var(--sp-2); }
+  #tss .filters .seg { flex: 1 0 100%; }
+  #tss .filters .seg button { flex: 1; }
+  #tss .filters :is(select, .more-toggle, input[data-search], .check-pill) { min-height: 44px; }
+  #tss .preset { flex: 1; }
+  #tss .preset span { display: none; }
+  #tss .preset select { width: 100%; }
+  #tss .tss-search-box { flex: 1 1 180px; order: 1; }
+  #tss .more-toggle { order: 2; }
+  #tss .preset { flex: 1 0 100%; }
+  #tss .search-clear { width: 40px; min-height: 40px; margin-top: -20px; right: 0; }
+  #tss .br-range { flex: 1 0 100%; }
+  #tss .br-range label, #tss .br-range select { flex: 1; }
+
+  /* Two lines per event: name and winner first, the rest as one quiet line */
+  #tss .event-cols { display: none; }
+  #tss .month > summary { min-height: 44px; }
+  #tss .event {
+    grid-template-columns: 44px auto auto auto minmax(0, 1fr) 14px;
+    grid-template-areas: "date name name name name go" "date result result result result go" "date format br replay . go";
+    gap: 2px var(--sp-2);
+    padding: 9px var(--sp-3) 9px var(--sp-3);
+  }
+  #tss .ev-date { grid-area: date; align-self: start; padding-top: 1px; }
+  #tss .ev-name { grid-area: name; }
+  #tss .ev-result { grid-area: result; }
+  #tss .ev-format { grid-area: format; }
+  #tss .ev-br { grid-area: br; }
+  #tss .ev-replay { grid-area: replay; padding: 0; }
+  #tss .ev-replay i { display: none; }
+  #tss .event .go { grid-area: go; }
+  #tss :is(.ev-format, .ev-br, .ev-replay) { color: var(--muted); font-size: var(--fs-12); }
+  #tss .event .tag { min-height: 0; padding: 0; background: none; color: inherit; }
+
+  #tss .heading { margin: var(--sp-5) 0 var(--sp-2); }
+  #tss .kpis { grid-template-columns: 1fr 1fr; }
+  #tss .kpi:last-child { grid-column: span 2; }
+  #tss .board-bar .seg { flex: 1 0 100%; }
+  #tss .board-bar .seg button { min-height: 38px; }
+  #tss .tools { flex: 1 0 100%; }
+  #tss .tools :is(select, summary, .check-pill) { min-height: 40px; }
+  #tss :is(td, th) { padding-inline: 10px; }
+  #tss th button { min-height: 32px; }
+  #tss .standings table { table-layout: fixed; }
+  #tss .standings th:first-child { width: 36%; }
+  #tss .standings :is(td, th) { padding: 8px 5px; }
+  #tss .standings th:last-child { width: 24%; }
+  #tss :is(.cards, .swiss) { grid-template-columns: 1fr; }
+  #tss .strip button { min-height: 36px; }
+  #tss .jumps button { min-height: 40px; }
+
+  #tss .squad-cols { display: none; }
+  #tss .squad { grid-template-columns: minmax(0, 1fr) auto 14px; grid-template-areas: "name record go" "core core go" "style style go"; gap: 4px var(--sp-3); padding: 10px var(--sp-3); }
+  #tss .sq-name { grid-area: name; }
+  #tss .sq-format { display: none; }
+  #tss .sq-core { grid-area: core; color: var(--muted); font-size: var(--fs-12); }
+  #tss .sq-record { grid-area: record; text-align: right; }
+  #tss .sq-style { grid-area: style; }
+  #tss .squad .go { grid-area: go; }
+  #tss .squad-sort { flex: 0 0 124px; }
+  #tss .squad-sort span { display: none; }
+  #tss .squad-sort select { width: 100%; }
+  #tss .crew-row { grid-template-columns: minmax(0, 1fr) 110px; }
+  #tss .crew-role { grid-column: 1 / -1; }
+  #tss .sq-game { grid-template-columns: 24px minmax(0, 1fr) auto; padding: 8px var(--sp-3); }
+  #tss .sq-game .map { text-align: right; font-size: var(--fs-12); }
+  #tss .sq-game .acts { grid-column: 2 / -1; }
+  #tss .sq-game .acts { gap: 6px; }
+  #tss .sq-game .acts > * { min-height: 40px; padding-inline: 10px; font-size: var(--fs-12); white-space: nowrap; }
+
+  #tss .flown-row { grid-template-columns: 84px minmax(0, 1fr); gap: var(--sp-2); }
+  #tss .flown-legend { grid-template-columns: 1fr; }
+  #tss .flown-go { width: 100%; min-height: 44px; justify-content: center; }
+  #tss .duel-row { grid-template-columns: 1fr 1fr; gap: 4px var(--sp-4); padding: 10px var(--sp-3); }
+  #tss .duel-row .duel-k { grid-column: 1 / -1; grid-row: 1; text-align: left; display: flex; justify-content: space-between; }
+  #tss .duel-row .duel-v { grid-row: 2; }
+  #tss .duel-row .ui-ci { grid-row: 3; }
+  #tss table.style, #tss table.style tbody { display: block; }
+  #tss table.style thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  #tss table.style tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px var(--sp-3); padding: 10px var(--sp-3); border-bottom: 1px solid var(--line); }
+  #tss table.style :is(td, th) { padding: 0; border: 0; white-space: normal; }
+  #tss table.style .me { font-weight: var(--fw-semibold); }
+  #tss table.style .bar { grid-column: 1 / -1; }
+  #tss table.style .say { grid-row: 3; }
+  #tss table.style [data-k] { color: var(--muted); font-size: var(--fs-12); }
+  #tss table.style [data-k]::before { content: attr(data-k) " "; }
+  #tss table.style [data-k="平均"] { grid-row: 3; grid-column: 2; }
+  #tss table.style [data-k="强 / 弱"] { text-align: right; }
+  #tss table.style [data-k="赢 / 输"] { text-align: left; }
+  #tss .versus { flex: 1 0 100%; }
+  #tss .versus select { flex: 1; max-width: none; min-height: 44px; }
+
+  /* The match takes the whole phone; score, map and replay stay at the top */
+  html:has(#tss dialog[open]) { overflow: hidden; }
+  #tss dialog { width: 100vw; max-width: none; height: 100dvh; max-height: none; margin: 0; }
+  #tss .modal-box { padding: 0 var(--sp-4) var(--sp-8); }
+  #tss .modal-head { margin: 0 calc(-1 * var(--sp-4)); }
+  #tss .score { padding: var(--sp-2) var(--sp-2) var(--sp-2) var(--sp-4); }
+  #tss .score h2 { font-size: var(--fs-16); }
+  #tss .score h2 b { font-size: var(--fs-20); }
+  #tss .close { width: 44px; min-height: 44px; }
+  #tss .game-bar { padding: 6px var(--sp-4) var(--sp-2); }
+  #tss .game-bar h3 { min-width: 0; }
+  #tss .game-bar h3 { flex: 1 0 100%; overflow-wrap: anywhere; }
+  #tss .game-bar h3 small { margin-left: var(--sp-2); font-size: var(--fs-12); }
+  #tss .game-actions { flex: 1; }
+  #tss .game-actions > :is(.is-main, .ui-official) { flex: 1 1 auto; justify-content: center; padding-inline: var(--sp-3); }
+  #tss .game-actions .is-main, #tss .more-menu summary { min-height: 44px; }
+  #tss .more-menu__list > * { min-height: 44px; }
+  #tss .games { flex-direction: column; align-items: stretch; border-radius: 0; }
+  #tss .games button { border-radius: 0; min-height: 40px; }
+  #tss .board { font-size: var(--fs-13); }
+  #tss .board td:first-child, #tss .board th:first-child { position: sticky; left: 0; z-index: 2; width: 164px; min-width: 164px; max-width: 164px; background: var(--surface); white-space: normal; overflow-wrap: anywhere; }
+  #tss .board th:first-child { background: var(--well); }
+}
+
+/* 发射与击杀明细 in the match dialog: undo the dialog's cell padding and alignment for the unfolded
+   row (its look lives in site-nav.css). */
+#tss tr.fl-row > td.fl-cell { position: static; width: auto; max-width: none; padding: 0 0 var(--sp-2); text-align: left; white-space: normal; }
+#tss td.fl-host { padding-left: 36px; }
+
+/* ── Pictures of aircraft and missiles (k-art, unit-art.js): rows 28–30 px, one large picture in the conclusion ── */
+#tss .ui-insight__main:has(> .art-lead) { position: relative; min-height: 80px; padding-left: calc(160px + var(--sp-5)); }
+#tss .ui-insight__main > .art-lead { --art-h: 80px; position: absolute; left: 0; top: 50%; margin-top: -40px; }
+#tss .ui-insight__main:has(> .art-lead[weapon]) { padding-left: calc(80px + var(--sp-5)); }
+#tss .plane { display: inline-flex; align-items: center; gap: 6px; margin-right: var(--sp-3); }
+#tss .plane k-art { --art-h: 28px; margin-block: -4px; }
+#tss .row-toggle k-art { --art-h: 30px; }
+#tss .seat .plane { display: inline-flex; }
+#tss .seat .plane k-art { --art-h: 20px; margin-block: -3px; }
+@media (max-width: 680px) {
+  #tss .ui-insight__main:has(> .art-lead), #tss .ui-insight__main:has(> .art-lead[weapon]) { min-height: 0; padding-left: 0; }
+  #tss .ui-insight__main > .art-lead { display: none; }
+  #tss :is(.row-toggle, .plane) k-art { --art-h: 24px; }
+  #tss .seat .plane { display: flex; margin-right: 0; gap: 4px; line-height: 1.25; }
+  #tss .seat .plane k-art { --art-h: 18px; }
+}
+
+/* 导出长图: the same button as on the pilot page */
+#tss .share-btn { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 0 var(--sp-4); border: 0; border-radius: var(--r-pill); background: var(--surface-3); color: var(--text); font: var(--fw-medium) var(--fs-13) / 1 var(--font-sans); white-space: nowrap; cursor: pointer; }
+#tss .share-btn::before { content: ""; width: 14px; height: 14px; background: currentColor; -webkit-mask: var(--i-download) center / contain no-repeat; mask: var(--i-download) center / contain no-repeat; }
+#tss .share-btn:hover { background: var(--edge); }
+#tss .share-btn[aria-busy] { opacity: .6; }
+@media (max-width: 680px) {
+  #tss .share-btn { min-height: 44px; }
+  #tss .game-actions { flex-wrap: wrap; }
+  #tss .game-actions .share-btn { flex: 1 1 auto; justify-content: center; }
+}

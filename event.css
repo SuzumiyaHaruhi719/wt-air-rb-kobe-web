@@ -1,0 +1,11 @@
+/* event.html is only a compatibility redirect into the rankings' event mode (./#combat?ev=<id>).
+   The event boards themselves are styled in style.css with the shared tokens from site-nav.css. */
+.ev-redirect { max-width: var(--shell-max, 1440px); margin: 0 auto; padding: var(--sp-8, 48px) var(--shell-pad-x, 24px); }
+.ev-redirect__panel { max-width: 560px; margin: 0 auto; padding: var(--sp-6, 32px); background: var(--surface);
+  border-radius: var(--r-lg, 8px); color: var(--body); text-align: center; }
+.ev-redirect__panel h1 { margin: 0 0 var(--sp-2, 8px); font-size: var(--fs-20, 20px); font-weight: var(--fw-semibold, 600); color: var(--text); }
+.ev-redirect__panel p { margin: 0 0 var(--sp-4, 16px); color: var(--muted); font-size: var(--fs-14, 14px); }
+.ev-redirect__link { display: inline-flex; align-items: center; height: var(--ctrl-h, 32px); padding: 0 var(--sp-4, 16px);
+  border-radius: var(--r-pill, 999px); background: var(--surface-3); color: var(--text); text-decoration: none; }
+.ev-redirect__link:hover { background: var(--edge); }
+.ev-redirect__link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }

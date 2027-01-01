@@ -1,0 +1,41 @@
+/* 战术地图 3D：只在第一次打开 3D 时载入。Everything here sits on the stage of tactical-simple.css. */
+.hm-stage .hm-3d { position: absolute; inset: 0; z-index: 0; width: 100%; height: 100%; display: block; outline: none; }
+.hm-stage .hm-3d:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.hm-stage[data-deep] { cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+.hm-stage[data-deep][data-drag] { cursor: grabbing; }
+/* Words follow the camera frame by frame, so they must not ease on their own. */
+.hm-stage[data-deep] .hm-words > p { transition: opacity 160ms linear; }
+.hm-stage[data-deep] .hm-word::after { content: ""; position: absolute; top: 100%; left: var(--at, 50%); width: 1.5px; height: var(--stem, 0); background: rgba(255, 255, 255, .85); }
+
+.hm-deep-bar { position: absolute; top: var(--sp-2); right: 108px; z-index: 5; display: flex; gap: var(--sp-2); }
+.hm .hm-deep-bar .hm-btn { height: 44px; background: rgba(22, 22, 22, .92); }
+.hm .hm-form { display: flex; align-items: center; gap: 6px; }
+.hm-form::after { content: ""; width: 12px; height: 12px; background: currentColor; transform: rotate(90deg); -webkit-mask: var(--i-chevron-right) center / 12px no-repeat; mask: var(--i-chevron-right) center / 12px no-repeat; transition: transform var(--dur) var(--ease); }
+.hm-form[aria-expanded="true"]::after { transform: rotate(-90deg); }
+.hm-forms { position: absolute; top: calc(100% + 4px); right: 0; display: grid; min-width: 148px; background: var(--surface-2); box-shadow: 0 8px 24px rgba(0, 0, 0, .5); }
+.hm-forms[hidden], .hm-slice[hidden], .hm-deep[hidden], .hm-legend[hidden], .hm-forms button[hidden] { display: none; }
+.hm .hm-forms button { min-height: 44px; padding: 0 var(--sp-4); border: 0; background: none; color: var(--body); font-size: var(--fs-14); text-align: left; }
+.hm .hm-forms button:hover { background: var(--surface-3); color: var(--text); }
+.hm .hm-forms button[aria-pressed="true"] { background: var(--plate); color: var(--on-plate); font-weight: var(--fw-semibold); }
+.hm .hm-legend { position: absolute; left: var(--sp-2); bottom: var(--sp-2); z-index: 4; padding: 4px 9px; background: rgba(10, 10, 10, .82); color: var(--text); font-size: var(--fs-13); pointer-events: none; }
+
+/* The slice: names on the left, the slider they belong to on the right. */
+.hm-slice { position: absolute; top: calc(50% - 115px); right: var(--sp-2); z-index: 4; display: grid; grid-template-columns: auto 44px; height: 230px; background: rgba(10, 10, 10, .72); }
+.hm-slice-names { display: grid; grid-template-rows: repeat(5, 1fr); }
+.hm .hm-slice-names button { min-height: 44px; padding: 0 2px 0 10px; border: 0; background: none; color: var(--muted); font-size: var(--fs-13); font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+.hm .hm-slice-names button:hover { color: var(--text); }
+.hm .hm-slice-names button[aria-pressed="true"] { color: var(--text); font-weight: var(--fw-semibold); }
+.hm .hm-slice input { grid-column: 2; writing-mode: vertical-lr; direction: rtl; appearance: none; -webkit-appearance: none; width: 44px; height: calc(100% - 14px); margin: 7px 0; background: linear-gradient(var(--edge), var(--edge)) center / 3px 100% no-repeat; touch-action: none; cursor: ns-resize; }
+.hm-slice input::-webkit-slider-thumb { -webkit-appearance: none; width: 32px; height: 32px; border: 0; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 3px rgba(10, 10, 10, .8); }
+.hm-slice input::-moz-range-thumb { width: 32px; height: 32px; border: 0; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 3px rgba(10, 10, 10, .8); }
+.hm-slice input:focus-visible { outline: 2px solid var(--accent); outline-offset: 0; }
+
+@media (max-width: 700px) {
+  .hm .hm-deep-bar .hm-btn { padding: 0 12px; }
+  /* The names would cover half the map: they come out while a finger is on the slider. The line below the map always says what is shown. */
+  .hm-slice { top: calc(50% - 120px); }
+  .hm-slice:not([data-drag], :focus-within:has(:focus-visible)) { background: none; }
+  .hm-slice:not([data-drag], :focus-within:has(:focus-visible)) .hm-slice-names { display: none; }
+  .hm-slice:not([data-drag]) { grid-template-columns: auto 44px; justify-content: end; }
+}
+@media (prefers-reduced-motion: reduce) { .hm-form::after, .hm-stage[data-deep] .hm-words > p { transition: none; } }

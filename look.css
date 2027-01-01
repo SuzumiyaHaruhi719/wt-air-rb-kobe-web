@@ -1,0 +1,223 @@
+/* What every page shares, loaded after the page's own sheet: 1 the stage, 2 choices, 3 buttons, 4 titles, answers and tables.
+   The hangar: every page opens on a dark stage with one lead, a vehicle parked on the edge of the page's own table. One band of
+   accent runs behind it, between two parallel cuts; it is the only large piece of accent on the page. One very large number in
+   white stands beside. What the page says floats on the stage, without boxes. What is chosen is a porcelain plate with ink.
+   One cut everywhere, leaning like "\": --tan (site-nav.css). (:is(html, #look) lifts a rule over the #tss … rules of the older sheets.) */
+
+/* 1 ─ The stage runs from edge to edge of the window, under the list of pages too. It lies below the head AND below the
+   conclusion that follows it. --stage-h is its height: at least --stage-min, more when the words need more (site-nav.js,
+   fitStage, which also finds the largest place where the whole vehicle stands clear of words, number and edges).
+   --wl: where the band begins at the top, from the right edge of the list; --wx: the same from the edge of the text; --bw: its width. */
+@property --stage-h { syntax: "<length>"; inherits: true; initial-value: 276px }
+@property --wedge-x { syntax: "<length>"; inherits: false; initial-value: 0px }
+@property --wl-now { syntax: "<length>"; inherits: true; initial-value: 600px }
+:root { --w: calc(100vw - var(--rail)); --out: max(0px, (var(--w) - var(--shell-max)) / 2); --wl: calc(var(--w) * .53); --wx: calc(var(--wl) - var(--out) - var(--shell-pad-x)); --bw: calc(var(--w) * .13); --stage-min: 240px; --side-col: 256px }
+:root[data-side="ground"] { --wl: calc(var(--w) * .47) } /* a tank stands beside the number, an aircraft under it */
+body > main { position: relative; isolation: isolate }
+main:has(.page-head), .pilot-shell { display: flow-root; padding-top: 0 }
+html, body { overflow-x: clip } /* the stage is as wide as the window, scroll bar included; pictures have empty margins */
+:is(.page-head, .pd-head) { --stage-h: var(--stage-to, var(--stage-min)); --wl-now: var(--wl); --wedge-x: var(--wx) } /* --up: how far above the head the stage begins (the search of 飞行员) */
+.page-head { position: relative; display: block; margin: 0; padding: 0; view-transition-name: none }
+.page-head > .headline__main { display: contents }
+.page-head .ef-crumb { display: none }
+.page-head h1 { margin: 0; padding: 0; color: var(--text); font: 700 24px / 30px var(--font-sans); letter-spacing: 0; text-wrap: balance; overflow-wrap: anywhere }
+.page-head h1:focus { outline: 0 }
+.page-head :is(.meta, .ui-head__meta) { display: flex; flex-wrap: wrap; gap: 2px var(--sp-4); margin: 0; padding: 0; color: var(--muted); font: var(--fw-regular) var(--fs-12) / 18px var(--font-sans) }
+.page-head :is(.meta, .ui-head__meta) span { display: inline; color: inherit; font-weight: inherit }
+.page-head .meta span + span::before { display: none }
+.page-head :is(.meta, .ui-head__meta) b { color: var(--body); font: var(--fw-medium) var(--fs-12) / 1 var(--font-tech) }
+.page-head :is(.headline__actions, .ui-head__actions) { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-start; gap: var(--sp-2) var(--sp-3); margin: 0; padding: 0 }
+.br-pool { display: inline-flex; align-items: center; gap: var(--sp-2); min-width: 0; color: var(--muted); font-size: var(--fs-13) }
+.br-pool[hidden] { display: none }
+
+/* The planes of the stage, back to front: floor, a lighter plane with faint contours right of the band, a thin slip, the band. */
+:is(.page-head, .pd-head) .ef-stage { --x: calc(var(--rail) + var(--wl-now)); --run: calc(var(--stage-h) * var(--tan)); position: absolute; z-index: -2; top: calc(-1 * var(--up, 0px)); left: calc(-1 * (var(--rail) + var(--out) + var(--shell-pad-x))); width: 100vw; height: var(--stage-h); overflow: hidden; pointer-events: none; background: linear-gradient(180deg, #161616, #1E1E1E 70%, #242424) }
+:is(.page-head, .pd-head) .ef-stage::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, transparent 62%, rgb(0 0 0 / .3)), linear-gradient(180deg, #242424, #343434); clip-path: polygon(calc(var(--x) - var(--w) * .24) 0, 100% 0, 100% 100%, calc(var(--x) - var(--w) * .24 + var(--run)) 100%) }
+:is(.page-head, .pd-head) :is(.ef-wedge, .ef-slash) { position: absolute; inset: 0; width: auto; background: var(--accent) }
+:is(.page-head, .pd-head) .ef-wedge { clip-path: polygon(var(--x) 0, calc(var(--x) + var(--bw)) 0, calc(var(--x) + var(--bw) + var(--run)) 100%, calc(var(--x) + var(--run)) 100%) }
+:is(.page-head, .pd-head) .ef-stage > .ui-contour { z-index: 0; opacity: .55; clip-path: polygon(calc(var(--x) + var(--bw)) 0, 100% 0, 100% 100%, calc(var(--x) + var(--bw) + var(--run)) 100%) }
+:is(.page-head, .pd-head) .ef-slash { clip-path: polygon(calc(var(--x) - 30px) 0, calc(var(--x) - 14px) 0, calc(var(--x) - 14px + var(--run)) 100%, calc(var(--x) - 30px + var(--run)) 100%) }
+:is(.page-head, .pd-head) .head-art { --art-light: 1.16; --art-outline: 0; --art-h: calc(var(--stage-min) * .8); position: absolute; z-index: -1; top: calc(var(--stage-min) * .2 - 4px); left: calc(var(--wx) - 36px); margin: 0 }
+:is(.page-head, .pd-head) .head-art[hidden] { display: none }
+:is(.page-head, .pd-head) .head-art:not(.is-set) { visibility: hidden } /* no place found yet */
+.page-head .head-answer { position: absolute; display: flex; flex-direction: column; color: var(--text); text-align: right; font-variant-numeric: tabular-nums }
+.page-head .head-answer__label { order: 0; font: 700 var(--fs-14) / 20px var(--font-sans) }
+.page-head .head-answer data { order: 1; color: inherit; font: 700 calc(min(1, 4.3 / var(--len, 4)) * var(--num, 112px)) / .92 var(--font-tech); letter-spacing: -.045em; white-space: nowrap }
+.page-head .head-answer.is-wait data { color: var(--edge) }
+.page-head .head-answer__note { order: 2; color: var(--body); font: var(--fw-medium) var(--fs-12) / 18px var(--font-sans); white-space: nowrap }
+/* No transition at all, not a very short one: fitStage measures these right after it has changed them. */
+@media (prefers-reduced-motion: reduce) { :is(.page-head, .pd-head, .site-side, main .ui-insight), :is(.page-head, .pd-head, .site-side, main .ui-insight) *, :is(.page-head, .pd-head) .ef-stage::before { transition: none !important } }
+@media (prefers-reduced-motion: no-preference) {
+  .is-live { transition: --stage-h var(--dur-move) var(--ease-spring), --wl-now var(--dur-move) var(--ease-spring) }
+}
+
+/* The conclusion stands on the dark side of the stage: words, then its figures in one line. No box. */
+:is(html, #look) main :is(#insight, #combat-view, #dashboard, .tss-answer) > .ui-insight { box-sizing: border-box; grid-template-columns: minmax(0, 1fr); align-content: start; gap: var(--sp-2); min-height: 0; margin: 0; padding: 0; background: none }
+:is(html, #look) main :is(#insight, #combat-view, #dashboard, .tss-answer) > .ui-insight .ui-insight__facts { display: flex; flex-wrap: wrap; gap: 2px var(--sp-4) }
+:is(html, #look) main :is(#insight, #combat-view, #dashboard, .tss-answer) > .ui-insight .ui-insight__facts > div { display: flex; align-items: baseline; gap: 6px }
+:is(html, #look) main :is(#insight, #combat-view, #dashboard, .tss-answer) > .ui-insight .ui-insight__facts dt { color: var(--body); font-size: var(--fs-12) }
+:is(html, #look) main :is(#insight, #combat-view, #dashboard, .tss-answer) > .ui-insight .ui-insight__facts dd { margin: 0; font-size: var(--fs-16); line-height: 20px }
+:is(html, #look) main :is(#insight, #combat-view, #dashboard, .tss-answer) > .ui-insight .ui-insight__title { font-size: 22px; line-height: 30px }
+#combat-view:not([hidden]) { display: flex; flex-direction: column }
+#combat-view > * { flex: none; min-width: 0 }
+#combat-view > .ui-insight { order: -1 }
+
+@media (min-width: 760px) {
+  .page-head { --num: calc(clamp(76px, calc(var(--w) * .0915), 128px) * var(--num-k, 1)); min-height: calc(var(--stage-min) - var(--up, 0px)); display: flex; flex-wrap: wrap; align-items: center; align-content: flex-start; gap: 0 var(--sp-4); padding: 18px max(0px, calc(100% - var(--wx) + 36px)) 0 0 }
+  .page-head h1 { flex: 0 0 100%; font-size: clamp(28px, 2.5vw, 38px); line-height: 1.2 }
+  .page-head :is(.meta, .ui-head__meta) { flex: 0 1 auto; align-items: center; min-height: 28px }
+  .page-head .head-answer { top: calc(16px - var(--up, 0px)); right: 0; align-items: flex-end }
+  @media (pointer: fine) { :is(html, #look) main .page-head .headline__actions .headline-btn { min-height: 28px; padding-inline: var(--sp-3); font-size: var(--fs-12) } }
+  :is(html, #look) main :is(#insight, #combat-view, #dashboard, .tss-answer) > .ui-insight { max-width: calc(var(--wx) - 36px); min-height: var(--say-min, 0px); padding: 10px 0 18px }
+  .page-head.has-say { min-height: 0 }
+}
+/* 吃肉 and 避开天敌: the conclusion has the whole dark side, conditions and list begin together under the stage. Both columns
+   use the same rows, so the conditions start where the conclusion ends however long it is. */
+@media (min-width: 760px) {
+  #workspace.layout { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: repeat(12, auto) 1fr; gap: 0; margin-top: 0 }
+  #workspace > .workspace { grid-area: 1 / 1 / -1 / -1; display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: subgrid; align-content: start }
+  #workspace > .workspace > * { min-width: 0 }
+  #workspace > .workspace > #insight { grid-row: 1; margin: 0 0 var(--sp-5) }
+  #workspace > .workspace::before { content: ""; grid-area: 2 / 1 } /* keeps the row of the conditions free; the rest follows in its own order */
+  #workspace > #sidebar { grid-area: 2 / 1; z-index: 1; align-self: start }
+}
+@media (min-width: 1024px) {
+  :root:not([data-view="data"]) .headline.page-head .br-pool { position: absolute; z-index: 1; top: calc(var(--stage-to, var(--stage-min)) + var(--sp-5)); left: 0; gap: 0; width: var(--side-col); font-size: 0 }
+  .br-pool select { width: 100%; text-overflow: ellipsis }
+  :root[data-view="data"] .br-pool { gap: 0; font-size: 0 }
+  .page-head:has(.br-pool:not([hidden])) ~ #workspace > #sidebar { margin-top: 48px }
+  #workspace.layout, #workspace > .workspace { grid-template-columns: var(--side-col) minmax(0, 1fr); column-gap: var(--sp-5) }
+  #workspace > .workspace::before { display: none }
+  #workspace > .workspace > * { grid-column: 2 }
+  #workspace > .workspace > #insight { grid-column: 1 / -1 }
+  #workspace > #sidebar { grid-area: 2 / 1 / -1 / 2 }
+  #sidebar.panel { background: none }
+  #sidebar .panel-title, #sidebar .fields { padding-inline: 0 }
+}
+@media (min-width: 1200px) {
+  :root { --stage-min: 276px; --side-col: 244px }
+  main .insight-next .outline k-art { display: none }
+  #combat-view .cb-controls { padding-top: var(--sp-3) }
+  #combat-view .cb-top + .cb-controls { padding-top: 0 }
+  #combat-view .cb-top { padding-top: var(--sp-5) }
+  html .cb-tbl:not(.cb-sub .cb-tbl) > tbody > tr:not(.cb-detail-row) > * { height: 48px; padding-block: 0 }
+  html .kd-unit { min-height: 47px }
+  #combat-view .kd-table { position: relative }
+  #combat-view .kd-table > .cb-hint { position: absolute; top: 8px; left: 330px; margin: 0; padding: 0; line-height: 36px }
+}
+/* More words than the stage has room for: they move closer before the stage grows (site-nav.js, fitStage). */
+@media (min-width: 760px) {
+  :is(html, #look) main.is-tight :is(#insight, #combat-view, #dashboard, .tss-answer) > .ui-insight { gap: 5px; padding: 6px 0 10px }
+  :is(html, #look) main.is-tight :is(#insight, #combat-view, #dashboard, .tss-answer) > .ui-insight .ui-insight__title { font-size: 20px; line-height: 26px }
+  :is(html, #look) main.is-tight :is(#insight, #combat-view, #dashboard, .tss-answer) > .ui-insight .ui-insight__body { line-height: 19px }
+}
+@media (min-width: 760px) and (max-width: 1439.98px) { .headline .meta span:nth-child(2):not(:last-child) { display: none } } /* the versions: also under 机制与样本 */
+@media (min-width: 1440px) { :root { --side-col: 264px } }
+/* Large windows: the scene grows with them, and the list of pages with it (its switch ends where the stage ends). */
+@media (min-width: 1800px) { :root { --stage-min: 300px } }
+@media (min-width: 2200px) { :root { --stage-min: 336px; --side-col: 288px; --shell-max: 1760px } .page-head h1 { font-size: 44px } .page-head { --num: calc(152px * var(--num-k, 1)) } }
+/* 战术地图: what the map shows is said on the stage; the column beside the map keeps the why and the switches. */
+@media (min-width: 701px) {
+  .hm:has(> .page-head) { grid-template: "top top top" auto "lead lead lead" auto "panel panel panel" auto "rail stage side" minmax(0, auto) "rail time time" auto / 196px var(--map) minmax(0, 1fr); --map: min(clamp(420px, calc(100dvh - var(--stage-min) - 210px), 860px), calc(100vw - var(--rail, 0px) - 2 * var(--shell-pad-x) - 520px)) }
+  .hm:has(> .page-head) > .hm-lead { display: block; grid-area: lead; box-sizing: border-box; min-height: var(--say-min, 0px); max-width: calc(var(--wx) - 36px); margin: 0 0 var(--sp-5); padding: 14px 0 18px; color: var(--text); font: 700 22px / 32px var(--font-sans); text-wrap: pretty }
+  .hm:has(> .page-head) .hm-side h2 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
+  .hm:has(> .page-head) .hm-side #hmWhy { color: var(--text) }
+}
+@media (min-width: 701px) and (max-width: 1160px) {
+  .hm:has(> .page-head) { grid-template: "top top" auto "lead lead" auto "panel panel" auto "rail rail" auto "stage side" auto "time time" auto / minmax(0, 1.35fr) minmax(0, 1fr) }
+}
+/* 飞行员: looking someone up is what the page is for, so the search stands on the stage. */
+@media (min-width: 760px) {
+  .pilot-shell > .pd-searchbar { max-width: calc(var(--wx) - 36px); margin: 0; padding: 12px 0 }
+  .pilot-shell > .pd-searchbar .pilot-search { flex: 1 1 auto; max-width: none }
+  .pilot-shell > .pd-searchbar > small { display: none } /* the column says it */
+  .pilot-shell #profile .page-head { padding-top: 6px }
+  #pilotHead:not([hidden]) ~ .pd-searchbar { box-sizing: border-box; align-items: flex-start; min-height: var(--say-min, 0px); margin-bottom: var(--sp-5); padding: 22px 0 18px }
+  #pilotHead:not([hidden]) ~ .pd-searchbar :is(input, button[type="submit"]) { min-height: 48px }
+}
+/* 联队战: rating bracket and search share the line under the stage. */
+#tss .sb-line { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-2) var(--sp-5); margin-top: var(--sp-5) }
+#tss .sb-line .sb-set { margin: 0 }
+#tss .sb-line .sb-set .sb-since { margin: 0 }
+#tss .sb-line > .tss-filters-slot { flex: 1 1 280px; min-width: 0 }
+#tss .sb-line > .tss-filters-slot:has(.filters) { flex-basis: 100% }
+#tss .sb-line > .tss-filters-slot:empty { display: none }
+#tss .sb-line .sb-find { max-width: 520px; margin: 0 0 0 auto }
+#tss .sb-line .sb-find input { height: 44px; font-size: var(--fs-14) }
+@media (max-width: 759.98px) { #tss .sb-line { margin-top: var(--sp-3) } #tss .sb-line > * { flex: 1 0 100%; min-width: 0 } #tss .sb-line .sb-find { max-width: none } }
+
+/* Phones: under the title one band. The number stands left, the vehicle right of it, over the accent. */
+@media (max-width: 759.98px) {
+  :root { --wl: 50vw !important; --bw: 15vw; --stage-min: 196px }
+  :is(.page-head, .pd-head) { --top: var(--band, 62px) }
+  .page-head { display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--sp-2); padding-top: 12px }
+  .page-head h1 { flex: 0 0 100% }
+  .page-head .head-answer { order: 2 }
+  .page-head h1:has(+ .head-answer), .page-head h1:last-of-type:not(:has(~ :is(.meta, .ui-head__meta))) { padding-bottom: 8px }
+  #profile .page-head .ui-head__meta { flex-wrap: wrap; padding-bottom: 6px; white-space: normal }
+  #profile .page-head .pd-numbers { order: 1 }
+  .page-head .ui-head__actions > .share-btn { position: absolute; top: 6px; right: 0 }
+  .page-head:has(> .ui-head__actions > .share-btn) h1 { padding-right: 124px }
+  .page-head .ui-head__actions:not(:has(> :not(.share-btn))) { padding: 0 }
+  .page-head :is(.meta, .ui-head__meta) { order: 1; flex: 0 0 100%; flex-wrap: nowrap; min-height: 22px; padding-top: 2px; overflow: hidden; white-space: nowrap }
+  :is(.page-head, .pd-head) .ef-stage { --run: calc((var(--stage-h) - var(--top)) * var(--tan)) }
+  :is(.page-head, .pd-head) .ef-stage::before { clip-path: polygon(26vw 0, 100% 0, 100% 100%, calc(26vw + var(--stage-h) * var(--tan)) 100%) }
+  :is(.page-head, .pd-head) .ef-wedge { clip-path: polygon(var(--x) var(--top), calc(var(--x) + var(--bw)) var(--top), calc(var(--x) + var(--bw) + var(--run)) 100%, calc(var(--x) + var(--run)) 100%) }
+  :is(.page-head, .pd-head) .ef-stage > .ui-contour { display: none }
+  :is(.page-head, .pd-head) .ef-slash { clip-path: polygon(calc(var(--x) - 16px) var(--top), calc(var(--x) - 9px) var(--top), calc(var(--x) - 9px + var(--run)) 100%, calc(var(--x) - 16px + var(--run)) 100%) }
+  .page-head .head-answer { --num: calc(68px * var(--num-k, 1)); position: relative; flex: 0 0 100%; justify-content: center; align-items: flex-start; height: 132px; text-align: left }
+  .page-head :is(.meta, .ui-head__meta) > * { flex: none }
+  .page-head :is(.headline__actions, .ui-head__actions) { flex: 0 0 100%; order: 3; gap: var(--sp-2); padding: 10px 0 var(--sp-2) }
+  .page-head .headline__actions:has(.br-pool[hidden]) { display: none }
+  :is(html, #look) .page-head .ui-head__actions > .seg { display: flex; flex: 1 0 100%; min-width: 0 }
+  :is(html, #look) .page-head .ui-head__actions > .back + .seg { flex: 1 1 0 }
+  :is(html, #look) .page-head .ui-head__actions > .seg > button { flex: 1 1 auto; min-width: 0; padding-inline: 4px }
+  :is(html, #look) #combat-view .cb-top > .segments.cb-board { margin-inline: calc(-1 * var(--shell-pad-x)); padding-inline: var(--shell-pad-x); background: none }
+  .br-pool { flex: 1 1 0; gap: 0; font-size: 0 }
+  .br-pool select { width: 100%; min-width: 0; text-overflow: ellipsis }
+  #sidebar.panel { background: none }
+  :is(html, #look) main :is(#insight, #combat-view, #dashboard, .tss-answer) > .ui-insight { margin-block: var(--sp-4) var(--sp-3) }
+  /* Rankings: the first row belongs on the first screen. */
+  :is(html, #look) main #combat-view > .ui-insight { gap: 4px; margin-block: 12px 8px }
+  :is(html, #look) main #combat-view > .ui-insight .ui-insight__title { font-size: 17px; line-height: 24px }
+  :is(html, #look) main #combat-view > .ui-insight .ui-insight__body { margin: 0; font-size: var(--fs-12); line-height: 18px }
+  /* Vehicles by K/D: the band above names the first one already, so the list itself gets the room. */
+  #combat-view:has(.kd-land) > .ui-insight .ui-insight__title:has(em), #combat-view .kd-time .cb-bar-note { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
+  #combat-view:has(.kd-land) > .ui-insight { margin-block: 10px 2px; gap: 0 }
+  #combat-view .cb-bar > :is(.kd-land, .kd-time) { order: 1; flex: 1 1 0 }
+  #combat-view .cb-bar > .kd-time { flex-grow: 1.7 }
+}
+
+/* 2 ─ Choices. One look for every "one of these": a square strip or square tiles; the chosen one is porcelain with ink. */
+:is(html, #look) :is(.segments, .seg-ctrl, .pd-switch, .app .tabs, #tss .seg, #combat-view .segments.cb-board, #combat-view .segments:not(.cb-board)) { gap: 0; min-height: 0; padding: 0; border: 0; border-radius: 0; background: var(--surface-2) }
+:is(html, #look) :is(.segments, .seg-ctrl, .pd-switch, .app .tabs, #tss .seg, #combat-view .segments.cb-board, #combat-view .segments:not(.cb-board)) > button { min-height: max(var(--ctrl-h), var(--tap, 0px)); border: 0; border-radius: 0; background: none; box-shadow: none; color: var(--body); font-size: var(--fs-13); font-weight: var(--fw-medium) }
+:is(html, #look) :is(.segments, .seg-ctrl, .pd-switch, .app .tabs, #tss .seg, #combat-view .segments.cb-board, #combat-view .segments:not(.cb-board)) > button:hover:not(:disabled) { color: var(--text) }
+:is(html, #look) :is(.segments, .seg-ctrl, .pd-switch, .app .tabs, #tss .seg, #combat-view .segments.cb-board, #combat-view .segments:not(.cb-board)) > button:is(.is-active, [aria-pressed="true"], [aria-selected="true"], [aria-current="page"]):is(button, :hover:not(:disabled)) { background: none; color: var(--on-plate); font-weight: 700 }
+:is(html, #look) :is(.segments, .seg-ctrl, .pd-switch, .app .tabs, #tss .seg, #combat-view .cb-top > .segments.cb-board) > button:is(.is-active, [aria-pressed="true"], [aria-selected="true"], [aria-current="page"])::before { content: ""; position: absolute; inset: 0; z-index: -1; height: auto; border-radius: 0; background: var(--plate) }
+:is(html, #look) main :is(.country-grid, .cb-presets, .chosen, .upper-limit) button { border-radius: 0 }
+:is(html, #look) main :is(.country-grid, .cb-presets, .upper-limit) button[aria-pressed="true"] { border-color: var(--plate); background: var(--plate); color: var(--on-plate); font-weight: 700 }
+:is(html, #look) main :is(select, .cb-presets button, .cb-picker > summary) { border: 1px solid transparent; border-radius: 0; background-color: var(--surface-2) }
+:is(html, #look) main select:hover:not(:disabled) { border-color: var(--edge); background-color: var(--surface-3) }
+:is(html, #look) main select { min-height: var(--ctrl-h) }
+:is(html, #look) #tss .sb-set .seg > button { min-height: 44px } /* two lines */
+
+/* Two halves of a page (.segments.is-pair): the same strip, larger, parted by the cut of the site. */
+:is(html, #look) .segments.is-pair { --cut: calc(44px * var(--tan)); display: inline-flex; max-width: 100% }
+:is(html, #look) .segments.is-pair > button { min-height: 44px; padding: 0 calc(var(--cut) + 6px) 0 20px; font-size: var(--fs-16); font-weight: 700; white-space: nowrap }
+:is(html, #look) .segments.is-pair > button + button { padding: 0 20px 0 calc(var(--cut) + 6px); margin-left: calc(-1 * var(--cut)) }
+:is(html, #look) .segments.is-pair > button:is(.is-active, [aria-pressed="true"], [aria-selected="true"])::before { clip-path: polygon(0 0, calc(100% - var(--cut)) 0, 100% 100%, 0 100%) }
+:is(html, #look) .segments.is-pair > button + button:is(.is-active, [aria-pressed="true"], [aria-selected="true"])::before { clip-path: polygon(0 0, 100% 0, 100% 100%, var(--cut) 100%) }
+
+/* 3 ─ Buttons: capsules in two looks, grey and (once per page) accent; 28, 36 or 44 px high. */
+:root { --ctrl-h: 36px; --ctrl-h-sm: 28px }
+@media (max-width: 759.98px), (pointer: coarse) { :root { --ctrl-h: 44px; --ctrl-h-sm: 36px; --tap: 44px } }
+:is(html, #look) :is(main, dialog) :is(.ui-btn, .outline, .headline-btn, .cb-share, .share-btn, .cb-more-btn, .more-toggle, .hm-btn, .ui-official, .pd-reset-btn, .pd-share-btn) { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: var(--ctrl-h); height: auto; padding: 0 var(--sp-4); border: 1px solid transparent; border-radius: var(--r-pill); background: var(--surface-3); color: var(--text); font: var(--fw-medium) var(--fs-13) / 1.2 var(--font-sans); white-space: nowrap; text-decoration: none }
+:is(html, #look) :is(main, dialog) :is(.ui-btn, .outline, .headline-btn, .cb-share, .share-btn, .cb-more-btn, .more-toggle, .hm-btn, .ui-official, .pd-reset-btn, .pd-share-btn):hover:not(:disabled) { border-color: transparent; background: var(--plate); color: var(--on-plate) }
+:is(html, #look) :is(main, dialog) :is(.ui-btn, .outline, .headline-btn, .cb-share, .share-btn, .cb-more-btn, .more-toggle, .hm-btn, .ui-official, .pd-reset-btn, .pd-share-btn)[hidden] { display: none }
+:is(html, #look) main .headline-btn:is([aria-current="page"], .is-active, [aria-pressed="true"]) { background: var(--plate); color: var(--on-plate) }
+:is(html, #look)[data-side="ground"] main .headline-btn[data-mode="data"] { display: none } /* how rooms are made: a page of 空战 */
+:is(html, #look) main .insight-next .outline { min-height: var(--ctrl-h-sm); padding-inline: var(--sp-3) }
+
+/* 4 ─ Titles, answers, tables */
+:is(html, #look) main .ga-lines .kd-track { --c: var(--info) } /* amounts are blue; the accent is the band on the stage */
+:is(html, #look) main :is(.ranking-title h2, .cb-table-head h2, .kd-q__top > h2, .sq-block > h2, .panel-title h2, .pd-section h2, .cb-h2) { color: var(--text); font-size: 18px; font-weight: 700; line-height: 26px }

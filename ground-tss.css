@@ -1,0 +1,41 @@
+/* 陆战赛事: what ground-tss.html adds to tss.css and squadron.css. */
+#tss.gtss .gt-kinds { margin-inline-end: var(--sp-2) }
+#tss.gtss .gt-events { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(240px, 100%), 1fr)); gap: var(--sp-4) }
+#tss.gtss .gt-events + .show-all { margin-top: var(--sp-4) }
+#tss.gtss .gt-event { display: flex; flex-direction: column; gap: 6px; padding: var(--sp-4); background: var(--surface); color: var(--text); text-decoration: none; overflow-wrap: anywhere; transition: background var(--dur-fast) }
+#tss.gtss .gt-event:hover { background: var(--surface-2) }
+#tss.gtss .gt-event__top { display: flex; justify-content: space-between; gap: var(--sp-3); color: var(--muted); font: 500 var(--fs-13)/1.3 var(--font-tech) }
+#tss.gtss .gt-event__top b { color: var(--body) }
+#tss.gtss .gt-event > strong { font-size: 18px; line-height: 1.35; font-weight: 700 }
+#tss.gtss .gt-event small { color: var(--muted); font-size: var(--fs-13) }
+#tss.gtss .gt-event > :is(.gt-champ, .gt-won, .gt-open) { margin-top: auto; padding-top: var(--sp-3); font-size: var(--fs-13) }
+#tss.gtss .gt-champ { display: flex; align-items: baseline; gap: var(--sp-2); color: var(--muted) }
+#tss.gtss .gt-champ b { color: var(--text); font-size: 16px }
+#tss.gtss .gt-open { color: var(--muted) }
+#tss.gtss .gt-won, #tss.gtss .gt-cups { color: var(--accent) }
+#tss.gtss .gt-roster { display: flex; flex-wrap: wrap; gap: 4px var(--sp-3) }
+#tss.gtss .gt-roster a { display: inline-flex; align-items: center; min-height: 32px }
+#tss.gtss td.gt-roster { display: table-cell; white-space: normal }
+#tss.gtss td.gt-roster a { margin-inline-end: var(--sp-3) }
+#tss.gtss .gt-teams td.t { white-space: normal; overflow-wrap: anywhere }
+#tss.gtss .gt-round summary { min-height: 44px; display: flex; align-items: center; gap: var(--sp-3) }
+#tss.gtss .gt-round summary small { color: var(--muted) }
+#tss.gtss .swiss { margin-bottom: var(--sp-3) }
+#tss.gtss .match .side a { color: inherit; text-decoration: none }
+#tss.gtss .match .side a:hover { text-decoration: underline }
+#tss.gtss .strip .gt-replay { display: inline-flex; align-items: center; min-height: 36px; padding-inline: var(--sp-2) }
+#tss.gtss .strip small { color: var(--muted) }
+#tss.gtss .terminal .gt-open { margin: 0; font-size: var(--fs-13) }
+#tss.gtss dialog .modal-meta a { color: var(--accent) }
+@media (max-width: 680px) {
+  #tss.gtss .ui-head__actions button, #tss.gtss .strip button, #tss.gtss .strip .gt-replay, #tss.gtss .match .side a, #tss.gtss .gt-roster a { min-height: 44px }
+  #tss.gtss .match .side a, #tss.gtss .gt-roster a { display: inline-flex; align-items: center }
+  #tss.gtss :is(.share-btn, .seg button, th button, .pager button, .show-all, .hm-look button, .hm-link, .back) { min-height: 44px }
+  /* A phone reads the bracket top to bottom, one round after the other: nothing to drag sideways. */
+  #tss.gtss .rounds { display: flex; flex-direction: column; width: auto; min-width: 0 }
+  #tss.gtss .round { width: auto; min-width: 0; flex: none }
+  #tss.gtss .rail-scroll { overflow: visible }
+  #tss.gtss .rounds { align-items: stretch }
+  #tss.gtss .round .pairs, #tss.gtss .round .match { width: 100% }
+  #tss.gtss .round h4::after { display: none }
+}

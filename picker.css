@@ -1,0 +1,76 @@
+/* Choosing a vehicle (picker.js). Dark fields; white is only what is chosen; large pictures. */
+.pk k-art, .pk-panel k-art { display: block; width: 100%; height: auto; aspect-ratio: 2; --art-outline: .2 }
+
+/* ── In the conditions ── */
+.pk { margin: 0 0 var(--sp-3) }
+.pk-label { display: flex; align-items: center; justify-content: space-between; gap: var(--sp-3); min-height: 28px; margin-bottom: var(--sp-2); color: var(--muted); font-size: var(--fs-13); font-weight: var(--fw-semibold) }
+.pk .pk-now { display: grid; grid-template-columns: 96px minmax(0, 1fr) auto; grid-template-areas: "pic name go" "pic br go"; gap: 2px var(--sp-3); align-content: center; align-items: center; width: 100%; min-height: 84px; padding: var(--sp-2) var(--sp-3) var(--sp-2) var(--sp-2); border: 1px solid var(--surface-3); border-radius: 0; background: var(--surface-2); color: var(--text); text-align: left }
+.pk .pk-now:hover:not(:disabled) { border-color: var(--edge-strong); background: var(--surface-3) }
+.pk-now__pic { grid-area: pic; min-width: 0 }
+.pk-now__name { grid-area: name; display: flex; align-items: flex-start; gap: 6px; min-width: 0 }
+.pk-now__name .flag { flex: none; width: 18px; height: 12px; margin-top: 3px }
+.pk-now__name strong { display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 2; font-size: var(--fs-14); font-weight: 700; line-height: 18px; overflow-wrap: anywhere }
+.pk-now__br { grid-area: br; font: 700 var(--fs-16) / 22px var(--font-tech); font-variant-numeric: tabular-nums }
+.pk-now__go { grid-area: go; font-size: var(--fs-13); font-weight: var(--fw-semibold); color: var(--body) }
+.pk .pk-now.is-empty { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "name go" "br go"; padding-left: var(--sp-3) }
+.pk .is-empty .pk-now__pic { display: none }
+.pk { container-type: inline-size }
+.pk-small { margin: var(--sp-3) 0 var(--sp-2); color: var(--muted); font-size: var(--fs-12) }
+.pk-recent { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-2) }
+.pk .pk-recent button { display: flex; flex-direction: column; align-items: center; justify-content: center; min-width: 0; min-height: 64px; padding: 3px 4px; border: 0; border-radius: 0; background: var(--surface-2); color: var(--body); font-size: var(--fs-12); line-height: 14px; text-align: center }
+.pk .pk-recent button:hover { background: var(--surface-3); color: var(--text) }
+.pk-recent k-art { width: 64px; flex: none }
+.pk-recent span { display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 2; max-width: 100%; overflow-wrap: anywhere }
+@container (min-width: 320px) { .pk-recent { grid-template-columns: repeat(4, minmax(0, 1fr)) } }
+
+/* ── The panel ── */
+.pk-panel[open] { display: flex; flex-direction: column }
+dialog.pk-panel { width: min(1100px, 100vw - 32px); max-width: none; height: min(760px, 100dvh - 32px); max-height: none; overflow: hidden; border: 1px solid var(--surface-3); background: var(--surface) }
+dialog.pk-panel:focus { outline: 0 }
+.pk-panel::backdrop { background: var(--scrim); animation: pk-fade .24s ease-out }
+@keyframes pk-fade { from { opacity: 0 } }
+.pk-head { display: flex; flex: none; gap: var(--sp-3); align-items: center; padding: var(--sp-4) var(--sp-5) var(--sp-3) }
+.pk-panel #pkSearch { flex: 1; min-width: 0; height: 48px; padding: 0 var(--sp-4); border: 1px solid var(--field-edge); border-radius: 0; background: var(--well); color: var(--text); font-size: 18px }
+.pk-panel #pkSearch:focus { outline: 0; border-color: var(--text) }
+.pk-panel .pk-close { display: inline-flex; flex: none; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: var(--r-pill); background: var(--surface-2) }
+.pk-panel .pk-close .icon { width: 18px; height: 18px }
+.pk-row { display: flex; flex: none; gap: var(--sp-2); position: relative; overflow-x: auto; padding: 0 var(--sp-5) var(--sp-3); scrollbar-width: none; overscroll-behavior-x: contain }
+.pk-row[hidden] { display: none }
+.pk-lands { flex-wrap: wrap }
+.pk-panel .pk-row button { display: inline-flex; flex: none; align-items: center; justify-content: center; gap: 6px; min-width: 52px; min-height: 36px; padding: 0 var(--sp-3); border-radius: 0; background: var(--surface-2); color: var(--body); font-size: var(--fs-13); font-weight: var(--fw-medium); white-space: nowrap }
+.pk-panel .pk-row button:hover { background: var(--surface-3); color: var(--text) }
+.pk-panel .pk-row button[aria-pressed="true"] { background: var(--plate); color: var(--on-plate); font-weight: 700 }
+.pk-row .flag { width: 20px; height: 14px }
+.pk-panel .pk-brs { padding-block: var(--sp-2); border-block: 1px solid var(--line) }
+.pk-panel .pk-brs button { font-family: var(--font-tech); font-variant-numeric: tabular-nums }
+.pk-brs:empty { display: none }
+.pk-list { flex: 1; position: relative; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 0 var(--sp-5) var(--sp-5); --pk-cols: 4; --pk-h: 170px }
+.pk-list:focus { outline: 0 }
+.pk-list section { content-visibility: auto; contain-intrinsic-width: auto 600px }
+.pk-list h3 { display: flex; align-items: baseline; gap: var(--sp-3); height: 56px; margin: 0; padding-top: var(--sp-4); color: var(--text); font: 700 var(--fs-24) / 32px var(--font-tech); font-variant-numeric: tabular-nums }
+.pk-list h3 small { color: var(--muted); font: var(--fw-regular) var(--fs-12) / 16px var(--font-sans) }
+.pk-grid { display: grid; grid-template-columns: repeat(var(--pk-cols), minmax(0, 1fr)); grid-auto-rows: var(--pk-h); gap: 12px; align-content: start }
+.pk-panel .pk-card { display: flex; flex-direction: column; gap: 2px; min-width: 0; overflow: hidden; border: 2px solid transparent; padding: 4px 4px 8px; border-radius: 0; background: var(--surface-2); color: var(--text); text-align: left; scroll-margin-block: 56px 12px }
+.pk-panel .pk-card:hover { background: var(--surface-3) }
+.pk-panel .pk-card k-art { flex: 1 1 0; min-height: 0; aspect-ratio: auto } /* all the room the name leaves */
+.pk-card__name { display: flex; align-items: flex-start; gap: 6px; min-width: 0; padding: 0 4px }
+.pk-card__name .flag { flex: none; width: 18px; height: 12px; margin-top: 3px }
+.pk-card__name b { display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 2; max-height: 36px; font-size: var(--fs-13); font-weight: var(--fw-semibold); line-height: 18px; overflow-wrap: anywhere }
+.pk-panel .pk-card[aria-current="true"], .pk-panel .pk-card[aria-current="true"]:hover { background: var(--plate); color: var(--on-plate) }
+.pk-panel :is(.pk-card, .pk-none)[aria-selected="true"] { border-color: var(--text) }
+.pk-panel .pk-card[aria-current="true"][aria-selected="true"] { border-color: var(--edge-strong) }
+.pk-panel .pk-none { display: block; width: 100%; min-height: 48px; margin-top: var(--sp-4); border: 2px solid transparent; border-radius: 0; background: var(--surface-2); color: var(--text); font-weight: var(--fw-semibold) }
+.pk-nothing { display: grid; align-content: start; justify-items: center; gap: var(--sp-4); padding: 64px 0; color: var(--body); font-size: var(--fs-16) }
+.pk-panel .pk-nothing button { min-height: var(--ctrl-h); padding: 0 var(--sp-5); border-radius: var(--r-pill); background: var(--surface-3); color: var(--text); font-size: var(--fs-13); font-weight: var(--fw-medium) }
+
+@media (max-width: 759.98px) {
+  .pk .pk-now { min-height: 76px }
+  .pk-label { min-height: 44px; margin-bottom: 0 }
+  dialog.pk-panel { width: 100vw; height: 100dvh; margin: 0; border: 0 }
+  .pk-head { padding: var(--sp-3) var(--sp-3) var(--sp-2) }
+  .pk-row { padding: 0 var(--sp-3) var(--sp-2) }
+  .pk-lands { flex-wrap: nowrap }
+  .pk-panel .pk-row button { min-height: 44px }
+  .pk-list { padding: 0 var(--sp-3) var(--sp-5) }
+}
+@media (prefers-reduced-motion: reduce) { .pk-panel::backdrop { animation: none } }
